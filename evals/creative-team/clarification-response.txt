@@ -1,0 +1,40 @@
+**The brief should start with the booking problem you want to improve.** Customers and reception share a journey, but they need different things from the interface: customers need to describe a repair and understand what happens next; reception needs enough information to commit workshop time confidently. The first release needs a clear lead outcome.
+
+## Working redesign brief
+
+> Improve the journey from a customer’s repair request to an allocated workshop slot. Make the information, responsibility and next step clear at each stage. Preserve the existing navigation and navy/white brand with orange actions. Give the portal a more considered identity through its hierarchy, repair-specific content and presentation of requests and workshop time.
+
+Here is what we can establish from your description:
+
+| Area | Established requirement | Decision still open |
+|---|---|---|
+| Customers | Request repairs | Which part of requesting a repair needs improvement |
+| Reception | Allocate workshop time | What information and scheduling constraints drive that decision |
+| Brand | Navy, white and orange actions | How expressive the typography, composition and supporting details can be |
+| Navigation | Existing navigation must remain | Which screens and interactions within it belong in this redesign |
+| Outcome | A more thoughtful, distinctive experience | The practical improvement that will make the redesign worthwhile |
+
+**My working assumption is that submitting a repair request does not, by itself, confirm workshop time.** That distinction should be clear in the interface: a customer should understand what has been received, what remains to be decided and when they can expect the next step.
+
+## What “thoughtful and distinctive” could mean here
+
+I would give those words practical design criteria:
+
+- **Clear commitments.** The interface distinguishes a requested date, an allocated time and any information still needed. The wording matches what the shop can actually promise.
+- **A hierarchy suited to the job.** A customer sees the information needed for their next decision. Reception can compare the details that affect allocation without repeatedly opening and closing requests.
+- **Character grounded in the repair service.** Repair summaries, time allocations and useful explanations become recognisable parts of the design. Typography, spacing and the existing colours reinforce that structure.
+
+These criteria give us a way to judge visual directions once the priority is settled. They do not require changing your navigation or choosing exact fonts and spacing now.
+
+## Three decisions that will sharpen the brief
+
+1. **Which outcome should lead the first release: better customer requests, easier reception scheduling, or a clearer handoff between them?**
+   For example, is the current difficulty incomplete requests, customers being unsure whether they are booked, or staff spending too long finding suitable workshop time? One recent troublesome booking would be useful evidence if you have not agreed on the priority. This answer determines the primary user and what success means.
+
+2. **How does reception actually allocate time: a fixed start and end time, capacity within a morning/afternoon/day, or a drop-off appointment followed by workshop planning?**
+   If your process differs, a short description of one ordinary repair is enough. This determines whether the central interaction should emphasise precise scheduling, available capacity or reviewing a request before planning it.
+
+3. **What is the smallest release that would be useful: the customer request journey, the reception allocation journey, or one common repair case carried through both?**
+   My provisional recommendation is to follow one common repair case through request and allocation while concentrating the redesign effort on whichever side causes the most friction. That gives the work a concrete boundary and lets us check that the handoff remains coherent. A broader operational redesign would need a stronger reason.
+
+Your answers can be brief. They will let us define the first release’s screens, essential states and success criteria, then compare visual directions that serve the same agreed job.

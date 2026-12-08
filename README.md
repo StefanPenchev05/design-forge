@@ -23,8 +23,21 @@ Open Codex in the target repository and invoke the skill. For a standing project
 | Flow | Use $ui-architect to connect sign-in, recovery and return to the journal. Use the existing account adapter and preserve entries on a failed submission. |
 | Existing product | Use $ui-architect to add a room-assignment filter to the arrivals list. Keep the existing totals, check-in behavior and keyboard focus rules. |
 | Visual review | Use $ui-architect to compare our rendered article with the attached reference at phone and desktop widths. Report where headline measure, crop or reading order changes comprehension. |
+| Creative direction | Use $ui-architect to design a distinctive seed-library explorer. Gardeners need to compare varieties and request a packet. Research relevant references, use a designer team if available, and choose a direction. Use your judgment; keep the existing stack. |
 
 **Choose a pattern from the task.** Access, forms/settings/onboarding, operational data, browse/search/detail, editorial content and product introductions each have worked choices for hierarchy, controls, reflow and recovery. A screen can combine patterns. **Choose direction from the product.** In an established app, inspect neighboring screens, tokens and interactions. For a new brief, use audience, content and available assets to choose typography, density, imagery and emphasis. Minimal SaaS is one option for a restrained workspace. [Pattern references](skills/ui-architect/references/) · [Composition choices](skills/ui-architect/references/design-contract.md) · [Direction and visual references](skills/ui-architect/references/direction-and-assets.md)
+
+## Explore a direction with a designer team
+
+For a new product, an ambiguous brief or a requested creative redesign, the skill asks only questions whose answers would materially change the result. It explores two or three directions that differ in structure, hierarchy or interaction as well as visual character. Small, well-specified corrections stay proportionate. [Creative discovery and developer questions](skills/ui-architect/references/creative-discovery.md)
+
+When the host supplies delegation tools, the lead dispatches a **design researcher** to gather a small set of relevant references, then a separate **design director** to challenge the evidence, compare alternatives and select a direction. The lead can inspect the app while research runs; the director's research-based decision waits for the packet. Role prompts and handoff rules ship inside the skill package. [Team workflow](skills/ui-architect/references/design-team.md) · [Research evidence](skills/ui-architect/references/design-research.md) · [Role prompts](skills/ui-architect/references/designer-prompts.md)
+
+The selected direction extends the existing design contract and supplies behaviour requirements to component selection. Colour, typography and information structure remain product decisions. The creative module does not choose libraries. Research and agent agreement do not establish human preference; the implemented direction still needs rendered inspection and task-relevant checks.
+
+Delegation, web access and visual inspection depend on the host. The skill does not enable them. If delegation is unavailable, it performs the stages sequentially and reports self-review. If only source text is available, it reports documented research rather than a visual inspection.
+
+The [bounded workflow exercises](evals/creative-team/README.md) retain a fresh designer-team direction and a clarification-only brief. They cover observed prompt behaviour; rendered quality and human preference remain unverified.
 
 ## Open the examples
 

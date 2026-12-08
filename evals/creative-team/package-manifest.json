@@ -1,0 +1,175 @@
+{
+  "algorithm": "sha256 of sorted relative_path + NUL + file_sha256 + newline",
+  "package_sha256": "74752b273c4d98bb74dbb539031a54678809accc8b103192290f82117c97ae5f",
+  "file_count": 42,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "b43e3b9fc95a24240fe2a1ad1248c7a63ba7a6ed2a24b5f5a6895fcb561fdf44"
+    },
+    {
+      "path": "assets/starter/.gitignore",
+      "sha256": "82eaa5e04de9523c94aae899334adce703f6197be8ad21f9eb6ae074582e231e"
+    },
+    {
+      "path": "assets/starter/biome.json",
+      "sha256": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4"
+    },
+    {
+      "path": "assets/starter/index.html",
+      "sha256": "e87a2748f8fcb5c51f8d1313e12e567b4cbd74da0aefe6ba0451f1d87c190d69"
+    },
+    {
+      "path": "assets/starter/package-lock.json",
+      "sha256": "163fb06f9381f90219c4a83c6b0b4f10c01f33b903d297d2d7a0cd805d95139c"
+    },
+    {
+      "path": "assets/starter/package.json",
+      "sha256": "f167ad5ac9451b283412f34ec1b4f9629a07fffb41c7a9d743d80f8b2b0895be"
+    },
+    {
+      "path": "assets/starter/playwright.config.ts",
+      "sha256": "ff328f5a1f0008ceb1a61e44adf3af95ac6b91d6b29e66c83bebbb872f6e95ad"
+    },
+    {
+      "path": "assets/starter/src/App.tsx",
+      "sha256": "699ff6eb9af490346008c12c59582fd8c22fbf861bdba91d4af2c1af4eac9b4e"
+    },
+    {
+      "path": "assets/starter/src/BookingDetails.tsx",
+      "sha256": "790576bd00d3dce5a3a7cc2c7236b40e81fe585f0687f9a0860df601b6885f96"
+    },
+    {
+      "path": "assets/starter/src/BookingList.tsx",
+      "sha256": "4f79a4affd83237fbbfdab92e7e2b70e26e31324ec77a635af7c3bbfd07002fe"
+    },
+    {
+      "path": "assets/starter/src/Shell.tsx",
+      "sha256": "e3dcfba2012fe9f9beff59774de84c88e3a7268c2460ff6fefce45b0f8554e07"
+    },
+    {
+      "path": "assets/starter/src/bookings.ts",
+      "sha256": "6f243c542bf3683f6dcb9d3750a93479299250975e211746652b46d45edbe2a4"
+    },
+    {
+      "path": "assets/starter/src/data/arrivals.json",
+      "sha256": "5ac13bf7832690ef45003885a5808d2fb1d29788f8099d338bec84ec9b6fe507"
+    },
+    {
+      "path": "assets/starter/src/examples/Account.tsx",
+      "sha256": "554fe5a8b22618229752e8f4ed90eaad48a7141f65e9d0ab9d155dad5f1b54b8"
+    },
+    {
+      "path": "assets/starter/src/examples/Article.tsx",
+      "sha256": "762766b0f580ae7d1d14283328832b78c067ec367c9fa8ccb56b96f2015ae9ea"
+    },
+    {
+      "path": "assets/starter/src/examples/Components.tsx",
+      "sha256": "8b9547fe7dd9e2e0970037c3f0360a59561decd1cbe8984124be18500017e986"
+    },
+    {
+      "path": "assets/starter/src/examples/Preview.tsx",
+      "sha256": "de187631e3f6b155651d0085e57b461fe7165430e8c360e77783c094b8b357c2"
+    },
+    {
+      "path": "assets/starter/src/examples/media/mississippi.webp",
+      "sha256": "de6e4829b5f4695f23d5246b960a7f861bf27172a99d5e1c403cda1cde98ac44"
+    },
+    {
+      "path": "assets/starter/src/examples/preview.css",
+      "sha256": "a65cd663dbf3ac7269bbbc12f1164a51f2c62773fd973c806f77a1eb8c27ee87"
+    },
+    {
+      "path": "assets/starter/src/main.tsx",
+      "sha256": "17dd565e02b0bdc80c883f7e82961a1d27e1e2c445b805048da573d82667ea46"
+    },
+    {
+      "path": "assets/starter/src/styles.css",
+      "sha256": "65c5096216ba9ceafaebaeb0344ee5f33feb5a4c0593d8e079a9806d9baf8685"
+    },
+    {
+      "path": "assets/starter/src/ui/Button.tsx",
+      "sha256": "346f443bcb55c13ae3d9934492e49a15295a27a6caca840a4cf70ecad8b3fae3"
+    },
+    {
+      "path": "assets/starter/src/ui/TextField.tsx",
+      "sha256": "7bbdef2ef32090c3af5c39ab4e2fe98cd3b487a4ff61229c8891f1e3a74166e5"
+    },
+    {
+      "path": "assets/starter/tests/arrivals.spec.ts",
+      "sha256": "64b0d52768512a1460c13e499eda9ba07d500e1d91996491ad6a43ae6e3438e5"
+    },
+    {
+      "path": "assets/starter/tests/examples.spec.ts",
+      "sha256": "cc34254c52eeabc04a73d253dc7bbe9d7e2be404166b1d285f48cb2ea28d35b1"
+    },
+    {
+      "path": "assets/starter/tsconfig.json",
+      "sha256": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021"
+    },
+    {
+      "path": "assets/starter/vite.config.ts",
+      "sha256": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+    },
+    {
+      "path": "references/access-and-forms.md",
+      "sha256": "ce20667d9c421dc63c0cbb12b222c4d4480662c60af5a0ee758a508b9a616344"
+    },
+    {
+      "path": "references/components.md",
+      "sha256": "c842a4206f081fae295de42e466c7514e5c05859619794e0cab76c9fdf858747"
+    },
+    {
+      "path": "references/creative-discovery.md",
+      "sha256": "ea0dd366bce52cb0621cfd6929f0c88af74f5161bc89cb1e71436a660b6924a3"
+    },
+    {
+      "path": "references/data-and-discovery.md",
+      "sha256": "91ece25435f6060ef8083414eb85b9f811c7af65e760dbf930c57dfa3881f210"
+    },
+    {
+      "path": "references/design-contract.md",
+      "sha256": "60eed130d0d3c5d59a51a204bb12bcecf23ad60e2e566129127627bb9f6f5c25"
+    },
+    {
+      "path": "references/design-research.md",
+      "sha256": "f030a831de9411802d99201f745770810962bcf21412c1681d40d20cc2b56446"
+    },
+    {
+      "path": "references/design-team.md",
+      "sha256": "1ea79b9e8835ba1137c53865889e7ab981ba3e218358df44711a8992d8473e55"
+    },
+    {
+      "path": "references/designer-prompts.md",
+      "sha256": "db3d7d3e3c7ed3660c1de04e1a9debc2f57a46e4bc54b7d5ab698c5022bf5798"
+    },
+    {
+      "path": "references/direction-and-assets.md",
+      "sha256": "0b1d9517f50633664f71c7960076a2a3427f5d6bed94879018c71e80dd77dc43"
+    },
+    {
+      "path": "references/interaction-and-reflow.md",
+      "sha256": "79f4e5c3302d599db1394263250616e24b3288c4e42aae82caaecb73c8795ee5"
+    },
+    {
+      "path": "references/minimal-saas.md",
+      "sha256": "7563e618fae1cbd9112f4bac8a33f6b50481533427f5908efb4b78d46769928d"
+    },
+    {
+      "path": "references/reading-and-introduction.md",
+      "sha256": "3a842666c11c3eb75a2194de4e2ed9e7015ea8b8638883d011eefb04d80df469"
+    },
+    {
+      "path": "references/tailwind-3.md",
+      "sha256": "4df31c6e1eb8057d75b09b772f6b60a4955638e4564587f2c94cb9cb06273772"
+    },
+    {
+      "path": "references/tailwind-4.md",
+      "sha256": "2c845529e1ed9eac9ce99d313b77af5f024fdfbdd44594ad5ce80e2f919475ea"
+    },
+    {
+      "path": "references/visual-review.md",
+      "sha256": "dfa70f5da5021175be45fbe457776e54113c790e0ece92cfbb042f30d9e6845a"
+    }
+  ]
+}
