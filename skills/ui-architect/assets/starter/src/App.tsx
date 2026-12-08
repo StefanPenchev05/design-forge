@@ -54,7 +54,6 @@ export function App() {
   const openBooking: OpenBooking = (row, button) => {
     opener.current = button;
     setSelectedId(row.id);
-    setAnnouncement("");
   };
 
   function checkIn() {
@@ -113,13 +112,22 @@ export function App() {
                   type="search"
                   placeholder="Search bookings"
                   value={query}
-                  onChange={(event) => setQuery(event.target.value)}
+                  onChange={(event) => {
+                    setAnnouncement("");
+                    setQuery(event.target.value);
+                  }}
                 />
               </label>
               <label className="field">
                 <ListFilter size={16} aria-hidden="true" />
                 <span className="sr-only">Booking status</span>
-                <select value={filter} onChange={(event) => setFilter(event.target.value)}>
+                <select
+                  value={filter}
+                  onChange={(event) => {
+                    setAnnouncement("");
+                    setFilter(event.target.value);
+                  }}
+                >
                   {["All statuses", ...statuses].map((status) => (
                     <option key={status}>{status}</option>
                   ))}
@@ -157,6 +165,7 @@ export function App() {
                   onClick={() => {
                     setFilter("All statuses");
                     setQuery("");
+                    setAnnouncement("Filters cleared.");
                     search.current?.focus();
                   }}
                 >
@@ -166,11 +175,21 @@ export function App() {
             </div>
           ))}
         {load.phase === "ready" && (
-          <div className="list-foot">
+          <div
+            className="list-foot"
+            role="status"
+            aria-label="Booking updates"
+            aria-live="polite"
+            aria-atomic="true"
+          >
             <span>
               {matches.length} of {rows.length} bookings
-            </span>
-            <span role="status">{announcement}</span>
+              <span className="sr-only">
+                {needle && ` for “${query.trim()}”`}
+                {filter !== "All statuses" && ` with status ${filter}`}.
+              </span>
+            </span>{" "}
+            {announcement && <span>{announcement}</span>}
           </div>
         )}
       </section>

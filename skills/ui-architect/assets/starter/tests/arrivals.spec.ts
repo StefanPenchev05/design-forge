@@ -1,5 +1,44 @@
 import { expect, test } from "@playwright/test";
 
+test("announces search results, status changes and clearing filters without taking focus", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const list = page.getByRole("region", { name: "Guest list" });
+  const updates = list.getByRole("status", { name: "Booking updates" });
+  const search = list.getByRole("searchbox", { name: "Search bookings" });
+  const status = list.getByRole("combobox", { name: "Booking status" });
+  await expect(updates).toHaveAttribute("aria-live", "polite");
+  await expect(updates).toHaveAttribute("aria-atomic", "true");
+
+  await search.fill("Mara");
+  await expect(updates).toHaveText("1 of 7 bookings for “Mara”.");
+  await expect(search).toBeFocused();
+  await search.fill("Amira");
+  await expect(updates).toHaveText("1 of 7 bookings for “Amira”.");
+  await search.fill("missing guest");
+  await expect(updates).toHaveText("0 of 7 bookings for “missing guest”.");
+  await expect(search).toBeFocused();
+
+  await search.fill("");
+  await search.press("Tab");
+  await status.press("e");
+  await expect(updates).toHaveText("4 of 7 bookings with status Expected.");
+  await expect(status).toBeFocused();
+  await search.fill("Mara");
+  await expect(updates).toHaveText("0 of 7 bookings for “Mara” with status Expected.");
+  await search.press("Tab");
+  await status.press("Tab");
+  await expect(list.getByRole("button", { name: "Clear filters" })).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(updates).toHaveText("7 of 7 bookings. Filters cleared.");
+  await expect(search).toBeFocused();
+  await expect(search).toHaveValue("");
+  await expect(status).toHaveValue("All statuses");
+  await search.fill("Mara");
+  await expect(updates).toHaveText("1 of 7 bookings for “Mara”.");
+});
+
 test("filter, keyboard inspection and check-in update both queue and desk totals", async ({
   page,
 }) => {
@@ -29,7 +68,11 @@ test("filter, keyboard inspection and check-in update both queue and desk totals
   await page.keyboard.press("Enter");
   await expect(dialog).toHaveCount(0);
   await expect(search).toBeFocused();
-  await expect(page.getByRole("status")).toHaveText("Amira Benali checked in.");
+  const list = page.getByRole("region", { name: "Guest list" });
+  await expect(list.getByRole("status")).toHaveCount(1);
+  await expect(list.getByRole("status", { name: "Booking updates" })).toHaveText(
+    "0 of 7 bookings for “AH-2043” with status Expected. Amira Benali checked in.",
+  );
   await expect(page.getByText("No bookings match these filters.")).toBeVisible();
   const summary = page.locator("dl").first();
   await expect(summary.locator("div").filter({ hasText: "Expected" }).locator("dd")).toHaveText(
@@ -58,7 +101,9 @@ test("shows an in-flight load, recovers from a failed response, and handles an e
     await route.fulfill({ status: 503, body: "" });
   });
   await page.goto("/");
-  await expect(page.getByRole("status")).toHaveText("Loading arrivals…");
+  await expect(page.getByRole("region", { name: "Guest list" }).getByRole("status")).toHaveText(
+    "Loading arrivals…",
+  );
   release();
   await expect(page.getByRole("alert")).toBeVisible();
   await page.unroute(arrivals);
