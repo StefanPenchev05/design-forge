@@ -1,9 +1,65 @@
 [
-  { "id": "AH-2041", "guest": "Mara Chen", "room": "04 · Garden", "time": "12:30", "nights": 2, "status": "Checked in", "note": "Requested a quiet room facing the courtyard." },
-  { "id": "AH-2042", "guest": "Felix Hartmann", "room": "12 · Loft", "time": "13:15", "nights": 3, "status": "Checked in", "note": null },
-  { "id": "AH-2043", "guest": "Amira Benali", "room": "08 · Terrace", "time": "14:00", "nights": 2, "status": "Expected", "note": "Arriving by train. Please hold luggage at the desk before check-in." },
-  { "id": "AH-2044", "guest": "Julian Reyes", "room": "06 · Garden", "time": "14:45", "nights": 1, "status": "Expected", "note": null },
-  { "id": "AH-2045", "guest": "Elisabeth van der Meer", "room": null, "time": "15:30", "nights": 4, "status": "Expected", "note": "Twin-bed setup requested. The shift lead will assign the room on arrival." },
-  { "id": "AH-2046", "guest": "Leon Okafor", "room": "14 · Loft", "time": "16:00", "nights": 2, "status": "Cancelled", "note": "Travel dates changed." },
-  { "id": "AH-2047", "guest": "Sofia Moretti", "room": "10 · Terrace", "time": "16:45", "nights": 3, "status": "Expected", "note": null }
+  {
+    "id": "AH-2041",
+    "guest": "Mara Chen",
+    "room": "04 · Garden",
+    "time": "12:30",
+    "nights": 2,
+    "status": "Checked in",
+    "note": "Requested a quiet room facing the courtyard."
+  },
+  {
+    "id": "AH-2042",
+    "guest": "Felix Hartmann",
+    "room": "12 · Loft",
+    "time": "13:15",
+    "nights": 3,
+    "status": "Checked in",
+    "note": null
+  },
+  {
+    "id": "AH-2043",
+    "guest": "Amira Benali",
+    "room": "08 · Terrace",
+    "time": "14:00",
+    "nights": 2,
+    "status": "Expected",
+    "note": "Arriving by train. Please hold luggage at the desk before check-in."
+  },
+  {
+    "id": "AH-2044",
+    "guest": "Julian Reyes",
+    "room": "06 · Garden",
+    "time": "14:45",
+    "nights": 1,
+    "status": "Expected",
+    "note": null
+  },
+  {
+    "id": "AH-2045",
+    "guest": "Elisabeth van der Meer",
+    "room": null,
+    "time": "15:30",
+    "nights": 4,
+    "status": "Expected",
+    "note": "Twin-bed setup requested. The shift lead will assign the room on arrival."
+  },
+  {
+    "id": "AH-2046",
+    "guest": "Leon Okafor",
+    "room": "14 · Loft",
+    "time": "16:00",
+    "nights": 2,
+    "status": "Cancelled",
+    "note": "Travel dates changed."
+  },
+  {
+    "id": "AH-2047",
+    "guest": "Sofia Moretti",
+    "room": "10 · Terrace",
+    "time": "16:45",
+    "nights": 3,
+    "status": "Expected",
+    "note": null
+  }
 ]

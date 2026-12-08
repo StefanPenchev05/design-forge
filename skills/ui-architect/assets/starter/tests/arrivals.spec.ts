@@ -1,12 +1,14 @@
 import { expect, test } from "@playwright/test";
 
-test("filter, keyboard inspection and check-in update both queue and desk totals", async ({ page }) => {
+test("filter, keyboard inspection and check-in update both queue and desk totals", async ({
+  page,
+}) => {
   await page.goto("/");
   const search = page.getByRole("searchbox", { name: "Search bookings" });
   await search.fill("AH-2043");
   await page.keyboard.press("Tab");
   await expect(page.getByRole("combobox")).toBeFocused();
-  await page.keyboard.press("ArrowDown");
+  await page.keyboard.press("e");
   await expect(page.getByRole("combobox")).toHaveValue("Expected");
   const guest = page.getByRole("button", { name: "View Amira Benali" });
   await page.keyboard.press("Tab");
@@ -30,8 +32,12 @@ test("filter, keyboard inspection and check-in update both queue and desk totals
   await expect(page.getByRole("status")).toHaveText("Amira Benali checked in.");
   await expect(page.getByText("No bookings match these filters.")).toBeVisible();
   const summary = page.locator("dl").first();
-  await expect(summary.locator("div").filter({ hasText: "Expected" }).locator("dd")).toHaveText("3");
-  await expect(summary.locator("div").filter({ hasText: "Checked in" }).locator("dd")).toHaveText("3");
+  await expect(summary.locator("div").filter({ hasText: "Expected" }).locator("dd")).toHaveText(
+    "3",
+  );
+  await expect(summary.locator("div").filter({ hasText: "Checked in" }).locator("dd")).toHaveText(
+    "3",
+  );
   await page.getByRole("button", { name: "Clear filters" }).click();
   await expect(page.getByRole("row", { name: /Amira Benali/ })).toContainText("Checked in");
   await expect(page.getByText("7 of 7 bookings")).toBeVisible();
@@ -39,11 +45,15 @@ test("filter, keyboard inspection and check-in update both queue and desk totals
   await expect(page.getByRole("row", { name: /Amira Benali/ })).toContainText("Expected");
 });
 
-test("shows an in-flight load, recovers from a failed response, and handles an empty day", async ({ page }) => {
+test("shows an in-flight load, recovers from a failed response, and handles an empty day", async ({
+  page,
+}) => {
   const arrivals = /\/assets\/arrivals-[^/]+\.json$/;
   let release!: () => void;
-  const gate = new Promise<void>(resolve => { release = resolve; });
-  await page.route(arrivals, async route => {
+  const gate = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await page.route(arrivals, async (route) => {
     await gate;
     await route.fulfill({ status: 503, body: "" });
   });
@@ -55,7 +65,7 @@ test("shows an in-flight load, recovers from a failed response, and handles an e
   await page.getByRole("button", { name: "Retry load" }).click();
   await page.getByRole("button", { name: "Review next arrival" }).click();
   await expect(page.getByRole("dialog", { name: "Amira Benali" })).toBeVisible();
-  await page.route(arrivals, route => route.fulfill({ json: [] }));
+  await page.route(arrivals, (route) => route.fulfill({ json: [] }));
   await page.reload();
   await expect(page.getByText("No arrivals scheduled for this date.")).toBeVisible();
   await expect(page.getByRole("button", { name: "Review next arrival" })).toHaveCount(0);
@@ -65,18 +75,28 @@ for (const width of [320, 390, 768, 1440]) {
   test(`board and details fit at ${width}px in both themes`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     const failures: string[] = [];
-    page.on("pageerror", error => failures.push(error.message));
-    page.on("requestfailed", request => failures.push(request.url()));
-    page.on("response", response => { if (!response.ok() && response.status() >= 400) failures.push(response.url()); });
+    page.on("pageerror", (error) => failures.push(error.message));
+    page.on("requestfailed", (request) => failures.push(request.url()));
+    page.on("response", (response) => {
+      if (!response.ok() && response.status() >= 400) failures.push(response.url());
+    });
     await page.goto("/");
     const guest = page.getByRole("button", { name: "View Elisabeth van der Meer" });
     await expect(guest).toBeVisible();
     await page.evaluate(() => document.fonts.ready);
-    expect(await page.evaluate(() => [...document.fonts].some(font => font.family.includes("Inter") && font.status === "loaded"))).toBe(true);
+    expect(
+      await page.evaluate(() =>
+        [...document.fonts].some(
+          (font) => font.family.includes("Inter") && font.status === "loaded",
+        ),
+      ),
+    ).toBe(true);
     for (const theme of ["light", "dark"]) {
       if (theme === "dark") await page.getByRole("button", { name: "Use dark theme" }).click();
       await expect(page.locator("html")).toHaveAttribute("data-theme", theme);
-      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(
+        true,
+      );
       await guest.click();
       const dialog = page.getByRole("dialog");
       await expect(dialog).toContainText("Unassigned");
