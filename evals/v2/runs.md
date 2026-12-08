@@ -4,13 +4,13 @@ These trials generate interfaces from [five fixed briefs](briefs/). The reading 
 
 ## Input and isolation
 
-Run from the maintainer checkout with Python 3.12+, Git, npm and an authenticated Codex CLI. The generator starts a new process in each temporary Git root. It uses `--ignore-user-config` and `--ignore-rules`, the workspace-write sandbox, one turn, a 240-second wall-time limit, `gpt-6.2-astra` and medium reasoning. Each arm can use the installed dependencies and local Chromium. The generator checks the actual CLI startup messages, working directory and model settings in the retained session. A baseline with inherited ui-architect guidance cannot support a clean comparison.
+The historical runner started a separate Codex process in each temporary Git root with `--ignore-user-config`, `--ignore-rules`, the workspace-write sandbox, one turn, a 240-second limit, `gpt-6.2-astra` and medium reasoning. Its prompts advertised local Chromium without a capability test. All seven agent reports describe blocked local preview or browser access. The agents used available code and static checks. The external reviewer subsequently ran the completed apps in a different environment. Generation-time visual inspection and repair were unverified. Each arm's [retained files](results/) include its agent report, prompt and manifest.
 
 The existing-product input comes from `a994923bc4eedfe0ab00f34173a236b75833cba4:skills/ui-architect/assets/starter`. The neutral input removes the booking code and tests, keeps the React/Vite toolchain and lockfile dependencies, and starts with an empty main region. The [runner](run.py) pins both transformations and creates identical commits for each matched pair. Only treatment workspaces get a complete repository-local skill. The prompts contain the same task and tool budget. The treatment adds the explicit invocation.
 
 ## Generate a fresh run
 
-Start from an empty temporary directory and write results to a fresh destination. If the CLI is outside PATH, set `CODEX_BIN` to its absolute executable path.
+Use Python 3.12+, Git, npm and an authenticated Codex CLI. If the CLI is outside PATH, set `CODEX_BIN` to its absolute executable path. The current [runner](run.py) dispatches a capability preflight from **each arm's own app root** with the generation command, sandbox, model, tools and environment. It verifies the input build, local preview, Chromium, navigation, screenshot and visual reading of the saved image. The runner issues the generation prompt only after this check passes. A blocked arm records its reason and leaves generation unexecuted. [Current preflight outcome and targeted commands](../visual-loop/README.md)
 
 ```sh
 trials=$(mktemp -d)
@@ -19,7 +19,24 @@ python3 evals/v2/run.py prepare "$trials" "$new_results"
 python3 evals/v2/run.py generate "$trials" "$new_results"
 ```
 
-Preparation runs `npm ci` in each isolated app. Generation records the exact prompt, runtime settings, consumption and recoverable output patch per arm. The original source tree and optional compressed Git delta identify the installed skill snapshot even if a run starts from an uncommitted package. To reconstruct that snapshot, extract its recorded repository subtree with `git archive`, decompress and apply the recorded delta at the exported skill root if present, and verify the resulting Git tree hash.
+Preparation runs `npm ci` in each isolated app. Completed runs retain their exact prompts, settings, tool actions, captures and output patches. Each installed skill is identified by its Git tree, source commit and optional compressed delta.
+
+## Retrieve the historical programs
+
+The historical manifests refer to the following files at commit `58177f4b97fa2c8f60de17f9681f09a317c4b644`. From the repository root, extract them into a temporary directory and compare their SHA-256 digests.
+
+```sh
+historical=$(mktemp -d)
+ref=58177f4b97fa2c8f60de17f9681f09a317c4b644
+git show "${ref}:evals/v2/run.py" > "$historical/run.py"
+git show "${ref}:evals/v2/reviewer.mjs" > "$historical/reviewer.mjs"
+shasum -a 256 "$historical/run.py" "$historical/reviewer.mjs"
+```
+
+| Historical file | SHA-256 |
+| --- | --- |
+| Runner | `bcb8af9f4724cf97490b274093438d325b35718f06bde9fbc510d6946936dfcd` |
+| Reviewer | `c71cd9527def1dac6f5484edda9775d0affcb84abc5992eb0acd76ef40792251` |
 
 ## Recorded generation and replay · 8 December 2026
 
@@ -52,7 +69,7 @@ git -C "$saved_skill" write-tree
 
 ## Replay the retained apps and review them
 
-Run the following from the repository root. Replay applies the recorded patches locally. Use a disposable destination for fresh screenshots to preserve the recorded evidence.
+Extract the historical reviewer with the commands above. Run the following from the repository root. Replay applies the recorded patches locally. Use a disposable destination for fresh screenshots to preserve the recorded evidence.
 
 ```sh
 replay=$(mktemp -d)
@@ -63,7 +80,7 @@ for app in "$replay"/*; do
   arm=$(basename "$app")
   case_id=${arm%--*}
   (cd "$app" && npm run build)
-  node evals/v2/reviewer.mjs "$case_id" "$app" "$captures/$arm"
+  node "$historical/reviewer.mjs" "$case_id" "$app" "$captures/$arm"
 done
 ```
 

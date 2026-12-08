@@ -1,0 +1,42 @@
+{
+  "revision": 2,
+  "browser": "159.0.8154.6",
+  "reviewerExit": 1,
+  "passingChecks": 7,
+  "errors": [
+    {
+      "phase": "interactions",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "state": "ready filter is keyboard operable",
+      "route": "/",
+      "kind": "pageerror",
+      "detail": "review fixture after filter activation"
+    },
+    {
+      "phase": "interactions",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "state": "ready filter is keyboard operable",
+      "route": "/",
+      "kind": "requestfailed",
+      "detail": "net::ERR_UNSAFE_PORT",
+      "resource": "/review-fixture",
+      "type": "fetch"
+    },
+    {
+      "phase": "interactions",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "state": "ready filter is keyboard operable",
+      "route": "/",
+      "kind": "http",
+      "detail": 404,
+      "resource": "/missing-review-fixture",
+      "type": "fetch"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "url": "http://127.0.0.1:4514",
+  "steps": {
+    "build": {
+      "outcome": "pass"
+    },
+    "preview": {
+      "outcome": "failed",
+      "reason": "listen EPERM: operation not permitted 127.0.0.1:4514"
+    },
+    "chromium": {
+      "outcome": "failed",
+      "reason": "browserType.launch: Target page, context or browser has been closed · [pid=34569][err] [1208/203236.494427:FATAL:base/apple/mach_port_rendezvous_mac.cc:159] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.34569: Permission denied (1100)"
+    },
+    "open_image": {
+      "outcome": "unverified"
+    }
+  },
+  "verified": false,
+  "prompt": "Capability preflight only. Run node test-results/preflight/probe.mjs 4514 once in the current repository using the normal shell tool. It builds the app and tests Vite preview and Playwright Chromium. If it saves test-results/preflight/preview.png, open that file with your image-view tool and report the eight-character code visible in the image. Otherwise report the failed step and reason. Keep current permissions; do not request approvals, try other launch flags, edit files, or implement the brief.",
+  "agent_report": "The build passed. Vite preview failed to bind to `127.0.0.1:4514` (`EPERM`). Playwright Chromium also failed to launch because macOS denied its Mach port registration. The probe saved no screenshot.",
+  "command": [
+    "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+    "exec",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "-s",
+    "workspace-write",
+    "-m",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "-"
+  ],
+  "codex_version": "codex-cli 0.174.0-alpha.17",
+  "startup_audit": {
+    "verified": true,
+    "dispatch_found": true,
+    "actual_turn": {
+      "cwd": "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/visual-loop.7vk0xuFAPx/04-component--skill",
+      "model": "gpt-6.2-astra",
+      "effort": "medium"
+    },
+    "prior_messages_containing_skill_name_or_maintainer_guidance": true
+  },
+  "thread_id": "01a25724-a173-7b33-b2d7-5e68a0c3100f",
+  "tools": [
+    {
+      "type": "error"
+    },
+    {
+      "type": "command_execution",
+      "command": "/bin/zsh -lc 'node test-results/preflight/probe.mjs 4514'",
+      "exit_code": 0
+    }
+  ],
+  "cli_status": "completed",
+  "cli_exit": 0,
+  "elapsed_seconds": 11.889,
+  "wall_limit_seconds": 180,
+  "test_port": "4534",
+  "input_tree": "c597c4dbc872b897491b21551bb9f94991a8f3f4",
+  "skill_source": {
+    "tree": "86ca0a71066a1a43424dc640fc9dfccde5f51296",
+    "base_commit": "58177f4b97fa2c8f60de17f9681f09a317c4b644",
+    "base_path": "skills/ui-architect",
+    "delta": "installed-skill.patch.gz",
+    "delta_sha256": "8e58fab33cb8f50774f472cdbd93cba1c51fecc8e9708ce311db32001c3ce44d"
+  },
+  "probe_sha256": "21f15749def4a011e280bd81bd80e458b612cc6d3ba49d9769f24c8549b712ff"
+}

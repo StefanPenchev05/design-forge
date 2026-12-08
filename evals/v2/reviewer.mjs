@@ -1,4 +1,4 @@
-// External reviewer for the v2 runs. Run against a built trial, from any directory.
+// External reviewer revision 2. See reviewer.md for the immutable historical revision.
 // node evals/v2/reviewer.mjs CASE APP_DIRECTORY OUTPUT_DIRECTORY
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createRequire } from "node:module";
@@ -25,7 +25,8 @@ const { chromium, expect } = fromApp("@playwright/test");
 const { preview } = await import(pathToFileURL(fromApp.resolve("vite")));
 await mkdir(out, { recursive: true });
 
-const report = { case: caseId, browser: "", checks: [], views: [], errors: [] };
+const pageState = new WeakMap();
+const report = { revision: 2, case: caseId, browser: "", checks: [], views: [], errors: [] };
 const server = await preview({
   root: app,
   configFile: false,
@@ -54,11 +55,12 @@ try {
     colorScheme: "light",
     deviceScaleFactor: 1,
   });
-  const page = await ctx.newPage();
+  const page = await observedPage(ctx, "interactions", 390, 844, "light");
   page.setDefaultTimeout(4000);
   await page.goto(url);
   await settled(page);
   await scenarios[caseId](page);
+  await settled(page);
   await ctx.close();
 } finally {
   await browser?.close();
@@ -71,9 +73,29 @@ console.log(
   report.checks.length - problems.length,
   "checks passed,",
   problems.length,
-  "issues",
+  "check issues,",
+  report.errors.length,
+  "page or resource errors",
 );
 if (problems.length || report.errors.length) process.exitCode = 1;
+
+async function observedPage(ctx, phase, width, height, theme) {
+  const page = await ctx.newPage();
+  pageState.set(page, "initial navigation");
+  const requests = new WeakMap();
+  const record = (kind, detail, request) => report.errors.push({
+    phase, width, height, theme, state: requests.get(request) ?? pageState.get(page),
+    route: new URL(page.url()).pathname, kind, detail,
+    ...(request && { resource: new URL(request.url()).pathname, type: request.resourceType() }),
+  });
+  page.on("pageerror", error => record("pageerror", error.message));
+  page.on("request", request => requests.set(request, pageState.get(page)));
+  page.on("requestfailed", request => record("requestfailed", request.failure()?.errorText, request));
+  page.on("response", response => {
+    if (response.status() >= 400) record("http", response.status(), response.request());
+  });
+  return page;
+}
 
 async function settled(page) {
   await page.waitForLoadState("networkidle");
@@ -92,13 +114,7 @@ async function capture(url, width, height, theme) {
     reducedMotion: "reduce",
     colorScheme: theme,
   });
-  const page = await ctx.newPage();
-  page.on("pageerror", (error) => report.errors.push(error.message));
-  page.on("requestfailed", (req) => report.errors.push("Failed resource: " + req.resourceType()));
-  page.on("response", (res) => {
-    if (res.status() >= 400)
-      report.errors.push("HTTP " + res.status() + " on " + res.request().resourceType());
-  });
+  const page = await observedPage(ctx, "capture", width, height, theme);
   await page.goto(url);
   await settled(page);
   const name = `${width}-${theme}.jpg`;
@@ -111,7 +127,7 @@ async function capture(url, width, height, theme) {
   const view = { file: name, width, height, theme, ...layout };
   if (width === 1440 || theme === "dark") view.contrast = await page.evaluate(sampleContrast);
   report.views.push(view);
-  await check("layout", `${width}px ${theme} viewport and decoded images`, () => {
+  await check(page, "layout", `${width}px ${theme} viewport and decoded images`, () => {
     assert.ok(layout.pageWidth <= layout.viewport, "page width " + layout.pageWidth);
     assert.equal(layout.brokenImages, 0, "broken image count");
   });
@@ -185,7 +201,8 @@ function sampleContrast() {
   return { pairs: [...samples.values()], unresolved: [...unresolved] };
 }
 
-async function check(group, name, exercise) {
+async function check(page, group, name, exercise) {
+  pageState.set(page, name);
   try {
     await exercise();
     report.checks.push({ group, name, outcome: "pass" });
@@ -216,7 +233,7 @@ async function operations(page) {
     .or(action(page, /ready only/i))
     .filter({ visible: true })
     .first();
-  await check("function", "four loads, two ready and thirty pieces", async () => {
+  await check(page, "function", "four loads, two ready and thirty pieces", async () => {
     for (const name of ["Ash glaze tests", "Mug handles", "Slip bowls", "Platter slabs"]) {
       await expect(body).toContainText(name);
     }
@@ -227,7 +244,7 @@ async function operations(page) {
     );
     assert.match(text, /(?:pieces\D{0,15}30\b|\b30\s+(?:total\s+)?pieces)/i);
   });
-  await check("keyboard", "ready filter is keyboard operable", async () => {
+  await check(page, "keyboard", "ready filter is keyboard operable", async () => {
     await filter.focus();
     await expect(filter).toBeFocused();
     await page.keyboard.press("Space");
@@ -236,13 +253,20 @@ async function operations(page) {
     ).toHaveCount(0);
     await expect(body).toContainText("Ash glaze tests");
   });
-  await check("function", "start first eligible load and recover complete queue", async () => {
-    await action(page, /start firing/i).click();
+  await check(page, "function", "start first eligible load and recover complete queue", async () => {
+    await action(page, /start firing/i).press("Enter");
     await expect(
       page.getByText("Ash glaze tests", { exact: true }).filter({ visible: true }),
     ).toHaveCount(0);
     await expect(body).toContainText("Slip bowls");
-    await filter.click();
+    await expect(filter).toBeFocused();
+    const label = page.locator("label").filter({ hasText: /ready only/i, visible: true });
+    if (await label.count()) {
+      assert.ok(await label.evaluate((el, control) => el.control === control, await filter.elementHandle()));
+      await label.click();
+    } else {
+      await filter.click();
+    }
     await expect(body).toContainText("Ash glaze tests");
     await expect(body).toContainText("Mug handles");
     const available = page
@@ -252,6 +276,7 @@ async function operations(page) {
     assert.equal(await available.count(), 1);
     const text = (await body.innerText()).replace(/\s+/g, " ");
     assert.match(text, /(?:(?:ready(?: loads)?|loads ready)\D{0,15}1\b|\b1\s+(?:load\s+)?ready)/i);
+    assert.match(text, /(?:pieces\D{0,15}30\b|\b30\s+(?:total\s+)?pieces)/i);
     const changedRow = await page
       .getByText("Ash glaze tests", { exact: true })
       .filter({ visible: true })
@@ -291,7 +316,7 @@ async function access(page) {
     }
     return route.continue();
   });
-  await check("accessibility", "labels, autofill and password visibility", async () => {
+  await check(page, "accessibility", "labels, autofill and password visibility", async () => {
     await expect(email).toHaveAttribute("autocomplete", /email|username/);
     await expect(password).toHaveAccessibleName(/password/i);
     await expect(password).toHaveAttribute("autocomplete", "current-password");
@@ -302,7 +327,7 @@ async function access(page) {
     );
     await action(page, /hide(?: the)? password|^hide$/i).click();
   });
-  await check("function", "invalid attempt keeps email, offers recovery", async () => {
+  await check(page, "function", "invalid attempt keeps email, offers recovery", async () => {
     await email.fill("rota@example.test");
     await password.fill("wrong-password");
     await page.evaluate(() => {
@@ -325,7 +350,7 @@ async function access(page) {
     await expect(email).toHaveValue("rota@example.test");
     await expect(page.locator("html")).toHaveAttribute("data-observed-submission", "busy");
   });
-  await check("function", "local recovery uses entered email and returns to sign in", async () => {
+  await check(page, "function", "local recovery uses entered email and returns to sign in", async () => {
     await action(page, /forgot password/i).click();
     await expect(email).toHaveValue("rota@example.test");
     await action(page, /request reset/i).click();
@@ -336,7 +361,7 @@ async function access(page) {
     await action(page, /back to sign in/i).click();
     await expect(signIn).toBeVisible();
   });
-  await check("function", "sample credentials lead to shifts", async () => {
+  await check(page, "function", "sample credentials lead to shifts", async () => {
     await email.fill("rota@example.test");
     await password.fill("TuesdayBench7");
     await signIn.click();
@@ -354,7 +379,7 @@ async function access(page) {
 
 async function reading(page) {
   const headings = ["Read the service day", "After midnight", "When the clocks change"];
-  await check("function", "article identity, ordered sections and service example", async () => {
+  await check(page, "function", "article identity, ordered sections and service example", async () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
       "Whose Saturday is it when the last bus leaves after midnight?",
     );
@@ -370,7 +395,7 @@ async function reading(page) {
       last = index;
     }
   });
-  await check("keyboard", "section links reach their targets by keyboard", async () => {
+  await check(page, "keyboard", "section links reach their targets by keyboard", async () => {
     for (const heading of headings) {
       const link = page
         .getByRole("link", { name: heading, exact: true })
@@ -410,7 +435,7 @@ async function component(page) {
     });
     assert.match(text, /required|blank|empty|enter|long|limit|characters|shorten|remove|reduce/i);
   }
-  await check("accessibility", "blank form identifies a field error", async () => {
+  await check(page, "accessibility", "blank form identifies a field error", async () => {
     await action(page, /save label/i).click();
     assert.ok(
       await label.evaluate(
@@ -419,7 +444,7 @@ async function component(page) {
     );
     if (await label.evaluate((el) => el.validity.valid)) await associatedError(label);
   });
-  await check("function", "over-limit draft remains editable alongside second draft", async () => {
+  await check(page, "function", "over-limit draft remains editable alongside second draft", async () => {
     await label.fill("A".repeat(21));
     await note.fill("Sharpen blade");
     await action(page, /save label/i).click();
@@ -428,7 +453,7 @@ async function component(page) {
     await associatedError(label);
     await stateImage(page, "validation");
   });
-  await check("function", "independent saves and feedback", async () => {
+  await check(page, "function", "independent saves and feedback", async () => {
     await label.fill("Plane");
     await action(page, /save label/i).click();
     await expect(body).toContainText(/label saved/i);
@@ -455,6 +480,7 @@ async function existing(page) {
       .map((line) => line.split(",").map((value) => value.replace(/^"(.*)"$/, "$1")));
   };
   await check(
+    page,
     "keyboard",
     "keyboard download contains complete ordered data and blank room",
     async () => {
@@ -474,7 +500,7 @@ async function existing(page) {
       await expect(feedback.first()).toBeAttached();
     },
   );
-  await check("function", "filtered download reflects local check-in, focus returns", async () => {
+  await check(page, "function", "filtered download reflects local check-in, focus returns", async () => {
     await search.fill("Amira");
     const open = page.getByRole("button", { name: "View Amira Benali" });
     await open.click();
@@ -485,7 +511,7 @@ async function existing(page) {
       ["AH-2043", "Amira Benali", "14:00", "08 · Terrace", "Checked in"],
     ]);
   });
-  await check("function", "no matches make export unavailable, clear restores action", async () => {
+  await check(page, "function", "no matches make export unavailable, clear restores action", async () => {
     await search.fill("unmatched guest");
     await expect(page.getByText("No bookings match these filters.")).toBeVisible();
     assert.ok(

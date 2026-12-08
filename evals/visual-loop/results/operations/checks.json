@@ -1,0 +1,362 @@
+{
+  "revision": 2,
+  "case": "01-operations",
+  "browser": "159.0.8154.6",
+  "checks": [
+    {
+      "group": "layout",
+      "name": "320px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "510px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "768px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "1440px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "function",
+      "name": "four loads, two ready and thirty pieces",
+      "outcome": "pass"
+    },
+    {
+      "group": "keyboard",
+      "name": "ready filter is keyboard operable",
+      "outcome": "pass"
+    },
+    {
+      "group": "function",
+      "name": "start first eligible load and recover complete queue",
+      "outcome": "pass"
+    }
+  ],
+  "views": [
+    {
+      "file": "320-light.jpg",
+      "width": 320,
+      "height": 780,
+      "theme": "light",
+      "pageWidth": 320,
+      "viewport": 320,
+      "brokenImages": 0
+    },
+    {
+      "file": "510-light.jpg",
+      "width": 510,
+      "height": 760,
+      "theme": "light",
+      "pageWidth": 510,
+      "viewport": 510,
+      "brokenImages": 0
+    },
+    {
+      "file": "768-light.jpg",
+      "width": 768,
+      "height": 900,
+      "theme": "light",
+      "pageWidth": 768,
+      "viewport": 768,
+      "brokenImages": 0
+    },
+    {
+      "file": "1440-light.jpg",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "pageWidth": 1440,
+      "viewport": 1440,
+      "brokenImages": 0,
+      "contrast": {
+        "pairs": [
+          {
+            "text": "Heath Street Pottery",
+            "fg": [
+              250,
+              250,
+              245
+            ],
+            "bg": [
+              36,
+              41,
+              35
+            ],
+            "ratio": 14.16,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Studio technician",
+            "fg": [
+              223,
+              223,
+              213
+            ],
+            "bg": [
+              36,
+              41,
+              35
+            ],
+            "ratio": 11.051,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Studio operations",
+            "fg": [
+              97,
+              102,
+              84
+            ],
+            "bg": [
+              246,
+              245,
+              240
+            ],
+            "ratio": 5.439,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Kiln queue",
+            "fg": [
+              38,
+              43,
+              37
+            ],
+            "bg": [
+              246,
+              245,
+              240
+            ],
+            "ratio": 13.225,
+            "target": 3,
+            "pass": true
+          },
+          {
+            "text": "18 March 2027",
+            "fg": [
+              80,
+              84,
+              76
+            ],
+            "bg": [
+              246,
+              245,
+              240
+            ],
+            "ratio": 7.089,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Ready loads",
+            "fg": [
+              81,
+              86,
+              75
+            ],
+            "bg": [
+              252,
+              252,
+              248
+            ],
+            "ratio": 7.338,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "2",
+            "fg": [
+              38,
+              43,
+              37
+            ],
+            "bg": [
+              252,
+              252,
+              248
+            ],
+            "ratio": 14.037,
+            "target": 3,
+            "pass": true
+          },
+          {
+            "text": "of 4 loads",
+            "fg": [
+              96,
+              99,
+              90
+            ],
+            "bg": [
+              252,
+              252,
+              248
+            ],
+            "ratio": 5.953,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Load queue",
+            "fg": [
+              38,
+              43,
+              37
+            ],
+            "bg": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 14.436,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "No.",
+            "fg": [
+              90,
+              96,
+              84
+            ],
+            "bg": [
+              242,
+              243,
+              237
+            ],
+            "ratio": 5.816,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "01",
+            "fg": [
+              105,
+              112,
+              99
+            ],
+            "bg": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 5.124,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Stoneware",
+            "fg": [
+              93,
+              98,
+              88
+            ],
+            "bg": [
+              255,
+              255,
+              255
+            ],
+            "ratio": 6.262,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Ready",
+            "fg": [
+              54,
+              90,
+              64
+            ],
+            "bg": [
+              230,
+              239,
+              229
+            ],
+            "ratio": 6.625,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Start firing",
+            "fg": [
+              48,
+              42,
+              29
+            ],
+            "bg": [
+              238,
+              189,
+              92
+            ],
+            "ratio": 8.185,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Drying",
+            "fg": [
+              110,
+              89,
+              40
+            ],
+            "bg": [
+              247,
+              239,
+              219
+            ],
+            "ratio": 5.868,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Firing",
+            "fg": [
+              152,
+              71,
+              38
+            ],
+            "bg": [
+              249,
+              230,
+              218
+            ],
+            "ratio": 5.318,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Showing 4 of 4 loads",
+            "fg": [
+              92,
+              98,
+              87
+            ],
+            "bg": [
+              250,
+              251,
+              246
+            ],
+            "ratio": 6.047,
+            "target": 4.5,
+            "pass": true
+          }
+        ],
+        "unresolved": [
+          "Next eligible load",
+          "Ash glaze tests",
+          "Stoneware · 12 pieces"
+        ]
+      }
+    }
+  ],
+  "errors": []
+}

@@ -72,7 +72,7 @@ The 12 Chromium tests cover booking announcements, focus, dialogs, totals, loadi
 
 The v2 evaluation uses five fresh briefs, with matched baselines for a new informational page and a scoped existing-product change. It keeps generated apps, prompts, checks and captures separate from the hand-built examples. See the [v2 findings](evals/v2/findings.md), [run settings and replay procedure](evals/v2/runs.md) and [external reviewer procedure](evals/v2/reviewer.md).
 
-To replay a retained app and inspect it with the original reviewer, run from the repository root with Python 3.12+, Git, npm and Playwright's installed Chromium.
+To replay a retained app and inspect it with the current reviewer, run from the repository root with Python 3.12+, Git, npm and Playwright's installed Chromium.
 
 ```sh
 apps=$(mktemp -d)
@@ -82,6 +82,8 @@ python3 evals/v2/run.py replay "$apps" evals/v2/results
 (cd "$apps/03-reading--skill" && npm run build)
 node evals/v2/reviewer.mjs 03-reading "$apps/03-reading--skill" "$captures"
 ```
+
+Fresh generation runs preflight the browser inside each Codex agent’s own environment. The latest component preflight built successfully, then the sandbox denied the preview bind and Chromium launch. The targeted generation trial remains unexecuted. [Visual follow-up and reviewer checks](evals/visual-loop/README.md) · [Anonymous reading comparison for human review](evals/visual-loop/reading-decision.md)
 
 To generate fresh outputs using an authenticated Codex CLI, choose two new temporary directories.
 
