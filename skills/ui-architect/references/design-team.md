@@ -57,20 +57,9 @@ Select one direction when the developer has delegated the choice. If a direction
 
 ## Carry the decision into implementation
 
-Extend the existing [design contract](design-contract.md), rather than creating a parallel specification. A concise decision table or bullets in the working plan usually suffice:
+Return the director's contribution to the [shared design contract](design-contract.md#shared-handoff-for-substantial-work). Include the selected structure, visual roles, behavior, responsive changes, rejected alternative, evidence, uncertainty and first rendered check. Tie the recommendation to the current brief revision.
 
-| Decision field | Required content |
-| --- | --- |
-| Chosen direction | Name, primary user/task, and the strongest reason for selection. |
-| Structure | Navigation, dominant region, overview/detail relationship, content order and density. |
-| Expression | Colour and typography roles, imagery and any purposeful distinctive detail. Mark proposed values as proposals. |
-| Behaviour | Relevant states, focus/keyboard behaviour, narrow-screen transformation and reduced motion where applicable. |
-| Alternatives | Rejected candidate and concrete tradeoff; do not merge incompatible shells or workflows. |
-| Evidence and uncertainty | Source/artifact identifiers, brief revision, assumptions and unresolved checks. |
-| Implementation needs | Required component behaviour and semantics; actual library selection belongs to the project's selection workflow. |
-| Review target | What the first rendered slice must establish and what would justify revising the direction. |
-
-Pass requirements such as persistent selection, editable rows, accessible dialogs or long-form reading to the component-selection workflow. Do not nominate or replace libraries in this creative module. If implementation constraints invalidate a proposal, revisit the affected choice and record the reason.
+The lead takes requirements such as persistent selection, editable rows, accessible dialogs or long-form reading to [technical selection](library-selection.md) when applicable. Return the resulting foundation to that same contract. If a feasibility gate fails, give the design owner the specific constraint and revise only the affected decision.
 
 Implement the smallest representative slice of the primary task before spreading a new direction across every screen. Use the existing [rendered review](visual-review.md) to inspect actual outputs, repair observed defects and recheck. The director may review real captures using the optional review prompt; another agent is not mandatory for each iteration.
 

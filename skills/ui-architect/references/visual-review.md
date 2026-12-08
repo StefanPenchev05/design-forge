@@ -1,5 +1,7 @@
 # Rendered review
 
+Use the evidence available for the requested deliverable. For a review-only request, inspect the supplied views or app and report findings with suggested repairs. Apply repairs and rerun checks when implementation is in scope. In a decision exercise, record the checks as targets.
+
 1. Read the project's scripts and run the relevant type, lint, build and behavior commands with its lockfile's package manager. Start the actual app. Record which fixture and route you opened.
 2. Use deterministic data, dates and locale when comparing runs. Wait for loaded content, document.fonts.ready and significant images to decode. Check the selected font was requested and loaded, image natural sizes, CSS backgrounds, icon rendering and failed network requests.
 3. Inspect the actual screenshots or rendered viewport at representative narrow, medium and wide widths (about 390, 768 and 1440 CSS pixels), plus 320px where reflow matters in every supported theme. Add a width where a label, column or action first collides. Inspect hierarchy, line length, typography, alignment, spacing, status distinctions and control density. Check both document scrollWidth and visible clipping inside containers.
@@ -24,3 +26,15 @@ Name the viewport, theme, state and element. Separate reproducible behavior, mea
 - What is the most consequential visible defect, if one is present?
 
 Use **acceptable**, **needs revision**, or **unreviewed** with a reason. For example, “Needs revision at 510px: the status filter compresses the input until its placeholder clips. Wrap filters and retest immediately above and below the collision.” A human preference remains pending until a person compares the outputs.
+
+## Critique the design against the job
+
+| Inspect in the actual view | Question that can lead to a correction |
+| --- | --- |
+| Identity and content | With the logo covered, what in the arrangement, type or imagery still speaks to this particular task? If the page could sell any product, try bringing its actual object or evidence to the opening. |
+| Hierarchy and balance | Does the next action compete with a brighter status block, large heading or decorative image? Try changing one region's weight or placement. Recheck the next region at the width where the order changes. |
+| Grouping and rhythm | Do adjacent cards contain peer objects people compare, or does each border split one continuous task? Retain useful boundaries. Test a shared baseline, one section rule or a quieter supporting region where the layout repeats without purpose. |
+| Type and geometry | Do numbers, labels, curves, padding and focus rings express the same role across screens? Read real text at both extremes of width. Repair the shared variant when the same defect repeats. |
+| Effects and motion | What does the gradient, shadow, texture or transition tell someone about material, depth or state? Watch it with the task underway, then check the still version. Reduce an effect that obscures a label or delays a decision. |
+
+For each consequential finding, identify the element and state, describe the observed problem, explain its user impact and propose a concrete correction. Give the recheck that could confirm or overturn the judgment. For example, “At phone width the figure caption sits below the next story's headline. A reader can attribute the evidence to the wrong story. Group the caption with its figure and check both the long-caption and missing-image cases.” Record a repair as verified only after inspecting the revised state.

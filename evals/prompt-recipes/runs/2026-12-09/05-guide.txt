@@ -1,0 +1,21 @@
+## Cutbank Editions · shared design contract
+
+**Choose an open two-panel spread for *Where the river used to run*.** Give the wider photograph the most space, mark the area to inspect, and place an enlargement beside it. Both views come from one exposure. A draggable comparison would hide part of the evidence and could suggest a before-and-after sequence. The spread lets a reader look back and forth while keeping their place.
+
+| Element | Developer decision |
+|---|---|
+| Opening | Set “Cutbank Editions” above the working title. Introduce the product in one line: “A fold-out river guide. Start by tracing the present channel through the wide photograph.” Move directly into the spread. |
+| Wider setting | Show the full, unfiltered `river.webp` at its native 1350 × 844 proportions. Caption it “Present channel” and orient the reader to the broad channel running from the upper right toward the lower middle. Use a fine, visible outline to locate the detail. |
+| Detail and field note | Enlarge the outlined area in the same orientation. Keep both ends of the curved trace, the intervening ground and a stretch of the present channel in view so the reader can compare widths within one panel. Set the field note beneath it: “Look for a disconnected curve about as wide as the present channel. One photograph cannot date the cutoff.” Keep “Image: USGS/NASA” with that explanation. |
+| Visual and responsive treatment | Use a serif title, plain sans-serif captions and dark ink on warm paper. Align the images along their top edge and use the gutter as the fold. When either view becomes too small to read, stack the context figure first and the detail with its note second. Keep each caption attached to its image. |
+| Component strategy and action | Use native HTML and the site’s CSS entry point. Shared includes own the imprint and common page framing. The page owns two `figure`/`figcaption` pairs with distinct descriptive alt text. Define the crop bounds once for both the locator and enlargement. End the field note with an underlined **Open the printable sample** link to `/sample/`. This requires no specialist component, client state or script. |
+
+**Crop decision.** The researcher identified the open horseshoe just right of center, near source pixel `(1010, 520)`. The separate design director inspected the image and found that parts of this trace appear narrower than the present channel. Use it as the first crop to proof. The editor specified the recognition clue and left the exact bend open.
+
+**Verify on the first render.**
+
+- Ask a first-time reader to trace the present channel, find the enlarged bend in the full frame, and point out the gap and comparable widths. If the crop cannot show all three, revise the crop and locator together before finalizing its caption.
+- Check the side-by-side spread, a 320 CSS-pixel viewport, enlarged text and print preview. Preserve figure order, crop registration, captions, qualification and credit. With images unavailable, the text should still teach the comparison.
+- Measure WCAG AA contrast on the rendered paper surface, including captions and link states. Check locator visibility against the photograph, keyboard focus on the sample link and Enter activation. Verify `/sample/` when the reserved destination is available.
+
+The notes and photograph were inspected. Rendered behavior, reader comprehension, contrast and the sample destination remain unverified.

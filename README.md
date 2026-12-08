@@ -27,6 +27,8 @@ Open Codex in the target repository and invoke the skill. For a standing project
 
 **Choose a pattern from the task.** Access, forms/settings/onboarding, operational data, browse/search/detail, editorial content and product introductions each have worked choices for hierarchy, controls, reflow and recovery. A screen can combine patterns. **Choose direction from the product.** In an established app, inspect neighboring screens, tokens and interactions. For a new brief, use audience, content and available assets to choose typography, density, imagery and emphasis. Minimal SaaS is one option for a restrained workspace. [Pattern references](skills/ui-architect/references/) · [Composition choices](skills/ui-architect/references/design-contract.md) · [Direction and visual references](skills/ui-architect/references/direction-and-assets.md)
 
+**Use a recipe within the discovery mode.** Preserve, Default and Explore determine how much discovery the task needs. The recipe identifies the relevant design guidance, expected deliverable and exit checks. A developer can request a scoped field correction, an editorial reading experience, a reference-led redesign or a critique without running the full workflow. For substantial work, the lead carries the selected concept and capability requirements into technical selection, then records the foundation and verification targets in the same design contract. [Prompt recipes](skills/ui-architect/references/prompt-recipes.md) · [Shared handoff](skills/ui-architect/references/design-contract.md#shared-handoff-for-substantial-work)
+
 ## Explore a direction with a designer team
 
 For a new product, an ambiguous brief or a requested creative redesign, the skill asks only questions whose answers would materially change the result. It explores two or three directions that differ in structure, hierarchy or interaction as well as visual character. Small, well-specified corrections stay proportionate. [Creative discovery and developer questions](skills/ui-architect/references/creative-discovery.md)
@@ -82,6 +84,8 @@ npm test
 The 12 Chromium tests cover booking announcements, focus, dialogs, totals, loading, retry and themes, plus local account access, recovery, article navigation and image failure, shared field states and responsive reachability. Settings, onboarding, marketing, browse/detail and Tailwind 3 have implementation guidance. Full accessibility conformance, real assistive-technology speech, other browser engines and human visual preference remain unverified. [Interaction tests](skills/ui-architect/assets/starter/tests/) · [Review contract](skills/ui-architect/references/visual-review.md)
 
 ## Reproduce the evaluations
+
+The [prompt-recipe exercises](evals/prompt-recipes/README.md) cover eight contrasting decisions, including a creative-to-technical handoff and a review-only request.
 
 The [library-selection cases and rubric](evals/library-selection/README.md) evaluate component strategy decisions in isolation, including reuse, incompatible peers, specialist features and native HTML/CSS. The portable [selection reference](skills/ui-architect/references/library-selection.md) defines the policy.
 

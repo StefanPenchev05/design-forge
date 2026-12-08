@@ -1,5 +1,9 @@
 # Actions, feedback and responsive transformations
 
+**Map the task before the controls.** Identify the objects, what users need to compare or do next and where they expect to return. Use a destination with a real URL when users need to revisit or share it. A local disclosure can reveal optional detail while retaining context. Present the facts needed for a decision together, then defer secondary settings. Check whether a first-time user can find the action from its label and position.
+
+An unusual shortcut can reduce repeated work. For a triage queue, previewing the next record in place may save a round trip. Retain a named way to open the record by keyboard, expose what changed and preserve the return position. If the shortcut hides which record is active, use a conventional list and detail route. On a phone, let detail take over the region and provide a clear return to the same item. Test long translated labels, one record and an absent optional field. Add loading, empty, retry or success feedback when the underlying task can enter those states. Static reading needs a legible path through the content.
+
 **Action priority.** Put the verb and object at the point of decision. Give secondary actions lower emphasis and navigational links real destinations. Explain what happens next when the outcome is unfamiliar. An informational article may end with a source and related reading.
 
 **Before and during submission.** Collect only the fields needed for this step. Show persistent labels and format hints before errors occur. Validate on submit, or after a completed field when an early correction helps. Preserve values after a failure, associate the message with the field, then move focus to the first invalid field or a linked error summary. Show progress at the action, keep its dimensions stable and guard against duplicate commits. Use a step count only when the sequence is known.
