@@ -1,0 +1,12 @@
+Use **four static HTML pages and one shared CSS file**. Families need to find a section, read it and print a packing list. Native links handle page and section navigation with scripting disabled, and the browser handles printing. A component library would add an update burden without simplifying those tasks.
+
+| Pattern | Developer guidance |
+|---|---|
+| Page shell | Give each page a descriptive title, one `h1` and a `main` landmark. Keep all four page links visible in a labelled `nav`, mark the current link with `aria-current="page"` and let the links wrap on small screens. |
+| Contents list | Place a list of descriptive links before the sections it covers. Link directly to stable heading IDs, using `#equipment` within a page or `page.html#equipment` across pages. Keep the ID when an editor rewords a heading so saved links still work. |
+| Reading section and photograph | Use `h2` headings and a reading column around 65 characters wide. Place each responsive photograph beside the passage it explains. Give informative images alt text and use `figcaption` for visible context or credit. |
+| Equipment list | Keep one HTML list for screen and paper. In `@media print`, retain the list title and items, hide navigation and unrelated content, and keep each item together across page breaks. Families can use the browser’s Print command. |
+
+For a four-page site, copying the same small navigation block into each page is a reasonable trade-off. The editor can update prose, photographs and equipment directly in HTML. A page rename requires updating all four navigation blocks.
+
+**Acceptance checks for the eventual build:** follow page and contents links by keyboard with scripting disabled, confirm focus stays visible and narrow-screen links wrap, check text contrast against WCAG AA, and inspect the equipment list in print preview for clipping or missing items. These checks remain unverified because no application files were supplied.

@@ -70,6 +70,8 @@ The 12 Chromium tests cover booking announcements, focus, dialogs, totals, loadi
 
 ## Reproduce the evaluations
 
+The [library-selection cases and rubric](evals/library-selection/README.md) evaluate component strategy decisions in isolation, including reuse, incompatible peers, specialist features and native HTML/CSS. The portable [selection reference](skills/ui-architect/references/library-selection.md) defines the policy.
+
 The v2 evaluation uses five fresh briefs, with matched baselines for a new informational page and a scoped existing-product change. It keeps generated apps, prompts, checks and captures separate from the hand-built examples. See the [v2 findings](evals/v2/findings.md), [run settings and replay procedure](evals/v2/runs.md) and [external reviewer procedure](evals/v2/reviewer.md).
 
 To replay a retained app and inspect it with the current reviewer, run from the repository root with Python 3.12+, Git, npm and Playwright's installed Chromium.
