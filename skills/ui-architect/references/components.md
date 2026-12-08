@@ -1,6 +1,21 @@
 # Compose from verified primitives
 
-Read the installed source or types and one caller before importing a component. Confirm its export, prop names, supported sizes and focus behavior. Prefer the app's established primitives. These examples describe the small API in this package.
+For a meaningful reusable component, work from purpose → semantic element or existing primitive → content → variants → relevant states → interaction → resizing behavior → verification. Read its implementation, types and a caller before extending the API.
+
+| Family | Decisions to make and verify |
+| --- | --- |
+| Actions | Use a button for an operation and a link for a destination. Name the object if the action repeats. Test hover, visible keyboard focus, active press and applicable disabled/busy states. Keep a pending action's footprint stable and guard against duplicate submission. |
+| Fields | Associate a persistent label, help and error text. Let the form own value/validation when it needs them. Preserve standard name, type, autocomplete, ref and event props. Exercise empty, long, invalid, corrected, read-only and optional content as applicable. |
+| Navigation | Use real hrefs, an accessible nav label when multiple regions exist, and aria-current for the current destination. Wrap long link text and preserve reading order. Test direct entry, Back and visible focus. |
+| Feedback | Distinguish an inline explanation from an announcement of a change. Put a stable live region near its subject; polite for routine results, assertive only for urgent interruptions. Test busy, error, recovery and success with the underlying state. |
+| Collections | Define identity, label and available actions for each item. Express selected state with text or semantics as well as color. Test empty, one item, many items and long/missing attributes. Select list, table or grid according to the comparison. |
+| Overlays | Use a verified popover or dialog primitive appropriate to the interruption. Name it, handle Escape, test keyboard containment for a modal and restore focus to the opener or a logical surviving control. Allow internal scrolling on a short viewport. |
+
+Limit visual variants to repeated product roles and map them to shared tokens. Prefer a small public API with meaningful content and behavior props. Keep domain actions and persistence in the owner. Extract a shared component when multiple contexts need the same contract or responsibilities genuinely differ. A static caption needs typography and wrapping checks; state controls belong to interactive components.
+
+The [labeled field](../assets/starter/src/ui/TextField.tsx) shares IDs and help/error associations across [account access](../assets/starter/src/examples/Account.tsx) and [component states](../assets/starter/src/examples/Components.tsx). Test the same public component in both contexts.
+
+## Examples from the booking board
 
 - **Shell.** Use a landmark header, a skip link and a main region. Put global controls in a consistent place. Render navigation only for actual destinations. Labels on icon buttons should name their action. See the [front-desk shell](../assets/starter/src/Shell.tsx).
 - **Page header.** Use one h1. Group the date or scope with it and let the primary action wrap below on a narrow screen. A header can lead straight into a table when scanning records is the job. See the [arrivals page](../assets/starter/src/App.tsx).

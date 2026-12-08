@@ -1,6 +1,6 @@
 # Minimal SaaS preset
 
-Use these starting values for an unbranded product. Match an established system when one exists. The starter's [theme and role mappings](../assets/starter/src/styles.css) show a complete light/dark example.
+Use these starting values when a restrained SaaS workspace fits the brief and task. Match an established system when one exists. The starter's [theme and role mappings](../assets/starter/src/styles.css) show a complete light/dark example.
 
 | Role | Starting point |
 | --- | --- |
@@ -14,6 +14,6 @@ Use these starting values for an unbranded product. Match an established system 
 
 **Correct.** A status pill presents “Expected” with matching semantic foreground and background. **Incorrect.** A yellow dot is the only status cue. The label carries meaning without color.
 
-**Correct.** Set a chart bar's width from its value and its fill from a chart role. **Incorrect.** Give every button its own inline hex color. Shared roles let both themes apply a single decision.
+**Correct.** Set a chart bar's width from its value and its fill from a chart role. **Incorrect.** Give every button its own inline hex color. Shared roles carry one decision across the supported themes.
 
 **Correct.** Label a field and display its validation message next to it. **Incorrect.** Rely on a placeholder that vanishes while typing. The user needs the label during correction.

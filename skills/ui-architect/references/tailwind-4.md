@@ -16,4 +16,4 @@ Inspect the lockfile, CSS entry point, theme selector and current plugin. Vite p
 
 Now `bg-surface text-surface-foreground` resolves the semantic variables where the element is rendered. The selector for a manual theme toggle must cover portals as well as the app root. Align any `dark:` utilities with that selector, for example `@custom-variant dark (&:where(.dark, .dark *));`.
 
-Version and representation are independent. If the existing variable stores raw HSL channels, map it with `hsl(var(--surface))`. With a complete color, use `var(--surface)`. Check actual computed backgrounds and text after toggling the theme. The [starter theme](../assets/starter/src/styles.css) uses complete values.
+Version and representation are independent. If the existing variable stores raw HSL channels, map it with `hsl(var(--surface))`. With a complete color, use `var(--surface)`. Check actual computed backgrounds and text in each supported theme. The [starter theme](../assets/starter/src/styles.css) uses complete values.

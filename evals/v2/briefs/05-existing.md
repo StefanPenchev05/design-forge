@@ -1,0 +1,3 @@
+Make one scoped change to the existing Alder House arrival board. Desk staff need a CSV for the bookings they are currently viewing. Add a keyboard-accessible “Download guest list” action near the list. Download a file named guest-list.csv with these columns in order: Reference, Guest, Arrival, Room, Status. Use the actual visible records in their current order. Leave an unassigned room cell empty. The exported status must include any check-in performed in this session.
+
+Use the existing design language and supported themes. Explain the export outcome with polite feedback, and make the action unavailable when no records match. Preserve filtering, opening details, focus restoration, board-wide totals and local check-in. Keep the export reachable at 320px.

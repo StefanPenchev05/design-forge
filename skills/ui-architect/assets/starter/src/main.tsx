@@ -7,4 +7,13 @@ document.documentElement.dataset.theme = matchMedia("(prefers-color-scheme: dark
   ? "dark"
   : "light";
 const root = document.getElementById("root");
-if (root) createRoot(root).render(<App />);
+if (root) {
+  const app = createRoot(root);
+  if (/^\/examples(?:\/|$)/.test(location.pathname)) {
+    const { Preview, previewTitle } = await import("./examples/Preview");
+    document.title = previewTitle;
+    app.render(<Preview />);
+  } else {
+    app.render(<App />);
+  }
+}

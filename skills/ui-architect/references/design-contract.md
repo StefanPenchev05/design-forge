@@ -1,22 +1,20 @@
-# Establish a design contract
+# Composition and design contract
 
-For an established app, inspect an adjacent screen that solves a similar task. Record the shell, title scale, density, common control variants, theme selector and breakpoints it actually uses. The user's brief and the product's existing language guide the design.
+For a substantial new screen, record the audience and job, success condition, dominant content, reading/action order, composition and reason, type and surface roles, assets, supported themes and narrow-screen transformation. A sentence or two usually suffices. For a small change, inspect a neighboring screen and preserve its established hierarchy.
 
-Before coding, answer these in a few sentences. A change to one control rarely needs a written spec.
+**Example contract.** A desk clerk scans today's arrivals in time order and opens one stay to check in a guest. Put the date and outstanding counts above aligned rows so the clerk can compare times, use a quiet surface and restrained status labels, and keep secondary stay details in the dialog on a phone.
 
-| Decision | Question to resolve |
-| --- | --- |
-| Audience and outcome | Who is here, on what device, and what signals that their task succeeded? |
-| Action and hierarchy | Which decision comes first? Which supporting facts belong near it? What can move into details? |
-| Composition | Does the user compare records, follow a sequence, browse imagery, or complete fields? Choose the layout that supports that behavior. |
-| Visual direction | Name the type roles, surface pairs, supported themes, accessibility target, accent, status roles, density and assets. Check that the selected font and artwork are available. |
-| Narrow layout | Which fields must stay visible? Where do controls wrap? How does the user reach secondary details? |
-| States | Pick examples for first use, long or missing content, busy, failure, recovery and success as the flow requires. |
+## Pick an arrangement from the content
 
-**Example.** A front-desk clerk checks arrivals against a reservation. Show the guest and arrival time in the list, open stay details on selection, and put check-in beside those details. On a phone, keep names and status visible and move room information into the dialog. A successful check-in updates both the record and the desk totals.
+| Decision | One arrangement | When the choice changes |
+| --- | --- | --- |
+| Scan or compare | A table aligns time, room and status for precise cross-row comparison. Group filters at the collection boundary and keep summary scope explicit. | For one-record-at-a-time triage, a queue beside a persistent detail pane reduces repeated opens. At short widths turn selection into a detail route or dialog with a return path. |
+| Read or understand | A single 55–75ch prose column after an opening deck lets a narrative unfold in order. Separate sections with vertical space and headings. | For a field guide, a wider figure can lead into a margin index beside a narrow text column. Return the index to document flow when a sticky rail would crowd the text. |
+| Enter information | A single-column form with labels above fields gives a predictable scanning path. Put requirements near the control and submit after the final group. | Pair a short form with contextual material when the material explains a decision. Stack the form first if the secondary region consumes the entire phone viewport. |
+| Evaluate an offering | A split hero can put a specific proposition beside a product photograph that answers “what is it?” | When evidence is a demonstration or a strong piece of writing, start with the live sample or a typographic introduction and place the action where the reader has enough context. |
 
-**Required outcomes.** Valid imports and component APIs, compatible theme wiring, real assets, coherent data, a functional primary action, appropriate labels, keyboard access, visible focus, text contrast measured against the product’s accessibility target (default WCAG AA), responsive layout and an accurate verification report.
+Start with the item that carries the task: the reservation, field, headline, comparison or image. Give it the strongest useful contrast or area. Place supporting facts on the same axis. Establish a container from line length or column requirements before choosing a grid; aligned baselines and shared gutters make related items easier to compare. Match DOM order to the reading and tab sequence.
 
-**Preset choices.** A quiet canvas, one brand accent, a loaded sans, standard spacing and modest borders suit an otherwise unspecified SaaS tool. Adapt these when the brief supplies another direction.
+Group related controls with tight gaps and separate decisions with larger gaps. Add a rule for repeated rows, a surface change for a distinct work region, or disclosure for secondary facts. A border around every item can hide the actual grouping. Choose type roles by function (title, section, body, metadata); a small change in weight or line height often suffices. Reserve the largest vertical interval for the transition to a new topic.
 
-**Contextual choices.** A dense inventory list earns compact rows. A landing page might need one expansive section and a single action. Use a bento layout when distinct modules warrant different visual weights. Repeating cards solely to fill a grid makes comparisons harder.
+Inspect real long content and optional data. Choose density according to frequency, number of items and available attention. A recurring operational task can support compact rows; sustained prose needs comfortable leading; filling a screen with padding can push a required decision out of reach.
