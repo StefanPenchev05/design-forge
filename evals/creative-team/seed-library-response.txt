@@ -1,0 +1,133 @@
+## Recommendation: an open field guide
+
+Use a **browsable, conditions-led field guide**: show available varieties immediately, let gardeners narrow the catalogue using a few understandable growing conditions, compare two varieties through the same questions, and request one packet for collection.
+
+The strongest benefit is continuity. The information used to find a variety remains recognizable in its details, comparison, and request summary. Someone who knows a plant name can search immediately; someone who knows only their growing space can begin with conditions.
+
+The main tradeoff is that gardeners must scan some information themselves. A guided questionnaire could explain each choice more slowly, but it would introduce steps before people see any seeds.
+
+This is the selected **design proposal under brief-1**. It has not been implemented or tested with gardeners.
+
+## Evidence that informed the choice
+
+A design researcher gathered four first-party references. A separate design director independently reopened the three sources decisive to the structure, compared three directions, and selected the field guide. I reviewed the research packet and reopened all four references.
+
+Public HTML and PDF text were available. Attempted PDF screenshots did not expose image pixels. Consequently, the research supports documented content and service patterns; typography, colour, composition, mobile behavior, and usability were not visually observed.
+
+| Reference | What was actually established | Application and transfer limit |
+|---|---|---|
+| [Pima County Public Library — Seed Library FAQs](https://www.library.pima.gov/faq/seed-library/) | Its documented collection changes with donations and seasonality. People can search by common plant name, add a planting month, and reserve seeds for branch collection. | Keep availability visible and carry the selected variety into the request. Pima’s account requirements, collection logistics, and planting calendar do not establish this project’s rules. genui{"citation":{"ref":"turn241826354view0"}} |
+| [RHS — Find a Plant](https://www.rhs.org.uk/plants/search-form) | The form separates garden conditions from plant preferences. It includes sunlight, soil, moisture, and other conditions, with unfiltered options. | Put growing conditions before optional preferences and allow incomplete answers. The extensive form and specialist vocabulary do not demonstrate suitability for occasional gardeners on phones. genui{"citation":{"ref":"turn241826354view1"}} |
+| [Apple — Compare iPhone Models](https://www.apple.com/iphone/compare/) | The extracted page groups repeated values under shared attributes for named models. | Ask the same question of each selected variety in the same order. Plant information can be incomplete or conditional, so this supports consistent comparison labels, without establishing a precise suitability ranking. No mobile comparison behavior was inspected. genui{"citation":{"ref":"turn241826354view2"}} |
+| [Historic Royal Palaces / Thrive — Garden Manual](https://www.hrp.org.uk/media/3126/garden-manual.pdf) | The introduction addresses community leaders with limited gardening knowledge and describes easy-read instructions. The manual also defines unfamiliar terms. | Build welcome through clear language and explanations at the point of use. This print manual provides supporting content guidance; its visual styling was unavailable. genui{"citation":{"refs":["turn239031465view0","turn241826354view3"]}} |
+
+**The consequential research gap is the actual collection’s data coverage.** The direction assumes that the library can supply a small, reasonably consistent set of growing attributes. A gardener leaving a filter unanswered and a variety having no recorded value must remain distinct states.
+
+## Alternatives considered
+
+The director evaluated three directions that preserve search, condition comparison, and the one-packet request.
+
+| Direction | Structure and interaction | Decision |
+|---|---|---|
+| **Open field guide** | Results appear immediately. Optional conditions refine one catalogue. Repeated facts support scanning, with a focused two-variety comparison. | **Selected.** Best balance for occasional use, condition-based comparison, and both phone and desktop browsing. Its distinctive character can come from typography and information arrangement. |
+| **Growing-space finder** | A short sequence asks about growing conditions before presenting a shortlist, with editable answers and a browse-all bypass. | More explanation at each decision, but questions delay the first useful result. Revisit only if gardeners struggle to interpret the compact condition controls. |
+| **Seed cabinet** | Common plant groups form the initial browsing level; each group opens its varieties and richer packet-like entries. | Stronger for people who already know the plant they want. It adds a grouping decision before cross-plant exploration and depends more heavily on the collection’s species mix. |
+
+The selected design keeps its direct catalogue entry. A mandatory questionnaire or category landing page would change the reason it was selected.
+
+## Proposed design contract
+
+### 1. Make the catalogue the dominant region
+
+The phone opening should contain, in order:
+
+1. A short heading, such as **“Find seeds for your space,”** and one sentence explaining the collection.
+2. A labeled search field for a plant or variety.
+3. A compact set of optional growing-condition controls.
+4. Active filters and a result count.
+5. The first varieties.
+
+Start with approximately three useful conditions: **light, growing space, and water or moisture needs**. Finalize those fields against the supplied records. Additional soil conditions and preferences can sit behind a clearly labeled additional-filters control.
+
+Each condition needs an unrestricted choice. Short explanations should be available beside unfamiliar terms, without requiring a trip to a separate glossary.
+
+For roughly 200 varieties, the catalogue should support both direct searching and gradual narrowing. An introductory hero would consume the space needed for those decisions.
+
+### 2. Repeat a small, recognizable set of facts
+
+Use a single column of compact entries on phones. Each entry should present:
+
+- Common plant name and variety name.
+- Availability.
+- The same small set of growing facts, in the same order.
+- A clearly named details link and a separate, labeled Compare control.
+
+This repeated information block is both the comparison aid and the identity’s signature detail. People should recognize it again in the variety details and comparison view.
+
+On desktop, expose filters beside the catalogue when space permits and align repeated facts across entries. Volunteers browse the same collection with greater visible density; the brief does not require an administrative workspace.
+
+### 3. Compare two varieties at a time
+
+A two-variety comparison is the recommended starting point. It gives each phone value enough room to remain readable and keeps the decision focused.
+
+Show availability first, followed by common growing questions in a stable order. Put species-specific notes after those common questions.
+
+On a phone, use an attribute heading followed by both varieties’ values. Where two value columns fit comfortably, show them together. At very narrow widths or enlarged text, stack the **two named values within each attribute**. This keeps the relevant alternatives adjacent instead of making readers remember an entire first variety while scrolling through the second.
+
+Selection should remain explicit and survive filtering and detail visits. If two varieties are already selected, adding a third should offer a deliberate replacement. Removal controls need the variety name.
+
+Missing information should read **“Not specified”** or equivalent. It cannot count as a confirmed match to a condition. If unknown data affects filtered results, explain the treatment and provide a way to include those records.
+
+### 4. Keep the request brief and accurate
+
+The request action should retain the exact variety name and **one-packet quantity** through the form and acknowledgement. Show the real collection arrangement once that information is supplied, and collect only the contact or account details the service requires.
+
+The most important unresolved operational fact is whether submission reserves stock immediately or asks a volunteer to confirm it. The design can accommodate either, but its wording must follow the actual service state:
+
+| State | Appropriate message |
+|---|---|
+| The service has received the request | **Request received** |
+| Stock has actually been allocated | **Packet reserved** |
+| Collection is confirmed as possible | **Ready to collect** |
+
+If availability changes during submission, retain the chosen variety and explain its current state. Preserve entered information after recoverable errors.
+
+Back from details or comparison should restore the query, filters, selections, and catalogue position.
+
+## Proposed visual identity
+
+Aim for the character of a carefully maintained community field guide: readable, welcoming, and specific to seeds.
+
+| Role | Proposed treatment |
+|---|---|
+| Canvas and reading surfaces | Warm ivory canvas with near-white surfaces where grouping needs emphasis. |
+| Primary and secondary text | Very dark green-black for primary text; a quieter neutral for supporting information. |
+| Actions | Deep green for the primary action, with clear text labels. |
+| Focus and status | A distinct, visible focus treatment. Availability always includes text; status should not depend on colour. |
+| Small decorative emphasis | Restrained terracotta section markers or rules, kept separate from availability meaning. |
+| Typography | An editorial serif for short page and variety headings; a straightforward sans serif for facts, controls, and instructions. Start body text around 16 px and verify the actual face and spacing in the rendered interface. |
+
+The distinctive element is the **small ruled growing-conditions block**, repeated in a consistent location. Its rhythm can evoke the care of a labeled seed packet while doing useful work for comparison.
+
+Photography is optional. A supplied image should be used only when its identification is reliable; a general plant photograph must not imply a verified picture of a specific cultivar. The core design should remain complete without photographs.
+
+These colours, type roles, sizes, and treatments are proposals. No exact values, contrast pairs, or rendered metrics have been verified.
+
+## Interaction requirements and first review
+
+The existing component workflow needs labeled search and filters, explanatory disclosures, removable filter summaries, independent detail and selection actions, comparison content with clear attribute-to-variety relationships, and a validated request form. It also needs explicit loading, no-results, missing-data, unavailable, submission-error, and successful-request states.
+
+The first representative prototype should cover **filter → inspect results → compare two → request one packet**, using supplied data or clearly identified fixtures. Include a long variety name, a missing condition value, an unavailable variety, and an availability change during requesting.
+
+The review target is WCAG 2.2 AA and a coherent primary task. Check narrow phones, desktop, enlarged text, keyboard navigation, focus visibility, and persistent controls that might cover content. W3C’s reflow guidance establishes 320 CSS pixels as the relevant width for ordinary vertically scrolling content; it also explains the exceptions for intrinsically two-dimensional material. genui{"citation":{"ref":"turn420245916view0"}} Result counts, selection changes, and submission acknowledgements should be available to assistive technology without unnecessarily moving focus, following W3C’s status-message guidance. genui{"citation":{"ref":"turn420245916view1"}}
+
+The first review should resolve four practical questions:
+
+- Can a gardener identify useful differences without repeatedly opening separate details?
+- Do the two compared values remain clearly associated with their variety names?
+- Can the gardener understand why a result appears, including missing information?
+- Is the difference between sending a request and having a confirmed packet unmistakable?
+
+Reconsider the direction if the real records cannot support a common condition set, gardeners cannot understand the controls with brief explanations, or observed browsing is overwhelmingly within known plant groups.
+
+**Completed:** bounded reference research, independent design review, three substantive alternatives, and one selected design contract. The proposal is ready to guide the existing React and component decisions. Implementation, rendered inspection, user observation, contrast measurement, and interaction testing remain unperformed. No files were written or published.
