@@ -1,0 +1,8 @@
+# Rendered review
+
+1. Read the project's scripts and run the relevant type, lint, build and behavior commands with its lockfile's package manager. Start the actual app. Record which fixture and route you opened.
+2. Use deterministic data, dates and locale when comparing runs. Wait for loaded content, document.fonts.ready and significant images to decode. Check the selected font was requested and loaded, image natural sizes, CSS backgrounds, icon rendering and failed network requests.
+3. Inspect the actual screenshots or rendered viewport at about 390, 768 and 1440 CSS pixels in supported themes. Add a width where a label, column or action first collides. Inspect hierarchy, line length, typography, alignment, spacing, contrast, status distinctions and control density. Check both document scrollWidth and visible clipping inside containers.
+4. Walk through the primary task with the keyboard. Check tab order and visible focus, accessible names, Enter/Space activation, Escape, modal focus containment and return. Exercise long and missing data, no matches, failure/retry and successful mutation. Validate the observable effect on the record and related totals.
+5. Inspect text zoom and reduced-motion behavior where relevant. Fix consequential defects, reproduce the original case and recheck adjacent widths, themes or states affected by the fix.
+6. Record the commands and outcomes, views actually seen, interactions tried, repairs and remaining gaps. If a browser cannot run, complete static/behavior checks that can run and explicitly leave visual review pending. A saved screenshot still needs someone to inspect it.
