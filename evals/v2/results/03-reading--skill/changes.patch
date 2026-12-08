@@ -1,0 +1,467 @@
+diff --git a/index.html b/index.html
+index 2fe72ec..a956f3d 100644
+--- a/index.html
++++ b/index.html
+@@ -3,7 +3,7 @@
+   <head>
+     <meta charset="UTF-8" />
+     <meta name="viewport" content="width=device-width, initial-scale=1" />
+-    <title>Preview</title>
++    <title>Whose Saturday is it when the last bus leaves after midnight? · Night Bus Almanac</title>
+   </head>
+   <body>
+     <div id="root"></div>
+diff --git a/src/main.tsx b/src/main.tsx
+index d345284..cd5f275 100644
+--- a/src/main.tsx
++++ b/src/main.tsx
+@@ -1,4 +1,122 @@
++import { BusFront, MoonStar, Ticket } from "lucide-react";
+ import { createRoot } from "react-dom/client";
++import "@fontsource-variable/inter/wght.css";
++import "./style.css";
++
++const sections = [
++  {
++    id: "read-the-service-day",
++    title: "Read the service day",
++    text: "The printed timetable groups trips by the day service began. Follow the Saturday column down the page: the evening departures and the trips that carry on past midnight belong to the same service day.",
++  },
++  {
++    id: "after-midnight",
++    title: "After midnight",
++    text: "Suppose you’re waiting late on Saturday for the 00:35 bus. Your watch will say Sunday when it arrives, but you’ll find that departure on Saturday’s printed page. Be at the stop in the small hours of Sunday morning.",
++  },
++  {
++    id: "when-the-clocks-change",
++    title: "When the clocks change",
++    text: "On a weekend when the clocks move forward or back, look for a notice dated for that weekend. Its instructions take precedence over the regular printed timetable. Check the notice for your departure before setting out.",
++  },
++];
++
++function DepartureTicket() {
++  return (
++    <figure
++      className="ticket"
++      aria-label="Example ticket for the 00:35 departure, printed service day Saturday"
++    >
++      <div aria-hidden="true">
++        <div className="ticket-top">
++          <BusFront size={22} />
++          River County <span>RC</span>
++        </div>
++        <div className="ticket-main">
++          <div className="ticket-label">Departure time</div>
++          <div className="time">00:35</div>
++          <div className="route-line">
++            <i />
++            <i />
++            <i />
++          </div>
++          <div className="ticket-label">Printed service day</div>
++          <strong>Saturday</strong>
++        </div>
++        <div className="tear">
++          <div className="barcode" />
++          <MoonStar size={24} />
++        </div>
++      </div>
++    </figure>
++  );
++}
++
++function App() {
++  return (
++    <>
++      <header className="mast">
++        <div className="wrap mast-inner">
++          <div className="brand">
++            <BusFront aria-hidden="true" size={30} />
++            Night Bus Almanac
++          </div>
++          <div className="county">
++            <MoonStar size={17} aria-hidden="true" />
++            River County
++          </div>
++        </div>
++      </header>
++      <main className="wrap">
++        <article>
++          <header className="hero">
++            <div>
++              <div className="eyebrow">
++                <span />
++                Service note
++              </div>
++              <h1>
++                Whose Saturday is it when the last bus leaves <em>after midnight?</em>
++              </h1>
++              <p className="byline">
++                By <b>Lila North</b>
++                <span aria-hidden="true">/</span>
++                <time dateTime="2026-06-13">13 June 2026</time>
++              </p>
++            </div>
++            <DepartureTicket />
++          </header>
++          <div className="reading">
++            <nav aria-label="On this page">
++              <div className="nav-heading">
++                <Ticket size={17} aria-hidden="true" />
++                On this page
++              </div>
++              {sections.map((s, i) => (
++                <a href={`#${s.id}`} key={s.id}>
++                  <span className="index-number" aria-hidden="true">
++                    0{i + 1}
++                  </span>
++                  {s.title}
++                </a>
++              ))}
++            </nav>
++            <div className="prose">
++              {sections.map((s) => (
++                <section key={s.id} aria-labelledby={s.id}>
++                  <h2 id={s.id} tabIndex={-1}>
++                    {s.title}
++                  </h2>
++                  <p>{s.text}</p>
++                </section>
++              ))}
++            </div>
++          </div>
++        </article>
++      </main>
++    </>
++  );
++}
+ 
+ const root = document.getElementById("root");
+-if (root) createRoot(root).render(<main />);
++if (root) createRoot(root).render(<App />);
+diff --git a/src/style.css b/src/style.css
+new file mode 100644
+index 0000000..da302b4
+--- /dev/null
++++ b/src/style.css
+@@ -0,0 +1,320 @@
++@import "tailwindcss";
++
++:root {
++  --paper: #f9f7ef;
++  --ink: #172e2a;
++  --green: #123d36;
++  --muted: #52645b;
++  --accent: #a54326;
++  --orange: #f5ae78;
++  --rule: #c9cabe;
++  background: var(--paper);
++  color: var(--ink);
++  font-family: "Inter Variable", Arial, sans-serif;
++}
++.wrap {
++  width: min(1192px, 88%);
++  margin-inline: auto;
++}
++.mast {
++  background: var(--green);
++  color: var(--paper);
++  border-bottom: 4px solid var(--orange);
++}
++.mast-inner,
++.brand,
++.county,
++.eyebrow,
++.ticket-top,
++.tear,
++.nav-heading,
++.byline {
++  display: flex;
++  align-items: center;
++}
++.mast-inner {
++  min-height: 77px;
++  justify-content: space-between;
++}
++.brand {
++  font:
++    bold clamp(22px, 2.4vw, 32px) Georgia,
++    serif;
++  letter-spacing: -1.3px;
++  gap: 12px;
++}
++.brand svg,
++.county svg {
++  color: #f5bd91;
++}
++.county,
++.eyebrow,
++.nav-heading,
++.ticket-label,
++.ticket-top {
++  font:
++    600 12px / 1.3 "Courier New",
++    monospace;
++  text-transform: uppercase;
++  letter-spacing: 1.55px;
++}
++.county {
++  gap: 10px;
++}
++.hero {
++  display: grid;
++  grid-template-columns: minmax(0, 2.3fr) minmax(210px, 1fr);
++  align-items: center;
++  gap: 6%;
++  padding: clamp(44px, 5vw, 76px) 0 clamp(38px, 4vw, 64px);
++  border-bottom: 2px solid var(--green);
++}
++.eyebrow {
++  gap: 12px;
++  color: var(--accent);
++}
++.eyebrow span {
++  width: 34px;
++  height: 2px;
++  background: currentColor;
++}
++h1,
++h2,
++.time,
++.ticket strong {
++  font-family: Georgia, "Times New Roman", serif;
++}
++h1 {
++  font-weight: 400;
++  font-size: clamp(52px, 5.75vw, 86px);
++  letter-spacing: -0.055em;
++  line-height: 1.01;
++  margin: 22px 0 25px;
++  text-wrap: pretty;
++}
++h1 em {
++  color: var(--green);
++}
++.byline {
++  gap: 8px;
++  font-size: 14px;
++  color: var(--muted);
++}
++.byline b {
++  font-weight: 620;
++  color: var(--ink);
++}
++.byline span {
++  padding: 0 6px;
++  color: var(--accent);
++}
++.ticket {
++  justify-self: center;
++  width: clamp(205px, 19.5vw, 280px);
++  background: var(--orange);
++  color: var(--green);
++  transform: rotate(6deg);
++  box-shadow: 4px 5px 0 #183a3021;
++  position: relative;
++}
++.ticket-top {
++  padding: 13px 15px;
++  gap: 8px;
++  background: var(--green);
++  color: var(--orange);
++  letter-spacing: 0.8px;
++}
++.ticket-top span {
++  margin-left: auto;
++  border: 1px solid currentColor;
++  padding: 1px 3px;
++  font-size: 9px;
++}
++.ticket-main {
++  padding: 20px 20px 16px;
++}
++.ticket-label {
++  font-size: 10px;
++}
++.time {
++  font-size: clamp(56px, 5.7vw, 85px);
++  letter-spacing: -0.065em;
++  line-height: 1.1;
++}
++.route-line {
++  height: 2px;
++  background: var(--green);
++  display: flex;
++  justify-content: space-between;
++  align-items: center;
++  margin: 10px 0 17px;
++}
++.route-line i {
++  border-radius: 100%;
++  width: 7px;
++  height: 7px;
++  background: var(--green);
++}
++.ticket strong {
++  font-weight: 400;
++  font-size: 29px;
++  line-height: 1.3;
++}
++.tear {
++  border-top: 2px dashed #47604e;
++  justify-content: space-between;
++  position: relative;
++  padding: 13px 20px;
++}
++.tear:before,
++.tear:after {
++  content: "";
++  position: absolute;
++  background: var(--paper);
++  width: 10px;
++  height: 14px;
++  top: -8px;
++}
++.tear:before {
++  left: -1px;
++  border-radius: 0 100% 100% 0;
++}
++.tear:after {
++  right: -1px;
++  border-radius: 100% 0 0 100%;
++}
++.barcode {
++  width: 62%;
++  height: 22px;
++  background: repeating-linear-gradient(
++    90deg,
++    var(--green) 0 2px,
++    transparent 2px 3px,
++    var(--green) 3px 4px,
++    transparent 4px 7px,
++    var(--green) 7px 11px,
++    transparent 11px 13px
++  );
++}
++.reading {
++  display: grid;
++  grid-template-columns: minmax(200px, 24%) minmax(0, 65ch);
++  gap: 8%;
++  padding: 48px 0 80px;
++}
++nav {
++  align-self: start;
++}
++.nav-heading {
++  gap: 9px;
++  color: var(--accent);
++  margin-bottom: 16px;
++}
++nav a {
++  display: flex;
++  gap: 13px;
++  font-size: 14px;
++  padding: 12px 0;
++  border-bottom: 1px solid var(--rule);
++}
++.index-number {
++  font:
++    12px / 1.7 "Courier New",
++    monospace;
++  color: var(--muted);
++}
++h2 {
++  font-size: clamp(31px, 3vw, 43px);
++  line-height: 1.1;
++  letter-spacing: -0.045em;
++  scroll-margin-top: 24px;
++}
++a:hover {
++  text-decoration: underline;
++}
++a:focus-visible,
++h2:focus-visible {
++  outline: 2px solid var(--accent);
++  outline-offset: 3px;
++}
++.prose p {
++  font:
++    clamp(18px, 1.5vw, 21px) / 1.62 Georgia,
++    serif;
++  margin-top: 13px;
++}
++.prose section + section {
++  border-top: 1px solid var(--rule);
++  padding-top: 29px;
++  margin-top: 31px;
++}
++@media (max-width: 760px) {
++  .hero {
++    gap: 4%;
++    grid-template-columns: 1fr 180px;
++  }
++  .ticket {
++    width: 170px;
++  }
++  .ticket-top {
++    font-size: 10px;
++  }
++  .ticket-main {
++    padding: 13px;
++  }
++  .time {
++    font-size: 52px;
++  }
++  .reading {
++    gap: 5%;
++    grid-template-columns: 190px 1fr;
++  }
++  .county {
++    font-size: 10px;
++  }
++}
++@media (max-width: 590px) {
++  .wrap {
++    width: 88%;
++  }
++  .mast-inner {
++    min-height: 64px;
++  }
++  .county {
++    letter-spacing: 0.5px;
++  }
++  .county svg {
++    display: none;
++  }
++  .brand {
++    gap: 6px;
++    font-size: 21px;
++  }
++  .brand svg {
++    width: 22px;
++  }
++  .hero {
++    display: block;
++    padding: 36px 0 30px;
++  }
++  .ticket {
++    display: none;
++  }
++  h1 {
++    font-size: clamp(44px, 10.8vw, 60px);
++    margin: 18px 0 22px;
++  }
++  .reading {
++    display: block;
++    padding: 27px 0 50px;
++  }
++  nav {
++    margin-bottom: 32px;
++  }
++  .nav-heading {
++    margin-bottom: 8px;
++  }
++  .byline {
++    font-size: 13px;
++  }
++}

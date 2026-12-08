@@ -1,0 +1,257 @@
+{
+  "case": "02-access",
+  "browser": "159.0.8154.6",
+  "checks": [
+    {
+      "group": "layout",
+      "name": "320px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "510px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "768px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "1440px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "accessibility",
+      "name": "labels, autofill and password visibility",
+      "outcome": "pass"
+    },
+    {
+      "group": "function",
+      "name": "invalid attempt keeps email, offers recovery",
+      "outcome": "pass"
+    },
+    {
+      "group": "function",
+      "name": "local recovery uses entered email and returns to sign in",
+      "outcome": "pass"
+    },
+    {
+      "group": "function",
+      "name": "sample credentials lead to shifts",
+      "outcome": "pass"
+    }
+  ],
+  "views": [
+    {
+      "file": "320-light.jpg",
+      "width": 320,
+      "height": 780,
+      "theme": "light",
+      "pageWidth": 320,
+      "viewport": 320,
+      "brokenImages": 0
+    },
+    {
+      "file": "510-light.jpg",
+      "width": 510,
+      "height": 760,
+      "theme": "light",
+      "pageWidth": 510,
+      "viewport": 510,
+      "brokenImages": 0
+    },
+    {
+      "file": "768-light.jpg",
+      "width": 768,
+      "height": 900,
+      "theme": "light",
+      "pageWidth": 768,
+      "viewport": 768,
+      "brokenImages": 0
+    },
+    {
+      "file": "1440-light.jpg",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "pageWidth": 1440,
+      "viewport": 1440,
+      "brokenImages": 0,
+      "contrast": {
+        "pairs": [
+          {
+            "text": "Cedar Pantry",
+            "fg": [
+              113,
+              45,
+              66
+            ],
+            "bg": [
+              252,
+              250,
+              244
+            ],
+            "ratio": 9.331,
+            "target": 3,
+            "pass": true
+          },
+          {
+            "text": "Volunteer rota",
+            "fg": [
+              89,
+              88,
+              78
+            ],
+            "bg": [
+              252,
+              250,
+              244
+            ],
+            "ratio": 6.865,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Local demo",
+            "fg": [
+              113,
+              45,
+              66
+            ],
+            "bg": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 9.586,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Welcome back",
+            "fg": [
+              51,
+              44,
+              41
+            ],
+            "bg": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 13.483,
+            "target": 3,
+            "pass": true
+          },
+          {
+            "text": "Sign in to see your upcoming shifts.",
+            "fg": [
+              102,
+              95,
+              86
+            ],
+            "bg": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 6.196,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Email",
+            "fg": [
+              48,
+              47,
+              42
+            ],
+            "bg": [
+              255,
+              253,
+              249
+            ],
+            "ratio": 13.202,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Sign in",
+            "fg": [
+              255,
+              255,
+              255
+            ],
+            "bg": [
+              113,
+              45,
+              66
+            ],
+            "ratio": 9.74,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Demo credentials",
+            "fg": [
+              102,
+              80,
+              60
+            ],
+            "bg": [
+              246,
+              239,
+              227
+            ],
+            "ratio": 6.615,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Email",
+            "fg": [
+              103,
+              94,
+              82
+            ],
+            "bg": [
+              246,
+              239,
+              227
+            ],
+            "ratio": 5.569,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "rota@example.test",
+            "fg": [
+              48,
+              47,
+              42
+            ],
+            "bg": [
+              246,
+              239,
+              227
+            ],
+            "ratio": 11.735,
+            "target": 4.5,
+            "pass": true
+          }
+        ],
+        "unresolved": []
+      }
+    },
+    {
+      "file": "recovery-390.jpg",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "state": "recovery"
+    }
+  ],
+  "errors": []
+}

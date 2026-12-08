@@ -1,0 +1,5 @@
+Implemented the Night Bus Almanac service note at `/`, with the requested title, byline, date and three ordered sections. The section index moves above the prose on phones and includes the `#after-midnight` link.
+
+The production build, typecheck and lint passed. I verified the article metadata, heading order and all three anchor targets in rendered HTML. The lowest text contrast measured was **5.71:1**, above the WCAG AA threshold.
+
+The sandbox blocked the preview on port 4512 and Chromium startup, and approval requests failed. Live keyboard navigation and visual reflow remain unverified.

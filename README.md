@@ -1,12 +1,12 @@
 # ui-architect
 
-A Codex skill for designing, building and reviewing web interfaces. It helps Codex carry a primary task from the project's existing design system through a working implementation and a rendered review. For a new, unbranded product it includes a minimal SaaS preset.
+A Codex skill for designing, implementing and reviewing web interfaces. Start with the user's job, whether that means comparing arrivals, recovering access or reading a field note. The skill routes each request to the design decisions and checks it needs. [Skill entry point](skills/ui-architect/SKILL.md)
 
-The maintained package is [skills/ui-architect/](skills/ui-architect/). Start with [SKILL.md](skills/ui-architect/SKILL.md). Its [references](skills/ui-architect/references/) cover design decisions, component patterns, Tailwind 3 and 4, and visual review. Its optional [starter](skills/ui-architect/assets/starter/) is a small working example.
+![Three screens from the bundled preview. Alder House uses an aligned arrivals table, Spool pairs a record sleeve with a sign-in form, and Common Ground opens a field note with a satellite photograph.](docs/preview.webp)
 
-## Install in an application repository
+## Use it in Codex
 
-From the target repository's root, substitute the path to this checkout and run the following commands.
+Copy the complete package into the target repository. Run this from the target root, using a fresh destination and the path to this checkout.
 
 ```sh
 mkdir -p .agents/skills/ui-architect
@@ -14,63 +14,84 @@ rsync -a --exclude=node_modules --exclude=dist --exclude=test-results --exclude=
   /path/to/this-checkout/skills/ui-architect/ .agents/skills/ui-architect/
 ```
 
-This copies the skill, its relative references, the starter sources and the lockfile. Use a fresh target directory for an initial install. You can also symlink the entire skill directory when developing locally. Codex discovers repository skills under `.agents/skills` from the working directory up to the repository root. Start a Codex session in the target repository and invoke the skill by name. [Official Codex discovery guidance](https://learn.chatgpt.com/docs/build-skills)
+Open Codex in the target repository and invoke the skill. For a standing project instruction, add “For web interface work, use $ui-architect and follow the existing product design system” to the project's existing instructions. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills)
 
-For example, start a new interface with this prompt.
+| Request | Example prompt |
+| --- | --- |
+| Component | Use $ui-architect to build a labeled recording-title field for our capture and edit forms. Check errors, long titles and keyboard use in both. |
+| Screen | Use $ui-architect to build a field note for amateur geographers. The reader should be able to identify an abandoned bend in the supplied river photograph. |
+| Flow | Use $ui-architect to connect sign-in, recovery and return to the journal. Use the existing account adapter and preserve entries on a failed submission. |
+| Existing product | Use $ui-architect to add a room-assignment filter to the arrivals list. Keep the existing totals, check-in behavior and keyboard focus rules. |
+| Visual review | Use $ui-architect to compare our rendered article with the attached reference at phone and desktop widths. Report where headline measure, crop or reading order changes comprehension. |
 
-```text
-Use $ui-architect to build a responsive arrivals dashboard for the front desk. Staff need to find a guest and check them in.
-```
+**Choose a pattern from the task.** Access, forms/settings/onboarding, operational data, browse/search/detail, editorial content and product introductions each have worked choices for hierarchy, controls, reflow and recovery. A screen can combine patterns. **Choose direction from the product.** In an established app, inspect neighboring screens, tokens and interactions. For a new brief, use audience, content and available assets to choose typography, density, imagery and emphasis. Minimal SaaS is one option for a restrained workspace. [Pattern references](skills/ui-architect/references/) · [Composition choices](skills/ui-architect/references/design-contract.md) · [Direction and visual references](skills/ui-architect/references/direction-and-assets.md)
 
-For an existing application, anchor the change to a representative page.
+## Open the examples
 
-```text
-Use $ui-architect to improve our account settings form. Preserve the design language of the profile page and verify validation, keyboard use and the narrow layout.
-```
-
-You can add “For web interface work, use $ui-architect and follow the existing product design system” to your application's existing instructions. The root [AGENTS.md](AGENTS.md) here guides maintenance of this skill repository.
-
-## Run the reference app
-
-The Alder House arrival board uses React, TypeScript, Vite, Tailwind 4, local components with shadcn conventions, Radix Dialog, Lucide and self-hosted Inter. The data is a bundled local fixture for 8 December 2026. Filter by guest, booking ID, room or status, open details and check in a guest. The current page holds changes in memory. Refresh restores the starting records.
-
-Use npm with the included lockfile. The manifest specifies the Node engine and npm version. Run these commands from this checkout.
+From this checkout, use the starter's Node engine and npm lockfile. The same commands work in the copied package's `assets/starter` directory.
 
 ```sh
 cd skills/ui-architect/assets/starter
 npm ci
-npm run dev
+npm run dev -- --open /examples/
 ```
 
-Open the local address printed by Vite. To use the starter for a new app, copy its sources, configuration, tests and lockfile to an empty application directory before installing dependencies. Adapt existing applications in place.
+The example index lives at `/examples/` on the local Vite address. Each example also supports direct entry.
 
-## Verify
+| Route | What to try |
+| --- | --- |
+| `/` | **Alder House**. Search and filter seven bookings, open a guest with the keyboard, check them in and inspect the derived counts. Switch between light and dark. Refresh restores the fixture. |
+| `/examples/account` and `/examples/recovery` | **Spool**. Use a sample email and the password `side-a` to open a fictional listening journal. Try a wrong password, then recover access. The deterministic local adapter receives a yes/no decision. Entered credentials stay in the mounted form. Recovery sends no email. |
+| `/examples/field-note` | **Common Ground**. Trace the Mississippi's old bends in a credited Landsat image, jump to an explanation and follow the source. |
+| `/examples/components` | Try the same labeled field used by Spool. Submit an empty recording title, correct it, save it and clear it. Inspect the error association, pending state, announcement and focus. |
 
-Run the package checker from the repository root.
+All examples share one React, TypeScript, Vite and Tailwind 4 project with local fixtures, font and imagery. To start a new app from it, copy the starter into an empty application directory. In an established product, use its existing stack and primitives. [Starter](skills/ui-architect/assets/starter/) · [Rendered preview review and measured contrast](docs/preview-review.md)
+
+## Validate the package and starter
+
+From the repository root, run the validator with Python 3 and PyYAML. It checks a temporary repository-style installation, its metadata, relative references and package resources, and repository documentation links.
 
 ```sh
 python3 scripts/validate-repository.py
 ```
 
-The checker needs Python 3 and PyYAML. If needed, install PyYAML in a virtual environment with `python -m pip install PyYAML`. It copies the skill to a temporary repository-style installation, parses the frontmatter, checks packaged resources, symlinks and local Markdown links, and checks repository documentation links.
-
-Run the following checks from the starter directory.
+Run the following from the starter directory. The production build includes TypeScript checking. The browser suite builds and serves the app on loopback. Set `PLAYWRIGHT_TEST_PORT` when running a second copy concurrently.
 
 ```sh
 npm ci
-npm run typecheck
 npm run lint
+npm run typecheck
 npm run build
 npx playwright install chromium
 npm test
 ```
 
-The Playwright suite serves a production build on loopback. Set `PLAYWRIGHT_TEST_PORT` to an available port to run copies concurrently. The suite checks keyboard check-in and focus return, derived totals, filter recovery, loading and retry, empty records, theme switching, font loading, and viewport bounds. [Rendered review procedure](skills/ui-architect/references/visual-review.md)
+The 12 Chromium tests cover booking announcements, focus, dialogs, totals, loading, retry and themes, plus local account access, recovery, article navigation and image failure, shared field states and responsive reachability. Settings, onboarding, marketing, browse/detail and Tailwind 3 have implementation guidance. Full accessibility conformance, real assistive-technology speech, other browser engines and human visual preference remain unverified. [Interaction tests](skills/ui-architect/assets/starter/tests/) · [Review contract](skills/ui-architect/references/visual-review.md)
 
-The [evaluation rubric](evals/rubric.md) pairs four [briefs](evals/briefs/) with a repeatable comparison procedure. See the [v1 verification and comparison record](evals/results/v1.md) for actual observations and remaining gaps.
+## Reproduce the evaluations
 
-## Scope
+The v2 evaluation uses five fresh briefs, with matched baselines for a new informational page and a scoped existing-product change. It keeps generated apps, prompts, checks and captures separate from the hand-built examples. See the [v2 findings](evals/v2/findings.md), [run settings and replay procedure](evals/v2/runs.md) and [external reviewer procedure](evals/v2/reviewer.md).
 
-The skill can guide work in existing stacks. The executable starter exercises React with Tailwind 4. Tailwind 3 is covered by configuration guidance. Browser automation covers Chromium. When a project lacks browser access, run its available checks and record visual review as pending. Human visual preference requires human review.
+To replay a retained app and inspect it with the original reviewer, run from the repository root with Python 3.12+, Git, npm and Playwright's installed Chromium.
 
-The [investigation](lovable-ui-systems-investigation.md) and [implementation plan](ui-architect-implementation-plan.md) supply project history. The starter follows the current [Vite](https://vite.dev/guide/), [Tailwind](https://tailwindcss.com/docs/installation/using-vite), [shadcn](https://ui.shadcn.com/docs/installation/vite) and [Radix Dialog](https://www.radix-ui.com/primitives/docs/components/dialog) integration guides.
+```sh
+apps=$(mktemp -d)
+captures=$(mktemp -d)
+python3 evals/v2/run.py prepare "$apps" evals/v2/results
+python3 evals/v2/run.py replay "$apps" evals/v2/results
+(cd "$apps/03-reading--skill" && npm run build)
+node evals/v2/reviewer.mjs 03-reading "$apps/03-reading--skill" "$captures"
+```
+
+To generate fresh outputs using an authenticated Codex CLI, choose two new temporary directories.
+
+```sh
+apps=$(mktemp -d)
+results=$(mktemp -d)
+python3 evals/v2/run.py prepare "$apps" "$results"
+python3 evals/v2/run.py generate "$apps" "$results"
+```
+
+The historical v1 patches and screenshots have their own immutable replay base, `7c300c5275cacacb524fdeec0d79fb75dc20dd23`. The v1 record identifies historical details that could be recovered and those still unknown. [v1 comparison and replay](evals/results/v1.md) · [Run-manifest template](evals/run-manifest-template.md) · [Original rubric](evals/rubric.md)
+
+The [research investigation](lovable-ui-systems-investigation.md) and [original implementation plan](ui-architect-implementation-plan.md) document the project's starting point.

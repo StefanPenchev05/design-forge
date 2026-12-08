@@ -98,7 +98,7 @@
   --sleeve-ink: #fff5e3;
   --groove: #211d32;
   --groove-edge: #58506b;
-  --paper: #dfaa77;
+  --paper: #99653e;
   display: grid;
   place-items: center;
   padding: clamp(1rem, 5vw, 5rem);
@@ -187,7 +187,7 @@
   gap: 1.1rem;
   margin: 1.7rem 0 1rem;
 }
-.account-workspace form .button {
+.account-workspace :where(form) .button {
   width: 100%;
   justify-content: space-between;
   min-height: 2.9rem;
@@ -390,29 +390,19 @@
 .specimen h1 {
   margin-top: 2rem;
 }
-.specimen form,
-.specimen section {
+.specimen form {
   max-width: 31rem;
 }
-.specimen form .button,
-.specimen section .button {
-  justify-self: start;
+.specimen-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.specimen .button {
   min-width: 8rem;
 }
 .specimen [role="status"] {
   min-height: 1.5rem;
-}
-.specimen section {
-  border-top: 1px solid var(--border);
-  padding-top: 1.4rem;
-}
-.specimen section h2 {
-  font-size: 1.25rem;
-  font-weight: 600;
-}
-.specimen section p {
-  margin: 0.3rem 0 1rem;
-  color: var(--muted);
 }
 .preview-page .button:disabled,
 .preview-page .button[aria-disabled="true"] {
@@ -465,5 +455,29 @@
 @media (max-height: 38rem) and (min-width: 45.01rem) {
   .account-page {
     padding-block: 1rem;
+  }
+}
+
+@media (max-width: 24rem) {
+  .spool-cover {
+    flex-wrap: wrap;
+    padding: 1rem;
+    gap: 0.5rem;
+  }
+  .spool-wordmark {
+    white-space: nowrap;
+    font-size: 1.25rem;
+  }
+  .cover-title {
+    white-space: nowrap;
+    font-size: 1.1rem;
+  }
+  .journal-mast {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .journal-mast span,
+  .journal-mast a {
+    white-space: nowrap;
   }
 }

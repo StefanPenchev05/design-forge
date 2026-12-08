@@ -1,0 +1,613 @@
+diff --git a/index.html b/index.html
+index 2fe72ec..b9cba91 100644
+--- a/index.html
++++ b/index.html
+@@ -3,7 +3,7 @@
+   <head>
+     <meta charset="UTF-8" />
+     <meta name="viewport" content="width=device-width, initial-scale=1" />
+-    <title>Preview</title>
++    <title>Cedar Pantry · Volunteer rota</title>
+   </head>
+   <body>
+     <div id="root"></div>
+diff --git a/playwright.config.ts b/playwright.config.ts
+new file mode 100644
+index 0000000..ba9338a
+--- /dev/null
++++ b/playwright.config.ts
+@@ -0,0 +1,14 @@
++import { defineConfig } from "@playwright/test";
++
++const port = Number(process.env.PLAYWRIGHT_TEST_PORT ?? 4531);
++const baseURL = `http://127.0.0.1:${port}`;
++
++export default defineConfig({
++  testDir: "./tests",
++  use: { baseURL, viewport: { width: 320, height: 640 } },
++  webServer: {
++    command: `npm run dev -- --host 127.0.0.1 --port ${port} --strictPort`,
++    url: baseURL,
++    reuseExistingServer: false,
++  },
++});
+diff --git a/src/main.tsx b/src/main.tsx
+index d345284..53f1ac5 100644
+--- a/src/main.tsx
++++ b/src/main.tsx
+@@ -1,4 +1,211 @@
++import { useLayoutEffect, useRef, useState, type FormEvent } from "react";
+ import { createRoot } from "react-dom/client";
++import {
++  ArrowRight,
++  ArrowLeft,
++  CalendarDays,
++  Eye,
++  EyeOff,
++  KeyRound,
++  Wheat,
++  Check,
++} from "lucide-react";
++import "@fontsource-variable/inter";
++import "./style.css";
+ 
++const demoEmail = "rota@example.test";
++const demoPassword = "TuesdayBench7";
++type Screen = "signin" | "reset" | "confirmation" | "shifts";
++
++function DemoTicket() {
++  return (
++    <aside aria-label="Local demo account" className="ticket">
++      <div className="ticket-title">
++        <KeyRound size={15} /> Demo credentials
++      </div>
++      <dl>
++        <dt>Email</dt>
++        <dd>{demoEmail}</dd>
++        <dt>Password</dt>
++        <dd>{demoPassword}</dd>
++      </dl>
++    </aside>
++  );
++}
++
++function App() {
++  const [screen, setScreen] = useState<Screen>("signin");
++  const [email, setEmail] = useState("");
++  const [visible, setVisible] = useState(false);
++  const [busy, setBusy] = useState(false);
++  const [error, setError] = useState(false);
++  const lock = useRef(false);
++  const title = useRef<HTMLHeadingElement>(null);
++  const password = useRef<HTMLInputElement>(null);
++  const previous = useRef(screen);
++  useLayoutEffect(() => {
++    if (previous.current !== screen) title.current?.focus();
++    previous.current = screen;
++    if (error) password.current?.focus();
++  }, [screen, error]);
++  function go(next: Screen) {
++    setVisible(false);
++    setError(false);
++    setScreen(next);
++  }
++  async function submit(event: FormEvent<HTMLFormElement>) {
++    event.preventDefault();
++    if (lock.current) return;
++    lock.current = true;
++    const valid = email === demoEmail && password.current?.value === demoPassword;
++    setBusy(true);
++    setError(false);
++    await new Promise((resolve) => setTimeout(resolve, 550));
++    setBusy(false);
++    lock.current = false;
++    if (screen === "reset") go("confirmation");
++    else if (valid) {
++      setEmail("");
++      go("shifts");
++    } else {
++      if (password.current) password.current.value = "";
++      setVisible(false);
++      setError(true);
++    }
++  }
++  const signIn = screen === "signin";
++  const form = signIn || screen === "reset";
++  return (
++    <>
++      <header>
++        <span className="brand">
++          <span className="mark">
++            <Wheat size={23} />
++          </span>
++          Cedar Pantry
++        </span>
++        <span className="rota">
++          <CalendarDays size={16} /> Volunteer rota
++        </span>
++      </header>
++      <main>
++        <article>
++          <div className="produce" aria-hidden="true" />
++          <section>
++            <div className="eyebrow">
++              <span /> Local demo
++            </div>
++            <h1 tabIndex={-1} ref={title}>
++              {signIn
++                ? "Welcome back"
++                : screen === "reset"
++                  ? "Reset password"
++                  : screen === "shifts"
++                    ? "Your shifts"
++                    : "Reset requested"}
++            </h1>
++            <p className="intro">
++              {signIn
++                ? "Sign in to see your upcoming shifts."
++                : screen === "reset"
++                  ? "Enter your email to try the local reset flow."
++                  : screen === "shifts"
++                    ? "You’re signed in to the local demo."
++                    : "This is a local demo. No email was sent."}
++            </p>
++            {form ? (
++              <form onSubmit={submit}>
++                <label htmlFor="email">Email</label>
++                <input
++                  id="email"
++                  name="email"
++                  type="email"
++                  autoComplete={signIn ? "username" : "email"}
++                  autoCapitalize="none"
++                  spellCheck={false}
++                  required
++                  readOnly={busy}
++                  placeholder="you@example.com"
++                  value={email}
++                  onChange={(e) => {
++                    setEmail(e.target.value);
++                    setError(false);
++                  }}
++                />
++                {signIn && (
++                  <>
++                    <div className="label-row">
++                      <label htmlFor="password">Password</label>
++                      <button
++                        className="link"
++                        type="button"
++                        disabled={busy}
++                        onClick={() => go("reset")}
++                      >
++                        Forgot password?
++                      </button>
++                    </div>
++                    <div className="password">
++                      <input
++                        id="password"
++                        name="password"
++                        type={visible ? "text" : "password"}
++                        autoComplete="current-password"
++                        ref={password}
++                        required
++                        readOnly={busy}
++                        aria-describedby={error ? "failure" : undefined}
++                        placeholder="Enter your password"
++                        onChange={() => setError(false)}
++                      />
++                      <button
++                        type="button"
++                        className="visibility"
++                        aria-label={visible ? "Hide password" : "Show password"}
++                        onClick={() => setVisible(!visible)}
++                      >
++                        {visible ? <EyeOff size={19} /> : <Eye size={19} />}
++                      </button>
++                    </div>
++                  </>
++                )}
++                {error && (
++                  <p role="alert" id="failure">
++                    Email or password didn’t match. Check the demo account below and try again.
++                  </p>
++                )}
++                <button type="submit" className="action" disabled={busy}>
++                  {busy
++                    ? signIn
++                      ? "Signing in…"
++                      : "Requesting…"
++                    : signIn
++                      ? "Sign in"
++                      : "Request reset"}
++                  <ArrowRight size={17} />
++                </button>
++              </form>
++            ) : screen === "shifts" ? (
++              <div className="empty">
++                <Check size={18} /> No upcoming shifts scheduled.
++              </div>
++            ) : null}
++            {screen !== "signin" && (
++              <button
++                className="back link"
++                disabled={busy}
++                type="button"
++                onClick={() => go("signin")}
++              >
++                <ArrowLeft size={15} /> Back to sign in
++              </button>
++            )}
++            {screen !== "shifts" && <DemoTicket />}
++          </section>
++        </article>
++      </main>
++    </>
++  );
++}
+ const root = document.getElementById("root");
+-if (root) createRoot(root).render(<main />);
++if (root) createRoot(root).render(<App />);
+diff --git a/src/produce.svg b/src/produce.svg
+new file mode 100644
+index 0000000..3748f4a
+--- /dev/null
++++ b/src/produce.svg
+@@ -0,0 +1,23 @@
++<svg xmlns="http://www.w3.org/2000/svg" width="520" height="110" viewBox="0 0 520 110">
++<title>Garden vegetables</title>
++<defs>
++<g id="tom">
++<path fill="#f46a42" d="M-31-9C-24-25-10-24 0-19 18-31 34-17 36 2 38 25 15 38 0 32-19 36-39 14-31-9Z"/>
++<path fill="#523b32" d="m-2-15-16-9 13 2 2-14 5 15 14-6-9 11 15 3-18 2-7 12 1-13-15-1Z"/>
++<path fill="none" stroke="#ffd19e" stroke-width="2.5" stroke-linecap="round" d="M-24-4q-5 11 3 19m2 5 2 2"/>
++</g>
++<g id="car">
++<path fill="#637448" d="M0-20q-26-26-21-30 6-5 18 19-9-33-2-35 7-1 8 34 8-30 14-27 6 4-12 37Z"/>
++<path fill="#ff9850" d="M-17-20q15-13 30-2 8 10-10 57-5 15-8 12-6-8-12-47-2-13 0-20Z"/>
++<path stroke="#b65536" stroke-width="2.5" fill="none" d="m-16-10 15 3m4 10 10-2m-26 8 11 2m-5 14 7 2"/>
++</g>
++<g id="leaf" fill="#80956a">
++<path d="M0 35C-4 18-38 7-35-12-33-18-26-15-23-14-36-35-20-42-10-30-13-60 8-53 11-35 24-52 37-41 28-23 49-30 44-12 28-1 9 10 5 28 3 37Z"/>
++<path d="M0 36q2-36 13-65M3 9-19-9m25 5 19-13M7-11-8-28" fill="none" stroke="#425c42" stroke-width="2.5"/>
++</g>
++<g id="beet"><use href="#leaf" transform="translate(-9 -27) rotate(-23) scale(.5)"/><use href="#leaf" transform="translate(2 -25) rotate(23) scale(.67)"/><path fill="#ad5269" d="M-29-7q3-23 28-20 27-9 32 15 3 16-14 25Q4 19 7 35q-8-7-8-16-24 0-28-26Z"/><path fill="none" stroke="#e9a1a1" stroke-width="2.5" d="M-20-8q0-9 8-12m-7 18 2 4"/></g>
++</defs>
++<rect width="520" height="110" fill="#f3d9b3"/>
++<use href="#leaf" transform="translate(-3 52) rotate(32) scale(1.2)"/><use href="#tom" transform="translate(62 28) rotate(-25)"/><use href="#car" transform="translate(132 73) rotate(37) scale(1.12)"/><use href="#beet" transform="translate(204 47) rotate(-35) scale(1.1)"/><use href="#leaf" transform="translate(267 69) rotate(35) scale(1.2)"/><use href="#tom" transform="translate(326 22) rotate(19) scale(.95)"/><use href="#car" transform="translate(393 70) rotate(49) scale(1.18)"/><use href="#beet" transform="translate(466 37) rotate(29)"/><use href="#leaf" transform="translate(519 102) rotate(-24)"/>
++<g fill="#b68e64"><ellipse cx="92" cy="82" rx="2" ry="4" transform="rotate(32 92 82)"/><ellipse cx="99" cy="77" rx="2" ry="3"/><ellipse cx="241" cy="15" rx="2" ry="4"/><ellipse cx="345" cy="83" rx="2" ry="4"/><ellipse cx="352" cy="79" rx="2" ry="3"/><ellipse cx="432" cy="98" rx="2" ry="4"/></g>
++</svg>
+diff --git a/src/style.css b/src/style.css
+new file mode 100644
+index 0000000..9b14a58
+--- /dev/null
++++ b/src/style.css
+@@ -0,0 +1,287 @@
++@import "tailwindcss";
++:root {
++  --surface: #fffdf9;
++  --ink: #302f2a;
++  --wine: #712d42;
++  --muted: #665f56;
++  font-family: "Inter Variable", Arial, sans-serif;
++  color: var(--ink);
++  background: #f6f3eb;
++  font-synthesis: none;
++}
++@theme inline {
++  --color-surface: var(--surface);
++  --color-ink: var(--ink);
++}
++* {
++  box-sizing: border-box;
++}
++body {
++  margin: 0;
++  min-width: 0;
++  background-image: radial-gradient(#9b89692b 0.7px, transparent 0.8px);
++  background-size: 6px 6px;
++}
++header {
++  height: 74px;
++  padding: 0 clamp(20px, 5vw, 82px);
++  display: flex;
++  align-items: center;
++  justify-content: space-between;
++  border-bottom: 1px solid #dcd7ca;
++  background: #fcfaf4;
++}
++.brand,
++.rota,
++.ticket-title,
++.back,
++.empty {
++  display: flex;
++  align-items: center;
++  gap: 10px;
++}
++.brand {
++  font-family: Georgia, serif;
++  font-size: 26px;
++  font-weight: bold;
++  letter-spacing: -1.3px;
++  color: var(--wine);
++}
++.mark {
++  display: grid;
++  place-items: center;
++  background: var(--wine);
++  color: #fff3dc;
++  width: 37px;
++  height: 37px;
++  border-radius: 11px;
++}
++.rota {
++  font-size: 13px;
++  font-weight: 550;
++  color: #59584e;
++  gap: 8px;
++}
++main {
++  min-height: calc(100svh - 74px);
++  display: grid;
++  align-content: center;
++  justify-items: center;
++  padding: 36px 16px 44px;
++}
++article {
++  width: min(100%, 472px);
++  border: 1px solid #cfc8ba;
++  background: var(--surface);
++  border-radius: 16px;
++  box-shadow:
++    0 6px 20px #4937210b,
++    0 2px 3px #49372109;
++  overflow: hidden;
++}
++.produce {
++  height: 92px;
++  background: #f3d9b3 url("./produce.svg") center / cover no-repeat;
++  border-bottom: 1px solid #cdb998;
++}
++section {
++  padding: 29px 35px 30px;
++}
++.eyebrow,
++.ticket-title {
++  text-transform: uppercase;
++  letter-spacing: 1.55px;
++  font-weight: 720;
++  font-size: 10px;
++  color: var(--wine);
++}
++.eyebrow {
++  display: flex;
++  align-items: center;
++  gap: 8px;
++}
++.eyebrow span {
++  width: 20px;
++  height: 2px;
++  background: var(--wine);
++}
++h1 {
++  font:
++    bold 43px / 1.1 Georgia,
++    serif;
++  letter-spacing: -1.9px;
++  margin: 9px 0;
++  color: #332c29;
++}
++.intro {
++  color: var(--muted);
++  font-size: 14px;
++  line-height: 1.55;
++  margin: 0;
++}
++form {
++  margin-top: 24px;
++}
++label {
++  display: block;
++  font-size: 13px;
++  font-weight: 650;
++  margin-bottom: 7px;
++}
++input {
++  display: block;
++  width: 100%;
++  height: 45px;
++  padding: 0 13px;
++  border: 1px solid #a69e92;
++  border-radius: 7px;
++  background: white;
++  font: inherit;
++  font-size: 16px;
++  color: var(--ink);
++}
++input::placeholder {
++  font-size: 14px;
++  color: #716c65;
++}
++.label-row {
++  display: flex;
++  align-items: center;
++  justify-content: space-between;
++  margin: 12px 0 3px;
++}
++.label-row label {
++  margin: 0;
++}
++button {
++  cursor: pointer;
++  font: inherit;
++}
++button:disabled {
++  cursor: wait;
++}
++.link {
++  font-size: 12px;
++  font-weight: 650;
++  color: var(--wine);
++  text-decoration: underline;
++  text-underline-offset: 3px;
++  min-height: 30px;
++}
++.password {
++  position: relative;
++}
++.password input {
++  padding-right: 46px;
++}
++.visibility {
++  position: absolute;
++  inset: 1px 1px 1px auto;
++  width: 44px;
++  display: grid;
++  place-items: center;
++  color: #5f5b52;
++  border-radius: 6px;
++}
++.action {
++  width: 100%;
++  display: flex;
++  align-items: center;
++  justify-content: center;
++  gap: 10px;
++  background: var(--wine);
++  color: white;
++  height: 46px;
++  border-radius: 7px;
++  font-size: 14px;
++  font-weight: 650;
++  margin-top: 20px;
++}
++.action:hover {
++  background: #582337;
++}
++.ticket {
++  margin-top: 24px;
++  border: 1px dashed #bda98f;
++  border-radius: 8px;
++  padding: 14px 16px;
++  background: #f6efe3;
++}
++.ticket-title {
++  color: #66503c;
++  font-size: 10px;
++  gap: 7px;
++  letter-spacing: 1.3px;
++}
++dl {
++  display: grid;
++  grid-template-columns: auto 1fr;
++  gap: 4px 16px;
++  font-size: 12px;
++  margin: 10px 0 0;
++}
++dt {
++  color: #675e52;
++}
++dd {
++  font:
++    12px / 1.5 ui-monospace,
++    Menlo,
++    monospace;
++  overflow-wrap: anywhere;
++}
++:focus-visible {
++  outline: 3px solid #21687a;
++  outline-offset: 3px;
++}
++h1:focus {
++  outline: none;
++}
++.back {
++  margin-top: 14px;
++}
++#failure {
++  color: #8e2235;
++  font-size: 13px;
++  margin: 12px 0;
++}
++.empty {
++  font-size: 14px;
++  margin: 24px 0;
++  padding: 16px;
++  background: #edf0e3;
++  border-radius: 7px;
++}
++@media (max-width: 520px) {
++  header {
++    height: 62px;
++    padding: 0 16px;
++  }
++  .brand {
++    font-size: 23px;
++  }
++  .mark {
++    width: 32px;
++    height: 32px;
++  }
++  .rota {
++    font-size: 12px;
++  }
++  main {
++    min-height: calc(100svh - 62px);
++    padding: 22px 14px;
++    align-content: start;
++  }
++  section {
++    padding: 23px 21px;
++  }
++  .produce {
++    height: 72px;
++  }
++  h1 {
++    font-size: 37px;
++  }
++  .link {
++    min-height: 40px;
++  }
++}
+diff --git a/tests/access.spec.ts b/tests/access.spec.ts
+new file mode 100644
+index 0000000..6a69972
+--- /dev/null
++++ b/tests/access.spec.ts
+@@ -0,0 +1,35 @@
++import { expect, test } from "@playwright/test";
++
++test("rejects incorrect credentials and accepts a keyboard retry", async ({ page }) => {
++  await page.goto("/");
++  const email = page.getByLabel("Email", { exact: true });
++  const password = page.getByLabel("Password", { exact: true });
++  await page.keyboard.press("Tab");
++  await expect(email).toBeFocused();
++  await email.fill("rota@example.test");
++  await password.fill("wrong");
++  await page.getByRole("button", { name: "Show password" }).click();
++  await expect(password).toHaveAttribute("type", "text");
++  await password.press("Enter");
++  await expect(page.getByRole("button", { name: "Signing in…" })).toBeDisabled();
++  await expect(page.getByRole("alert")).toBeVisible();
++  await expect(email).toHaveValue("rota@example.test");
++  await expect(password).toBeFocused();
++  await password.fill("TuesdayBench7");
++  await password.press("Enter");
++  await expect(page.getByRole("heading", { name: "Your shifts" })).toBeFocused();
++});
++
++test("recovery keeps the email and confirms the local outcome", async ({ page }) => {
++  await page.goto("/");
++  const email = page.getByLabel("Email", { exact: true });
++  await email.fill("volunteer@example.test");
++  await page.getByRole("button", { name: "Forgot password?" }).press("Enter");
++  await expect(email).toHaveValue("volunteer@example.test");
++  await page.getByRole("button", { name: "Request reset" }).press("Enter");
++  await expect(page.getByText(/No email was sent/)).toBeVisible();
++  await page.getByRole("button", { name: "Back to sign in" }).press("Enter");
++  await expect(email).toHaveValue("volunteer@example.test");
++  await expect(page.getByRole("heading", { name: "Welcome back" })).toBeFocused();
++  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
++});

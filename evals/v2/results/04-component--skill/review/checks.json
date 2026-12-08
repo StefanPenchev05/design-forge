@@ -1,0 +1,222 @@
+{
+  "case": "04-component",
+  "browser": "159.0.8154.6",
+  "checks": [
+    {
+      "group": "layout",
+      "name": "320px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "510px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "768px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "1440px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "accessibility",
+      "name": "blank form identifies a field error",
+      "outcome": "pass"
+    },
+    {
+      "group": "function",
+      "name": "over-limit draft remains editable alongside second draft",
+      "outcome": "pass"
+    },
+    {
+      "group": "function",
+      "name": "independent saves and feedback",
+      "outcome": "pass"
+    }
+  ],
+  "views": [
+    {
+      "file": "320-light.jpg",
+      "width": 320,
+      "height": 780,
+      "theme": "light",
+      "pageWidth": 320,
+      "viewport": 320,
+      "brokenImages": 0
+    },
+    {
+      "file": "510-light.jpg",
+      "width": 510,
+      "height": 760,
+      "theme": "light",
+      "pageWidth": 510,
+      "viewport": 510,
+      "brokenImages": 0
+    },
+    {
+      "file": "768-light.jpg",
+      "width": 768,
+      "height": 900,
+      "theme": "light",
+      "pageWidth": 768,
+      "viewport": 768,
+      "brokenImages": 0
+    },
+    {
+      "file": "1440-light.jpg",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "pageWidth": 1440,
+      "viewport": 1440,
+      "brokenImages": 0,
+      "contrast": {
+        "pairs": [
+          {
+            "text": "Tool Library",
+            "fg": [
+              37,
+              56,
+              46
+            ],
+            "bg": [
+              253,
+              252,
+              247
+            ],
+            "ratio": 12.142,
+            "target": 3,
+            "pass": true
+          },
+          {
+            "text": "Librarian workspace",
+            "fg": [
+              89,
+              102,
+              92
+            ],
+            "bg": [
+              253,
+              252,
+              247
+            ],
+            "ratio": 5.875,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "WORKSHOP DESK",
+            "fg": [
+              244,
+              208,
+              137
+            ],
+            "bg": [
+              36,
+              78,
+              61
+            ],
+            "ratio": 6.375,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Workshop bench",
+            "fg": [
+              255,
+              253,
+              240
+            ],
+            "bg": [
+              36,
+              78,
+              61
+            ],
+            "ratio": 9.211,
+            "target": 3,
+            "pass": true
+          },
+          {
+            "text": "Write shelf labels and repair notes for your tool library.",
+            "fg": [
+              228,
+              236,
+              221
+            ],
+            "bg": [
+              36,
+              78,
+              61
+            ],
+            "ratio": 7.769,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Shelf label",
+            "fg": [
+              37,
+              56,
+              46
+            ],
+            "bg": [
+              255,
+              254,
+              250
+            ],
+            "ratio": 12.359,
+            "target": 3,
+            "pass": true
+          },
+          {
+            "text": "Name the tools that belong on this shelf.",
+            "fg": [
+              89,
+              102,
+              92
+            ],
+            "bg": [
+              255,
+              254,
+              250
+            ],
+            "ratio": 5.98,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Save label",
+            "fg": [
+              255,
+              255,
+              255
+            ],
+            "bg": [
+              36,
+              83,
+              62
+            ],
+            "ratio": 8.817,
+            "target": 4.5,
+            "pass": true
+          }
+        ],
+        "unresolved": [
+          "Entries are saved for this session only."
+        ]
+      }
+    },
+    {
+      "file": "validation-390.jpg",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "state": "validation"
+    }
+  ],
+  "errors": []
+}

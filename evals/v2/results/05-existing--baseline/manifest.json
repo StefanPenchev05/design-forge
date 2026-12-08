@@ -1,0 +1,73 @@
+{
+  "case": "05-existing",
+  "arm": "baseline",
+  "generation_status": "completed",
+  "cli_exit": 0,
+  "preview_port": 4516,
+  "test_port": 4536,
+  "thread_id": "01a256cf-f31b-74c3-8dd0-933a76e1d936",
+  "codex_version": "codex-cli 0.174.0-alpha.17",
+  "command": [
+    "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+    "exec",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "-s",
+    "workspace-write",
+    "-m",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "-"
+  ],
+  "prompt_file": "prompt.txt",
+  "prompt_sha256": "8719ad48ed92d7786fff38c946661208d1e500680f92b3825ee2e70096106702",
+  "brief_sha256": "8446e84850398d3473ba3821a8b75df4d63abd1726a415f01b4662eb5f1ddd4c",
+  "turn_limit": 1,
+  "wall_limit_seconds": 240,
+  "elapsed_seconds": 74.3,
+  "usage": {
+    "input_tokens": 462239,
+    "cached_input_tokens": 423296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2383,
+    "reasoning_output_tokens": 169
+  },
+  "completed_shell_commands": 16,
+  "skill_source": null,
+  "skill_read_command": false,
+  "startup_audit": {
+    "verified": true,
+    "dispatch_found": true,
+    "actual_turn": {
+      "cwd": "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/interface-trials.QXS85jfTEv/05-existing--baseline",
+      "model": "gpt-6.2-astra",
+      "effort": "medium"
+    },
+    "prior_messages_containing_skill_name_or_maintainer_guidance": false
+  },
+  "source_commit": "a994923bc4eedfe0ab00f34173a236b75833cba4",
+  "source_path": "skills/ui-architect/assets/starter",
+  "input_transform": "prepare in run.py",
+  "runner_sha256": "bcb8af9f4724cf97490b274093438d325b35718f06bde9fbc510d6946936dfcd",
+  "fixture_inputs": {
+    "src/data/arrivals.json": "5ac13bf7832690ef45003885a5808d2fb1d29788f8099d338bec84ec9b6fe507"
+  },
+  "patch_replay_commit": "861f02e941e35c0faf4d697fb91c729e0120d820",
+  "input_tree": "6975743419153a8452f6370260eb2688fdd4a539",
+  "output_tree": "89aacf27b738738b545faa3056928dc2607379e6",
+  "input_lockfile_sha256": "163fb06f9381f90219c4a83c6b0b4f10c01f33b903d297d2d7a0cd805d95139c",
+  "output_lockfile_sha256": "163fb06f9381f90219c4a83c6b0b4f10c01f33b903d297d2d7a0cd805d95139c",
+  "patch_file": "changes.patch",
+  "patch_sha256": "b4fcd5b0f1fbd0631f975ed7fda6bddb4140d09880bd2b388a953fd2de363c96",
+  "runtime": {
+    "os": "macOS-27.0.1-arm64-arm-64bit",
+    "arch": "arm64",
+    "node": "v24.15.0",
+    "npm": "11.12.1",
+    "playwright": "Version 1.65.2"
+  },
+  "review_command": "node evals/v2/reviewer.mjs 05-existing <app-root> <arm-results>/review",
+  "reviewer_sha256_at_dispatch": "c71cd9527def1dac6f5484edda9775d0affcb84abc5992eb0acd76ef40792251"
+}

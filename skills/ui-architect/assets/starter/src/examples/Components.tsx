@@ -42,20 +42,28 @@ export function Components() {
             setSaved("");
           }}
         />
-        <Button type="submit" aria-disabled={busy}>
-          {busy ? "Saving…" : "Save title"}
-        </Button>
+        <div className="specimen-actions">
+          <Button type="submit" aria-disabled={busy}>
+            {busy ? "Saving…" : "Save title"}
+          </Button>
+          <Button
+            variant="outline"
+            disabled={!saved || busy}
+            onClick={() => {
+              setSaved("");
+              if (input.current) {
+                input.current.value = "";
+                input.current.focus();
+              }
+            }}
+          >
+            Clear saved title
+          </Button>
+        </div>
         <p role="status">
           {busy ? "Saving the title." : saved ? `Saved “${saved}” for this preview.` : ""}
         </p>
       </form>
-      <section>
-        <h2>Unavailable action</h2>
-        <p>An export becomes available in a connected journal.</p>
-        <Button variant="outline" disabled>
-          Export recording
-        </Button>
-      </section>
     </main>
   );
 }

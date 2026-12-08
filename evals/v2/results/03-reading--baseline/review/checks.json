@@ -1,0 +1,183 @@
+{
+  "case": "03-reading",
+  "browser": "159.0.8154.6",
+  "checks": [
+    {
+      "group": "layout",
+      "name": "320px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "510px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "768px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "layout",
+      "name": "1440px light viewport and decoded images",
+      "outcome": "pass"
+    },
+    {
+      "group": "function",
+      "name": "article identity, ordered sections and service example",
+      "outcome": "pass"
+    },
+    {
+      "group": "keyboard",
+      "name": "section links reach their targets by keyboard",
+      "outcome": "pass"
+    }
+  ],
+  "views": [
+    {
+      "file": "320-light.jpg",
+      "width": 320,
+      "height": 780,
+      "theme": "light",
+      "pageWidth": 320,
+      "viewport": 320,
+      "brokenImages": 0
+    },
+    {
+      "file": "510-light.jpg",
+      "width": 510,
+      "height": 760,
+      "theme": "light",
+      "pageWidth": 510,
+      "viewport": 510,
+      "brokenImages": 0
+    },
+    {
+      "file": "768-light.jpg",
+      "width": 768,
+      "height": 900,
+      "theme": "light",
+      "pageWidth": 768,
+      "viewport": 768,
+      "brokenImages": 0
+    },
+    {
+      "file": "1440-light.jpg",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "pageWidth": 1440,
+      "viewport": 1440,
+      "brokenImages": 0,
+      "contrast": {
+        "pairs": [
+          {
+            "text": "Night Bus Almanac",
+            "fg": [
+              38,
+              39,
+              32
+            ],
+            "bg": [
+              247,
+              245,
+              237
+            ],
+            "ratio": 13.806,
+            "target": 3,
+            "pass": true
+          },
+          {
+            "text": "River County",
+            "fg": [
+              38,
+              39,
+              32
+            ],
+            "bg": [
+              247,
+              245,
+              237
+            ],
+            "ratio": 13.806,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Service note",
+            "fg": [
+              163,
+              56,
+              34
+            ],
+            "bg": [
+              247,
+              245,
+              237
+            ],
+            "ratio": 6.115,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "13 June 2026",
+            "fg": [
+              83,
+              85,
+              73
+            ],
+            "bg": [
+              247,
+              245,
+              237
+            ],
+            "ratio": 6.962,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "Saturday service",
+            "fg": [
+              86,
+              87,
+              76
+            ],
+            "bg": [
+              247,
+              245,
+              237
+            ],
+            "ratio": 6.719,
+            "target": 4.5,
+            "pass": true
+          },
+          {
+            "text": "A timetable groups trips by the day service began. Follow the ev",
+            "fg": [
+              59,
+              61,
+              52
+            ],
+            "bg": [
+              247,
+              245,
+              237
+            ],
+            "ratio": 10.109,
+            "target": 4.5,
+            "pass": true
+          }
+        ],
+        "unresolved": []
+      }
+    },
+    {
+      "file": "section-390.jpg",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "state": "section"
+    }
+  ],
+  "errors": []
+}

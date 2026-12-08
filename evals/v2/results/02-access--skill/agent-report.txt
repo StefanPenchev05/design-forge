@@ -1,0 +1,5 @@
+Implemented Cedar Pantry’s local volunteer sign-in and recovery flow at `/`. Only the published sample credentials open **Your shifts**. Failed attempts retain the email, and reset confirmation explicitly says no email was sent. Credentials are never transmitted, persisted, or logged.
+
+Type checking, lint, and the production build passed. Component-level checks verified duplicate-submit prevention, failure and retry, email retention, reset confirmation, and successful sign-in. The lowest measured text contrast was **5.20:1**, above the WCAG AA target of 4.5:1.
+
+Browser verification remains incomplete. The sandbox blocked ports 4511 and 4531 and prevented Chromium from launching. Approval requests failed, so the two Playwright tests were discovered but did not run. Mobile layout and keyboard behavior remain unverified in a browser.

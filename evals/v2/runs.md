@@ -21,6 +21,22 @@ python3 evals/v2/run.py generate "$trials" "$new_results"
 
 Preparation runs `npm ci` in each isolated app. Generation records the exact prompt, runtime settings, consumption and recoverable output patch per arm. The original source tree and optional compressed Git delta identify the installed skill snapshot even if a run starts from an uncommitted package. To reconstruct that snapshot, extract its recorded repository subtree with `git archive`, decompress and apply the recorded delta at the exported skill root if present, and verify the resulting Git tree hash.
 
+## Recorded generation and replay · 8 December 2026
+
+All seven independent turns completed within budget. The five treatment sessions read the installed skill file. Both baseline session records confirmed the intended working root, model and reasoning setting and contained zero inherited ui-architect guidance. The `skill_source` archival delta in each treatment manifest is relative to the results directory.
+
+| Case and arm | Turn duration | Reproducible evidence |
+| --- | ---: | --- |
+| 01-operations--skill | 160.2s | [Manifest](results/01-operations--skill/manifest.json) · [Prompt](results/01-operations--skill/prompt.txt) · [Patch](results/01-operations--skill/changes.patch) · [Replay checks](results/01-operations--skill/replay-checks.json) |
+| 02-access--skill | 182.9s | [Manifest](results/02-access--skill/manifest.json) · [Prompt](results/02-access--skill/prompt.txt) · [Patch](results/02-access--skill/changes.patch) · [Replay checks](results/02-access--skill/replay-checks.json) |
+| 03-reading--baseline | 146.5s | [Manifest](results/03-reading--baseline/manifest.json) · [Prompt](results/03-reading--baseline/prompt.txt) · [Patch](results/03-reading--baseline/changes.patch) · [Replay checks](results/03-reading--baseline/replay-checks.json) |
+| 03-reading--skill | 127.5s | [Manifest](results/03-reading--skill/manifest.json) · [Prompt](results/03-reading--skill/prompt.txt) · [Patch](results/03-reading--skill/changes.patch) · [Replay checks](results/03-reading--skill/replay-checks.json) |
+| 04-component--skill | 165.0s | [Manifest](results/04-component--skill/manifest.json) · [Prompt](results/04-component--skill/prompt.txt) · [Patch](results/04-component--skill/changes.patch) · [Replay checks](results/04-component--skill/replay-checks.json) |
+| 05-existing--baseline | 74.3s | [Manifest](results/05-existing--baseline/manifest.json) · [Prompt](results/05-existing--baseline/prompt.txt) · [Patch](results/05-existing--baseline/changes.patch) · [Replay checks](results/05-existing--baseline/replay-checks.json) |
+| 05-existing--skill | 79.6s | [Manifest](results/05-existing--skill/manifest.json) · [Prompt](results/05-existing--skill/prompt.txt) · [Patch](results/05-existing--skill/changes.patch) · [Replay checks](results/05-existing--skill/replay-checks.json) |
+
+A fresh input copy reproduced each output Git tree. All seven replays passed `npm run lint` and `npm run build` (including type checking). Both existing-product arms also passed `npm test` with eight tests each. Generated outputs were frozen before external review. The case reviewer records task behavior and rendered views separately.
+
 ## Verify the installed skill snapshot
 
 The seven-arm run evaluated skill tree `75958c3ea4684323352e11d02644177c12a721b4`. Its [archival delta](results/installed-skill.patch.gz) has SHA-256 `e8c160fa4525ab813e6d7600e7154a39e1a0d0d5aa2f97ec2edd9ad14d446893`. Apply it once at the exported skill root to inspect exactly what the treatment received.

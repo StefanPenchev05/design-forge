@@ -1,0 +1,10 @@
+{
+  "lint": {
+    "command": "npm run lint",
+    "exit": 0
+  },
+  "build": {
+    "command": "npm run build",
+    "exit": 0
+  }
+}

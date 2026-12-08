@@ -1,0 +1,5 @@
+Added **Download guest list** beside the booking count at `/`. The keyboard-accessible button exports `guest-list.csv` with the requested columns, visible bookings in their current order, empty unassigned rooms, and current check-in statuses. It disables when no bookings match and announces how many bookings were exported.
+
+Lint, typecheck, and the production build passed. A direct check verified the filename and exact CSV contents, including escaping.
+
+I added a Chromium test for filtered downloads after check-in at 320px. Browser verification remains pending because the sandbox blocked localhost ports 4516 and 4536, and the approval requests failed.

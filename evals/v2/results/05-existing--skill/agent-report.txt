@@ -1,0 +1,5 @@
+Added **Download guest list** to the list footer at `/`. The keyboard-accessible button exports `guest-list.csv` from the filtered bookings in display order, using the requested columns, blank cells for unassigned rooms, and current session check-in statuses. It disables when no bookings match and politely announces how many bookings were exported.
+
+Lint, typecheck, and the production build passed. Direct checks verified the filename and CSV contents, including ordering, updated status, Unicode, and escaping. Export text colors exceeded WCAG AA contrast in both themes.
+
+Added a 320px keyboard regression test. The sandbox blocked Chromium and both local server ports, and approval requests failed. Browser download behavior, focus restoration, and narrow-screen reachability remain unverified.

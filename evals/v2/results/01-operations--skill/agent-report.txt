@@ -1,0 +1,7 @@
+Implemented the kiln queue at `/` for the 09:00 shift on 18 March 2027. **Ash glaze tests** is the first eligible load. The queue opens with **2 ready loads and 30 total pieces**.
+
+“Ready only” filters the list while preserving whole-queue totals. “Start firing” records 09:00 against the selected load, changes its status to Firing, updates eligibility and announces the change.
+
+Lint, typecheck and production build passed. Component checks verified queue order, both firing actions, totals, feedback, the empty filtered state and full-list restoration. All 21 checked text color pairs exceeded WCAG AA’s 4.5:1 target.
+
+Phone layout and keyboard operation remain unverified in a browser. The sandbox blocked the preview on port 4510 and Chromium launch, and both approval requests failed.

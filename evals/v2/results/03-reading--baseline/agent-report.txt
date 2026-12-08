@@ -1,0 +1,5 @@
+Implemented the Night Bus Almanac service note at `/` with the requested title, Lila North’s byline, and the date 13 June 2026. All three sections appear in order, with in-page navigation including `#after-midnight`. The layout adapts to phone and desktop widths and includes an original night-bus illustration.
+
+Lint, typechecking, and the production build passed. I verified the title, byline, date, headings, and all three link targets in the rendered HTML.
+
+The sandbox blocked the preview on port 4513 and the Chromium launch. Approval requests failed, so visual layout and click behavior remain unverified.

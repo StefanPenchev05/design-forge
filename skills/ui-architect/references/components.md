@@ -5,7 +5,7 @@ For a meaningful reusable component, work from purpose → semantic element or e
 | Family | Decisions to make and verify |
 | --- | --- |
 | Actions | Use a button for an operation and a link for a destination. Name the object if the action repeats. Test hover, visible keyboard focus, active press and applicable disabled/busy states. Keep a pending action's footprint stable and guard against duplicate submission. |
-| Fields | Associate a persistent label, help and error text. Let the form own value/validation when it needs them. Preserve standard name, type, autocomplete, ref and event props. Exercise empty, long, invalid, corrected, read-only and optional content as applicable. |
+| Fields | Associate a persistent label, help and error text. Let the form own value/validation when it needs them. Preserve standard name, type, autocomplete, ref and event props. Exercise empty, long, invalid, corrected, read-only and optional content. If an example clips inside the narrowest input, shorten it or move it into wrapping help text. |
 | Navigation | Use real hrefs, an accessible nav label when multiple regions exist, and aria-current for the current destination. Wrap long link text and preserve reading order. Test direct entry, Back and visible focus. |
 | Feedback | Distinguish an inline explanation from an announcement of a change. Put a stable live region near its subject; polite for routine results, assertive only for urgent interruptions. Test busy, error, recovery and success with the underlying state. |
 | Collections | Define identity, label and available actions for each item. Express selected state with text or semantics as well as color. Test empty, one item, many items and long/missing attributes. Select list, table or grid according to the comparison. |
@@ -13,7 +13,7 @@ For a meaningful reusable component, work from purpose → semantic element or e
 
 Limit visual variants to repeated product roles and map them to shared tokens. Prefer a small public API with meaningful content and behavior props. Keep domain actions and persistence in the owner. Extract a shared component when multiple contexts need the same contract or responsibilities genuinely differ. A static caption needs typography and wrapping checks; state controls belong to interactive components.
 
-The [labeled field](../assets/starter/src/ui/TextField.tsx) shares IDs and help/error associations across [account access](../assets/starter/src/examples/Account.tsx) and [component states](../assets/starter/src/examples/Components.tsx). Test the same public component in both contexts.
+The [labeled field](../assets/starter/src/ui/TextField.tsx) gives each input a unique ID and associates its label, help and errors in both [account access](../assets/starter/src/examples/Account.tsx) and [component states](../assets/starter/src/examples/Components.tsx). Test the same public component in both contexts.
 
 ## Examples from the booking board
 
@@ -26,6 +26,6 @@ The [labeled field](../assets/starter/src/ui/TextField.tsx) shares IDs and help/
 
 ## Use the starter in a new project
 
-Copy the contents of the [starter](../assets/starter/) into an empty app directory, omitting generated dependencies and build/test output. From that directory, use the Node engine in package.json and run `npm ci`, then `npm run dev`. The arrival board uses a local booking fixture. Checking in a guest updates the current session and refreshing restores the fixture.
+Copy the contents of the [starter](../assets/starter/) into an empty app directory, omitting generated dependencies and build/test output. From that directory, use the Node engine in package.json and run `npm ci`, then `npm run dev`. Open the default route for the arrival board or /examples/ for the account, reading and component examples. The arrival board uses a local booking fixture. Checking in a guest updates the current session and refreshing restores the fixture.
 
 Run `npm run typecheck`, `npm run lint` and `npm run build` for static checks. Run `npx playwright install chromium` and `npm test` for browser checks. Inspect the rendered views before recording a visual finding.

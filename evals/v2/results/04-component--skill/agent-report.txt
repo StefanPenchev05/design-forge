@@ -1,0 +1,5 @@
+Implemented the workshop at `/`. Both forms use the exported `ShortTextField` component with independent drafts, character counts, validation, and save feedback. Users can edit past either limit and correct errors in place.
+
+Type checking, lint, and the production build passed. Direct checks passed for blank and over-limit rejection, draft retention, and saves at exactly 18 and 64 characters. Tested text color pairs met the WCAG AA contrast target.
+
+The sandbox blocked preview port `4514`, test port `4534`, and Chromium startup. Approval requests failed, so browser interaction and phone layout remain unverified.

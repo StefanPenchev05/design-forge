@@ -1,0 +1,174 @@
+diff --git a/src/App.tsx b/src/App.tsx
+index e9c5d42..2494267 100644
+--- a/src/App.tsx
++++ b/src/App.tsx
+@@ -1,7 +1,8 @@
+-import { ArrowRight, CalendarDays, CheckCheck, Clock3, ListFilter, Search } from "lucide-react";
++import { ArrowRight, CalendarDays, CheckCheck, Clock3, Download, ListFilter, Search } from "lucide-react";
+ import { useEffect, useRef, useState } from "react";
+ import { BookingDetails } from "./BookingDetails";
+ import { BookingList, type OpenBooking } from "./BookingList";
++import { downloadGuestList } from "./downloadGuestList";
+ import { Shell } from "./Shell";
+ import { Button } from "./ui/Button";
+ import { loadBookings, statuses, type Booking } from "./bookings";
+@@ -175,21 +176,35 @@ export function App() {
+             </div>
+           ))}
+         {load.phase === "ready" && (
+-          <div
+-            className="list-foot"
+-            role="status"
+-            aria-label="Booking updates"
+-            aria-live="polite"
+-            aria-atomic="true"
+-          >
+-            <span>
+-              {matches.length} of {rows.length} bookings
+-              <span className="sr-only">
+-                {needle && ` for “${query.trim()}”`}
+-                {filter !== "All statuses" && ` with status ${filter}`}.
+-              </span>
+-            </span>{" "}
+-            {announcement && <span>{announcement}</span>}
++          <div className="list-foot">
++            <div
++              role="status"
++              aria-label="Booking updates"
++              aria-live="polite"
++              aria-atomic="true"
++            >
++              <span>
++                {matches.length} of {rows.length} bookings
++                <span className="sr-only">
++                  {needle && ` for “${query.trim()}”`}
++                  {filter !== "All statuses" && ` with status ${filter}`}.
++                </span>
++              </span>{" "}
++              {announcement && <span>{announcement}</span>}
++            </div>
++            <Button
++              variant="outline"
++              disabled={matches.length === 0}
++              onClick={() => {
++                downloadGuestList(matches);
++                setAnnouncement(
++                  `Download started for ${matches.length} ${matches.length === 1 ? "booking" : "bookings"}.`,
++                );
++              }}
++            >
++              <Download size={16} aria-hidden="true" />
++              Download guest list
++            </Button>
+           </div>
+         )}
+       </section>
+diff --git a/src/downloadGuestList.ts b/src/downloadGuestList.ts
+new file mode 100644
+index 0000000..439f1d7
+--- /dev/null
++++ b/src/downloadGuestList.ts
+@@ -0,0 +1,20 @@
++import type { Booking } from "./bookings";
++
++function csvCell(value: string) {
++  return /[",\r\n]/.test(value) ? `"${value.replaceAll('"', '""')}"` : value;
++}
++
++export function downloadGuestList(bookings: Booking[]) {
++  const lines = ["Reference,Guest,Arrival,Room,Status"];
++  for (const { id, guest, time, room, status } of bookings) {
++    lines.push([id, guest, time, room ?? "", status].map(csvCell).join(","));
++  }
++
++  const file = new Blob([lines.join("\r\n"), "\r\n"], { type: "text/csv;charset=utf-8" });
++  const url = URL.createObjectURL(file);
++  const link = document.createElement("a");
++  link.href = url;
++  link.download = "guest-list.csv";
++  link.click();
++  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
++}
+diff --git a/src/styles.css b/src/styles.css
+index a430b22..bfc729f 100644
+--- a/src/styles.css
++++ b/src/styles.css
+@@ -125,9 +125,13 @@ body {
+   flex-shrink: 0;
+ }
+ .button-icon:hover,
+-.button-outline:hover {
++.button-outline:enabled:hover {
+   background: var(--subtle);
+ }
++.button:disabled {
++  opacity: 0.55;
++  cursor: default;
++}
+ .summary {
+   display: grid;
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+@@ -316,6 +320,7 @@ body {
+ }
+ .list-foot {
+   display: flex;
++  align-items: center;
+   flex-wrap: wrap;
+   justify-content: space-between;
+   gap: 0.5rem;
+@@ -324,6 +329,9 @@ body {
+   color: var(--muted);
+   font-size: 0.75rem;
+ }
++.list-foot .button {
++  color: var(--ink);
++}
+ .feedback {
+   display: grid;
+   justify-items: center;
+diff --git a/tests/guest-list.spec.ts b/tests/guest-list.spec.ts
+new file mode 100644
+index 0000000..e1319a3
+--- /dev/null
++++ b/tests/guest-list.spec.ts
+@@ -0,0 +1,40 @@
++import { readFile } from "node:fs/promises";
++import { expect, test } from "@playwright/test";
++
++test("downloads the filtered arrival order with session status and CSV escaping", async ({ page }) => {
++  const guest = 'Renée "Ray", Smith';
++  const base = { nights: 1, note: null, status: "Expected", room: null };
++  await page.route(/\/assets\/arrivals-[^/]+\.json$/, (route) =>
++    route.fulfill({
++      json: [
++        { ...base, id: "G2", guest, time: "16:00" },
++        { ...base, id: "G0", guest: "Elsewhere", time: "10:00" },
++        { ...base, id: "G1", guest: "Jo Smith", time: "13:00", room: "02" },
++      ],
++    }),
++  );
++  await page.setViewportSize({ width: 320, height: 700 });
++  await page.goto("/");
++  const search = page.getByRole("searchbox");
++  await search.fill("Smith");
++  const opener = page.getByRole("button", { name: `View ${guest}` });
++  await opener.click();
++  await page.getByRole("button", { name: "Check in guest" }).click();
++  await expect(opener).toBeFocused();
++  await page.keyboard.press("Tab");
++  const action = page.getByRole("button", { name: "Download guest list" });
++  await expect(action).toBeFocused();
++  await expect(action).toBeInViewport({ ratio: 1 });
++  const pending = page.waitForEvent("download");
++  await page.keyboard.press("Enter");
++  const download = await pending;
++  expect(download.suggestedFilename()).toBe("guest-list.csv");
++  const path = await download.path();
++  expect(await readFile(path, "utf8")).toBe(
++    'Reference,Guest,Arrival,Room,Status\r\nG1,Jo Smith,13:00,02,Expected\r\nG2,"Renée ""Ray"", Smith",16:00,,Checked in\r\n',
++  );
++  await expect(page.getByRole("status")).toContainText("Download started for 2 bookings.");
++  await expect(action).toBeFocused();
++  await search.fill("unknown");
++  await expect(action).toBeDisabled();
++});

@@ -57,7 +57,10 @@ def main():
         target = Path(temp).resolve() / ".agents" / "skills" / NAME
         shutil.copytree(SOURCE, target, ignore=GENERATED, symlinks=True)
         check_package(target)
-    for path in [ROOT / "README.md", ROOT / "AGENTS.md", *(ROOT / "evals").rglob("*.md")]:
+    documents = [ROOT / "README.md", ROOT / "AGENTS.md"]
+    for folder in ("docs", "evals"):
+        documents.extend((ROOT / folder).rglob("*.md"))
+    for path in documents:
         check_links(path, ROOT)
     print("Validated metadata, copied skill resources, starter entry points and repository documentation links.")
 

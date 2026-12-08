@@ -1,0 +1,808 @@
+diff --git a/index.html b/index.html
+index 2fe72ec..a0591a6 100644
+--- a/index.html
++++ b/index.html
+@@ -3,7 +3,7 @@
+   <head>
+     <meta charset="UTF-8" />
+     <meta name="viewport" content="width=device-width, initial-scale=1" />
+-    <title>Preview</title>
++    <title>Kiln queue · Heath Street Pottery</title>
+   </head>
+   <body>
+     <div id="root"></div>
+diff --git a/src/Kiln.tsx b/src/Kiln.tsx
+new file mode 100644
+index 0000000..ddf1a10
+--- /dev/null
++++ b/src/Kiln.tsx
+@@ -0,0 +1,49 @@
++// Orthographic view of a banded, top-loading studio kiln.
++export function Kiln() {
++  const rim = [
++    [45, 40],
++    [78, 27],
++    [139, 27],
++    [174, 40],
++    [174, 57],
++    [139, 71],
++    [78, 71],
++    [45, 57],
++  ];
++  const outline = (offset: number) => rim.map(([x, y]) => [x, y + offset].join(",")).join(" ");
++  return (
++    <svg
++      className="kiln"
++      viewBox="0 0 220 195"
++      fill="none"
++      stroke="currentColor"
++      strokeWidth="1.15"
++      strokeLinejoin="round"
++      aria-hidden="true"
++    >
++      <g opacity=".56" strokeDasharray="2 4">
++        <path d="M12 150l132 39m-97-7 152-53M110 8v171" />
++      </g>
++      <g fill="#343a33">
++        <path d="M55 139v15l12 5v-17m62 9v14l11-3v-14m19-8v13l9-4v-13" />
++        <polygon points={outline(88)} />
++        <path d="M45 51v87l33 15h61l35-15V51" />
++        {[0, 27, 54, 79].map((y) => (
++          <g key={y} transform={`translate(0 ${y})`}>
++            <path d="m45 54 33 14h61l35-14v5l-35 14H78L45 59Z" />
++          </g>
++        ))}
++        <path d="M78 71v84m61-84v84" />
++        <polygon points={outline(0)} />
++        <polygon points="51,41 81,30 137,30 168,42 168,54 137,66 81,66 51,54" />
++        <path d="M89 46v-6l4-3h24l4 2v7h-5v-5H94v5Z" />
++        <path d="m46 84-10-4-7 3v24l13 6 6-4Z" />
++        <path d="m30 84 11 5v23m0-23 6-4" />
++        <path d="m149 89 17-7 9 4v38l-18 8-8-4Z" />
++        <path d="m149 89 8 4 18-7m-18 7v39m3-35 11-5v8l-11 5Zm3 17 4-2m-4 7 4-2" />
++        <path d="M91 82h33v10H91z" />
++        <path d="M96 87h23" />
++      </g>
++    </svg>
++  );
++}
+diff --git a/src/main.tsx b/src/main.tsx
+index d345284..c8454fc 100644
+--- a/src/main.tsx
++++ b/src/main.tsx
+@@ -1,4 +1,192 @@
++import { useRef, useState } from "react";
+ import { createRoot } from "react-dom/client";
++import {
++  ArrowRight,
++  CalendarDays,
++  CheckCheck,
++  Clock3,
++  Flame,
++  Layers3,
++  ListOrdered,
++  UserRound,
++} from "lucide-react";
++import { Kiln } from "./Kiln";
++import "@fontsource-variable/inter";
++import "./style.css";
+ 
++type Load = { name: string; clay: string; pieces: number; status: string; startedAt?: string };
++const initial: Load[] = [
++  { name: "Ash glaze tests", clay: "Stoneware", pieces: 12, status: "Ready" },
++  { name: "Mug handles", clay: "Earthenware", pieces: 9, status: "Drying" },
++  { name: "Slip bowls", clay: "Porcelain", pieces: 6, status: "Ready" },
++  { name: "Platter slabs", clay: "Stoneware", pieces: 3, status: "Firing" },
++];
++
++function App() {
++  const [loads, setLoads] = useState(initial);
++  const [only, setOnly] = useState(false);
++  const [message, setMessage] = useState("");
++  const filter = useRef<HTMLInputElement>(null);
++  const ready = loads.filter((load) => load.status === "Ready");
++  const visible = only ? ready : loads;
++  const next = ready[0];
++  function start(name: string) {
++    setLoads((prev) =>
++      prev.map((load) =>
++        load.name === name ? { ...load, status: "Firing", startedAt: "09:00" } : load,
++      ),
++    );
++    setMessage(`${name} started firing at 09:00.`);
++    filter.current?.focus({ preventScroll: true });
++  }
++  return (
++    <>
++      <header>
++        <div className="wrap bar">
++          <div className="brand">
++            <div className="mark">
++              <Flame size={25} />
++            </div>
++            Heath Street Pottery
++          </div>
++          <span className="role">
++            <UserRound size={15} />
++            Studio technician
++          </span>
++        </div>
++      </header>
++      <main className="wrap">
++        <div className="heading">
++          <div>
++            <div className="eyebrow">
++              <span className="rule" />
++              Studio operations
++            </div>
++            <h1>Kiln queue</h1>
++          </div>
++          <div className="shift">
++            <span>
++              <CalendarDays />
++              18 March 2027
++            </span>
++            <span>
++              <Clock3 />
++              09:00 shift
++            </span>
++          </div>
++        </div>
++        <section className="overview" aria-label="Queue overview">
++          <div className="feature">
++            <div className="feature-copy">
++              <div className="eyebrow">
++                <span className="gold-dot" />
++                Next eligible load
++              </div>
++              <h2>{next?.name ?? "No ready loads"}</h2>
++              <p>
++                {next ? `${next.clay} · ${next.pieces} pieces` : "All eligible loads are firing."}
++              </p>
++            </div>
++            <Kiln />
++          </div>
++          <div className="metric">
++            <div className="metric-label">
++              <CheckCheck />
++              Ready loads
++            </div>
++            <strong>{ready.length}</strong>
++            <small>of {loads.length} loads</small>
++          </div>
++          <div className="metric">
++            <div className="metric-label">
++              <Layers3 />
++              Total pieces
++            </div>
++            <strong>{loads.reduce((sum, load) => sum + load.pieces, 0)}</strong>
++            <small>Across all loads</small>
++          </div>
++        </section>
++        <section className="panel" aria-labelledby="queue">
++          <div className="toolbar">
++            <h2 id="queue">
++              <ListOrdered size={20} />
++              Load queue
++            </h2>
++            <label>
++              <input
++                ref={filter}
++                type="checkbox"
++                checked={only}
++                onChange={(event) => {
++                  setOnly(event.target.checked);
++                  setMessage(
++                    event.target.checked
++                      ? `Showing ${ready.length} ready loads.`
++                      : "Showing all four loads.",
++                  );
++                }}
++              />
++              <span className="switch" />
++              Ready only
++            </label>
++          </div>
++          <table>
++            <thead>
++              <tr>
++                {["No.", "Load name", "Clay body", "Pieces", "Status", "Action"].map((s) => (
++                  <th key={s} scope="col">
++                    {s}
++                  </th>
++                ))}
++              </tr>
++            </thead>
++            <tbody>
++              {visible.map((load) => (
++                <tr key={load.name}>
++                  <td className="num">{String(loads.indexOf(load) + 1).padStart(2, "0")}</td>
++                  <th scope="row">{load.name}</th>
++                  <td className="clay">{load.clay}</td>
++                  <td className="pieces">
++                    {load.pieces}
++                    <span> pieces</span>
++                  </td>
++                  <td className="state">
++                    <span className={`badge ${load.status.toLowerCase()}`}>
++                      <i />
++                      {load.status}
++                    </span>
++                  </td>
++                  <td className="action">
++                    {load.status === "Ready" ? (
++                      <button
++                        type="button"
++                        aria-label={`Start firing ${load.name}`}
++                        onClick={() => start(load.name)}
++                      >
++                        Start firing
++                        <ArrowRight size={14} />
++                      </button>
++                    ) : (
++                      <span>{load.startedAt ? `Started ${load.startedAt}` : "—"}</span>
++                    )}
++                  </td>
++                </tr>
++              ))}
++            </tbody>
++          </table>
++          {!visible.length && (
++            <div className="empty">No ready loads. Clear “Ready only” to see the full queue.</div>
++          )}
++          <div className="foot">
++            <span>
++              Showing {visible.length} of {loads.length} loads
++            </span>
++            <span role="status">{message}</span>
++          </div>
++        </section>
++      </main>
++    </>
++  );
++}
+ const root = document.getElementById("root");
+-if (root) createRoot(root).render(<main />);
++if (root) createRoot(root).render(<App />);
+diff --git a/src/style.css b/src/style.css
+new file mode 100644
+index 0000000..6be2036
+--- /dev/null
++++ b/src/style.css
+@@ -0,0 +1,536 @@
++@import "tailwindcss";
++:root {
++  --ink: #262b25;
++  --muted: #60635a;
++  --paper: #f6f5f0;
++  --line: #d9dad1;
++  --gold: #eebd5c;
++  font-family: "Inter Variable", Arial, sans-serif;
++  color: var(--ink);
++  background: var(--paper);
++  font-variant-numeric: tabular-nums;
++}
++* {
++  box-sizing: border-box;
++}
++body {
++  margin: 0;
++}
++.wrap {
++  width: min(1216px, 90%);
++  margin: auto;
++}
++header {
++  background: #242923;
++  color: #fafaf5;
++  border-bottom: 3px solid #d5ab56;
++}
++.bar,
++.brand,
++.role,
++.heading,
++.shift,
++.shift span,
++.eyebrow,
++.metric-label,
++.toolbar,
++.toolbar h2,
++label,
++.badge,
++button,
++.foot {
++  display: flex;
++  align-items: center;
++}
++.bar {
++  height: 68px;
++  justify-content: space-between;
++}
++.brand {
++  gap: 12px;
++  font-size: 19px;
++  font-weight: 650;
++  letter-spacing: -0.7px;
++}
++.mark {
++  background: var(--gold);
++  color: #292d24;
++  width: 36px;
++  height: 36px;
++  display: grid;
++  place-items: center;
++  border-radius: 8px;
++}
++.role {
++  gap: 8px;
++  color: #dfdfd5;
++  font-size: 13px;
++}
++.heading {
++  justify-content: space-between;
++  align-items: end;
++  margin: 46px 0 25px;
++}
++.eyebrow,
++thead,
++.num,
++.foot,
++.metric-label {
++  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
++}
++.eyebrow,
++.metric-label,
++thead {
++  text-transform: uppercase;
++  letter-spacing: 0.1em;
++  font-size: 11px;
++  font-weight: 650;
++}
++.eyebrow {
++  gap: 9px;
++  color: #616654;
++}
++.rule {
++  width: 24px;
++  height: 2px;
++  background: #a38034;
++}
++h1 {
++  font-size: clamp(42px, 4vw, 60px);
++  font-weight: 620;
++  letter-spacing: -0.065em;
++  line-height: 1.04;
++  margin: 10px 0 0;
++}
++.shift {
++  gap: 14px;
++  color: #50544c;
++  font-size: 13px;
++  padding-bottom: 5px;
++}
++.shift span {
++  gap: 7px;
++}
++.shift :where(span + span) {
++  border-left: 1px solid #cccdc3;
++  padding-left: 14px;
++}
++.shift svg {
++  width: 15px;
++  height: 15px;
++}
++.overview {
++  display: grid;
++  grid-template-columns: 2.55fr 1fr 1fr;
++  gap: 14px;
++}
++.feature,
++.metric,
++.panel {
++  border-radius: 11px;
++  overflow: hidden;
++}
++.feature {
++  position: relative;
++  display: flex;
++  align-items: center;
++  min-height: 166px;
++  background-color: #30362e;
++  background-image:
++    linear-gradient(to right, #30362e 30%, transparent 90%),
++    linear-gradient(#454a402f 1px, transparent 1px),
++    linear-gradient(90deg, #454a402f 1px, transparent 1px);
++  background-size:
++    auto,
++    16px 16px,
++    16px 16px;
++  color: #fff;
++}
++.feature-copy {
++  z-index: 1;
++  padding: 26px;
++}
++.feature .eyebrow {
++  color: #efc56f;
++}
++.gold-dot,
++.badge i {
++  width: 7px;
++  height: 7px;
++  border-radius: 100%;
++  background: currentColor;
++}
++.feature h2 {
++  font-size: clamp(23px, 2.2vw, 34px);
++  line-height: 1.2;
++  font-weight: 550;
++  letter-spacing: -0.045em;
++  margin: 19px 0 6px;
++}
++.feature p {
++  font-size: 14px;
++  color: #deded2;
++}
++.kiln {
++  position: absolute;
++  right: 2%;
++  top: 2%;
++  height: 100%;
++  width: 36%;
++  color: #dbbd7b;
++}
++.metric {
++  border: 1px solid var(--line);
++  background: #fcfcf8;
++  padding: 22px 24px;
++  display: flex;
++  flex-direction: column;
++  justify-content: center;
++}
++.metric-label {
++  gap: 8px;
++  color: #51564b;
++}
++.metric-label svg {
++  width: 17px;
++  height: 17px;
++}
++.metric strong {
++  font-size: 46px;
++  font-weight: 550;
++  letter-spacing: -0.065em;
++  line-height: 1.1;
++  margin: 15px 0 5px;
++}
++.metric small {
++  font-size: 12px;
++  color: var(--muted);
++}
++.panel {
++  margin: 28px 0 44px;
++  background: #fff;
++  border: 1px solid #d1d3c9;
++}
++.toolbar {
++  justify-content: space-between;
++  padding: 19px 23px;
++}
++.toolbar h2 {
++  gap: 10px;
++  font-size: 19px;
++  font-weight: 630;
++  letter-spacing: -0.7px;
++}
++.toolbar h2 svg {
++  color: #626758;
++}
++label {
++  cursor: pointer;
++  gap: 9px;
++  min-height: 32px;
++  font-size: 13px;
++  font-weight: 500;
++  position: relative;
++}
++input {
++  position: absolute;
++  opacity: 0;
++  width: 1px;
++}
++.switch {
++  width: 32px;
++  height: 19px;
++  border-radius: 14px;
++  background: #85897f;
++  position: relative;
++}
++.switch:after {
++  content: "";
++  position: absolute;
++  left: 3px;
++  top: 3px;
++  width: 13px;
++  height: 13px;
++  background: white;
++  border-radius: 100%;
++}
++input:checked + .switch {
++  background: #426140;
++}
++input:checked + .switch:after {
++  left: 16px;
++}
++table {
++  width: 100%;
++  border-collapse: collapse;
++  font-size: 14px;
++  text-align: left;
++}
++thead {
++  background: #f2f3ed;
++  color: #5a6054;
++  font-size: 10px;
++}
++thead th {
++  font-weight: 600;
++  padding: 11px 12px;
++  border-block: 1px solid var(--line);
++}
++tbody :is(td, th) {
++  padding: 17px 12px;
++  height: 74px;
++  border-bottom: 1px solid #e4e6dc;
++}
++tr > :first-child {
++  padding-left: 24px;
++  width: 7%;
++}
++tr > :last-child {
++  text-align: right;
++  padding-right: 24px;
++}
++tbody th {
++  font-size: 15px;
++  font-weight: 620;
++  letter-spacing: -0.35px;
++}
++.num {
++  color: #697063;
++  font-size: 12px;
++}
++.clay,
++.pieces,
++.action > span {
++  color: #5d6258;
++}
++.pieces span {
++  display: none;
++}
++.badge {
++  gap: 7px;
++  display: inline-flex;
++  font-size: 12px;
++  line-height: 1;
++  font-weight: 550;
++  padding: 7px 10px;
++  border-radius: 5px;
++}
++.badge i {
++  width: 6px;
++  height: 6px;
++}
++.ready {
++  color: #365a40;
++  background: #e6efe5;
++}
++.drying {
++  color: #6e5928;
++  background: #f7efdb;
++}
++.firing {
++  color: #984726;
++  background: #f9e6da;
++}
++button {
++  margin-left: auto;
++  justify-content: center;
++  gap: 11px;
++  cursor: pointer;
++  background: var(--gold);
++  border: 1px solid #d6a64c;
++  color: #302a1d;
++  border-radius: 6px;
++  font-size: 13px;
++  font-weight: 600;
++  min-height: 34px;
++  padding: 7px 12px;
++}
++input:focus-visible + .switch,
++button:focus-visible {
++  outline: 3px solid #40699a;
++  outline-offset: 3px;
++}
++button:hover {
++  background: #e8ae43;
++}
++.foot {
++  justify-content: space-between;
++  flex-wrap: wrap;
++  gap: 5px;
++  padding: 14px 24px;
++  background: #fafbf6;
++  color: #5c6257;
++  font-size: 11px;
++}
++.empty {
++  text-align: center;
++  padding: 32px;
++  font-size: 14px;
++}
++@media (max-width: 900px) {
++  .wrap {
++    width: 94%;
++  }
++  .overview {
++    grid-template-columns: 2.15fr 1fr 1fr;
++    gap: 10px;
++  }
++  .metric {
++    padding: 18px;
++  }
++  .feature-copy {
++    padding: 18px;
++  }
++  .kiln {
++    right: 0;
++    width: 34%;
++  }
++  .heading {
++    margin-top: 32px;
++  }
++}
++@media (max-width: 700px) {
++  .wrap {
++    width: calc(100% - 32px);
++  }
++  .bar {
++    height: 57px;
++  }
++  .brand {
++    font-size: 16px;
++    gap: 8px;
++  }
++  .role {
++    font-size: 11px;
++  }
++  .role svg {
++    display: none;
++  }
++  .mark {
++    width: 30px;
++    height: 30px;
++  }
++  .heading {
++    display: block;
++    margin: 27px 0 16px;
++  }
++  .shift {
++    margin-top: 16px;
++    font-size: 12px;
++  }
++  .overview {
++    grid-template-columns: 1fr 1fr;
++  }
++  .feature {
++    grid-column: span 2;
++    min-height: 124px;
++  }
++  .feature h2 {
++    margin-top: 12px;
++  }
++  .kiln {
++    width: 33%;
++    right: 2%;
++  }
++  .metric {
++    padding: 14px 16px;
++  }
++  .metric strong {
++    font-size: 32px;
++    margin: 6px 0 1px;
++  }
++  .metric-label {
++    font-size: 10px;
++  }
++  .panel {
++    margin-top: 18px;
++  }
++  .toolbar {
++    padding: 12px 14px;
++  }
++  .toolbar h2 {
++    font-size: 17px;
++  }
++  table,
++  tbody {
++    display: block;
++  }
++  thead {
++    position: absolute;
++    clip-path: inset(50%);
++    width: 1px;
++    height: 1px;
++    overflow: hidden;
++  }
++  tbody tr {
++    display: grid;
++    grid-template-columns: 1fr auto;
++    align-items: center;
++    gap: 5px 8px;
++    padding: 14px;
++    border-top: 1px solid var(--line);
++  }
++  tbody tr > :is(th, td) {
++    height: auto;
++    border: 0;
++    padding: 0;
++    width: auto;
++  }
++  .num {
++    display: none;
++  }
++  tbody th {
++    grid-area: 1 / 1;
++  }
++  .state {
++    grid-area: 1 / 2;
++    justify-self: end;
++  }
++  .clay {
++    grid-area: 2 / 1;
++    font-size: 12px;
++  }
++  .pieces {
++    grid-area: 3 / 1;
++    font-size: 12px;
++  }
++  .pieces span {
++    display: inline;
++  }
++  .action {
++    grid-area: 2 / 2 / 4 / 3;
++  }
++  .action > span {
++    font-size: 11px;
++  }
++  .foot {
++    border-top: 1px solid var(--line);
++    padding: 13px 14px;
++  }
++  .badge {
++    padding: 5px 8px;
++  }
++  button {
++    font-size: 12px;
++  }
++  .feature .eyebrow {
++    font-size: 10px;
++  }
++}
++@media (max-width: 365px) {
++  .role {
++    max-width: 60px;
++  }
++  .feature h2 {
++    font-size: 21px;
++  }
++  .metric {
++    padding: 12px;
++  }
++  .metric-label {
++    gap: 5px;
++  }
++  .toolbar h2 {
++    gap: 6px;
++  }
++}
