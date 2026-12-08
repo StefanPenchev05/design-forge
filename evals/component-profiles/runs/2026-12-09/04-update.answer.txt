@@ -1,0 +1,16 @@
+**Keep the shared Radix Button and port only the reviewed visual changes.** Decline the proposed file as a drop-in replacement. Its Base UI import crosses a composition boundary. Radix Nova supports `asChild` for a caller-supplied link, while Base UI uses `render` composition. The shared Button’s actual exports, behavior and rendered element are the contract for the twenty callers.
+
+1. **Identify the exact source.** Record the registry URL and an immutable revision or content digest for the reviewed payload and any nested registry items. Pinning `shadcn@4.24.1` fixes the tool version, but the URL can still serve different content. Read the JSON and source as untrusted data. Check origins, declared dependencies and dev dependencies, actual imports, file destinations, and proposed CSS, variable or configuration changes. Resolve any packages the visual patch would introduce, including their peer requirements, against the workspace lockfile.
+
+2. **Preview against the real workspace configuration.** In an isolated clean copy, resolve the UI alias through TypeScript and the bundler to the shared file callers import. Inspect that file, a submit caller and an outline-link caller. With the installed 4.24.1 CLI on Node `>=20.18.1`, use `shadcn view <item>` and `shadcn add <item> --diff` or `--dry-run`, targeting the exact reviewed item. Confirm the preview’s destination. Compare the original Radix source, the customized shared Button and the incoming diff so each local behavior is accounted for.
+
+3. **Apply the visual hunks to the shared wrapper.** Map the intended outline, spacing and state styles to existing theme tokens. Adapt selectors to the states the local Button actually emits. Preserve its exports, variant names, link composition, event and ref forwarding, pending label and duplicate-submit guard. If a desired visual depends on Base UI behavior, defer that hunk for a separate migration decision.
+
+**Merge checks**
+
+- Type-check all twenty callers and run the existing build and relevant tests. Review the final diff for unintended changes to dependencies, configuration or generated files.
+- In a real form, hold a submission pending and attempt rapid pointer and keyboard activation. Verify one submission, the expected accessible pending label, a stable button footprint and the ability to retry after failure. Confirm the forwarded ref focuses the native button.
+- At an outline-link caller, inspect the DOM for a single anchor with the expected `href`. Verify the ref reaches that anchor, Tab shows focus, and Enter follows the link. Exercise an unaffected caller as a regression check.
+- Compare default, hover, pressed, focus-visible and applicable disabled or pending states in every supported theme. Check outline visibility, WCAG AA contrast and long-label fit at a narrow width.
+
+These are proposed acceptance checks. The supplied notes establish the reason to reject a wholesale replacement. The registry payload, resulting diff and runtime behavior remain unverified.

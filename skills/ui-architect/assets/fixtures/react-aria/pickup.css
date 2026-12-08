@@ -1,0 +1,37 @@
+:root {
+  --paper: #f9f8f2;
+  --surface: #fff;
+  --ink: #232a25;
+  --secondary: #48554e;
+  --line: #68786d;
+  --focus: #074e38;
+  --selected: #dfede1;
+  --error: #8c252c;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 34rem; margin: 8vh auto; padding: 0 1rem; }
+h1 { margin: 0 0 1.5rem; font: 2rem/1.15 Georgia, serif; }
+form { display: grid; gap: 1.15rem; }
+.schedule { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr)); gap: 1rem; }
+.react-aria-TextField, .react-aria-Select, .react-aria-DateField { display: grid; align-content: start; gap: .3rem; min-width: 0; }
+.react-aria-Label { font-weight: 600; }
+input, button, .react-aria-DateInput, .react-aria-Popover {
+  font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: .35rem;
+}
+input, button, .react-aria-DateInput { padding: .5rem .7rem; min-width: 0; }
+button { cursor: pointer; }
+.react-aria-Select button { display: flex; justify-content: space-between; gap: .5rem; }
+.react-aria-DateInput { display: flex; }
+[slot="description"] { color: var(--secondary); font-size: .9rem; }
+.react-aria-FieldError { color: var(--error); }
+.react-aria-Popover { width: var(--trigger-width); padding: .25rem; }
+.react-aria-ListBoxItem { padding: .4rem; }
+.react-aria-ListBoxItem[data-selected] { font-weight: bold; }
+.react-aria-ListBoxItem[data-focused] { background: var(--selected); }
+:focus-visible, [data-focus-visible] { outline: 2px solid var(--focus); outline-offset: 2px; }
+.save { justify-self: start; background: var(--focus); color: white; }
+output { display: block; margin-top: 1rem; overflow-wrap: anywhere; }

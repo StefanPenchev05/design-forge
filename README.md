@@ -64,6 +64,8 @@ All examples share one React, TypeScript, Vite and Tailwind 4 project with local
 
 ## Validate the package and starter
 
+For locally owned registry components or an installed headless primitive, use the [four implementation profiles](skills/ui-architect/references/libraries/README.md). The [print pickup fixture](skills/ui-architect/assets/fixtures/react-aria/README.md) runs separately from the starter and exercises React Aria fields, a portaled choice and localized date segments. Its README lists the clean installation, type, build and Chromium checks.
+
 From the repository root, run the validator with Python 3 and PyYAML. It checks a temporary repository-style installation, its metadata, relative references and package resources, and repository documentation links.
 
 ```sh
@@ -84,6 +86,8 @@ npm test
 The 12 Chromium tests cover booking announcements, focus, dialogs, totals, loading, retry and themes, plus local account access, recovery, article navigation and image failure, shared field states and responsive reachability. Settings, onboarding, marketing, browse/detail and Tailwind 3 have implementation guidance. Full accessibility conformance, real assistive-technology speech, other browser engines and human visual preference remain unverified. [Interaction tests](skills/ui-architect/assets/starter/tests/) · [Review contract](skills/ui-architect/references/visual-review.md)
 
 ## Reproduce the evaluations
+
+The [component-profile exercises](evals/component-profiles/README.md) examine version-specific composition, ownership, registry updates and native or non-React alternatives.
 
 The [prompt-recipe exercises](evals/prompt-recipes/README.md) cover eight contrasting decisions, including a creative-to-technical handoff and a review-only request.
 

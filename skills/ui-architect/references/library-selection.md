@@ -47,11 +47,13 @@ For an architectural choice, capture the following in a short internal note or t
 
 Use the strategy in the [design contract](design-contract.md) and [component implementation](components.md). Set hierarchy, typography, density, imagery and motion from the audience, content and [visual brief](direction-and-assets.md). A library theme is a starting point. Verify the resulting interface using the [rendered review](visual-review.md).
 
+For implementation, open the [profile for the selected or already installed layer](libraries/README.md). Start with local source when a registry item is involved. Follow only the underlying primitive whose behavior needs work. A native or non-React solution can continue with its own framework and component contract.
+
 ## Candidate catalog
 
 Read only the rows relevant to the gap. This is an open list. In a Vue, Svelte, server-template or other project, start with that ecosystem's components and apply the same gates to any additional candidate. Keep the existing CSS approach unless a justified change is part of the strategy.
 
-**Evidence.** Official documentation checked 9 December 2026. All third-party entries are documented guidance. The sole prior integration evidence cited here covers the starter's Radix Dialog and its tested native/local controls. Part 1 adds no integration tests. Recheck the target release and deployment before selection.
+**Evidence.** Official documentation checked 9 December 2026. The starter exercises its own Radix Dialog and native/local controls. The [React Aria fixture](../assets/fixtures/react-aria/) exercises fields, selection and localized date entry. The profiles distinguish source inspection, type checking and browser evidence. Recheck the target release and deployment before selection.
 
 | Role | Candidate | Consider it for | Check in the target project | Source |
 | --- | --- | --- | --- | --- |

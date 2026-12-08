@@ -2,6 +2,8 @@
 
 For a meaningful reusable component, work from purpose → semantic element or existing primitive → content → variants → relevant states → interaction → resizing behavior → verification. Read its implementation, types and a caller before extending the API.
 
+Describe the anatomy in caller terms. Which node carries the accessible name, receives the ref and handles activation? Which parts are optional? Define the smallest public props/events and who owns the current value, initial value, domain command and pending state. Derive visual variants, geometry, spacing, type, colors and motion from the [design contract](design-contract.md). Try long labels, missing optional content, constrained widths and a second caller before making a variant public. For primitive-specific work, open the [profile for the actual implementation](libraries/README.md). Local markup and native controls can proceed directly to verification.
+
 | Family | Decisions to make and verify |
 | --- | --- |
 | Actions | Use a button for an operation and a link for a destination. Name the object if the action repeats. Test hover, visible keyboard focus, active press and applicable disabled/busy states. Keep a pending action's footprint stable and guard against duplicate submission. |
@@ -10,6 +12,11 @@ For a meaningful reusable component, work from purpose → semantic element or e
 | Feedback | Distinguish an inline explanation from an announcement of a change. Put a stable live region near its subject; polite for routine results, assertive only for urgent interruptions. Test busy, error, recovery and success with the underlying state. |
 | Collections | Define identity, label and available actions for each item. Express selected state with text or semantics as well as color. Test empty, one item, many items and long/missing attributes. Select list, table or grid according to the comparison. |
 | Overlays | Use a verified popover or dialog primitive appropriate to the interruption. Name it, handle Escape, test keyboard containment for a modal and restore focus to the opener or a logical surviving control. Allow internal scrolling on a short viewport. |
+| Menus and selection controls | A menu executes commands. A select commits a value. Use stable IDs and distinguish focus, highlight, selection and disabled states. Test opening, arrow navigation, commit, cancellation and typeahead where supported. |
+| Dates | Identify civil date, local time or zoned appointment before choosing the control. Verify keyboard editing, locale order, boundary dates and the stored value after reopening. |
+| Disclosures | A named button or native summary reveals supplementary content. Keep its expanded state and content association accurate. Verify keyboard toggling and that focus survives collapse. |
+| Notifications | Announce the result once after the underlying change. Keep actionable recovery reachable and coordinate notifications with field-level errors. |
+| Tooltips | Give the trigger its own accessible name. Put supplementary information in the tooltip and make it available on keyboard focus as well as hover. Check dismissal. Put essential instructions and interactive content in a persistent description or an appropriate disclosure. |
 
 Limit visual variants to repeated product roles and map them to shared tokens. Prefer a small public API with meaningful content and behavior props. Keep domain actions and persistence in the owner. Extract a shared component when multiple contexts need the same contract or responsibilities genuinely differ. A static caption needs typography and wrapping checks; state controls belong to interactive components.
 

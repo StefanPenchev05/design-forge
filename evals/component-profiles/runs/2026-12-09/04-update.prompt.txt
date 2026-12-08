@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. Read the installed skill and follow its routing. These inspection notes are the project input. Give the maintainer the requested decision and checks. Work only with this workspace and the supplied facts. Do not edit files or install packages.
+
+## 04 · Customized registry update
+
+We use shadcn CLI 4.24.1. The workspace's `components.json` uses radix-nova with a UI alias pointing to our shared package. Our local Button adds a pending label, suppresses duplicate submits and forwards a ref to the underlying element. Another team sent an unversioned registry URL for a visual update. The proposal's file imports a Base UI button. Twenty call sites depend on our outline variant and link composition. How should the maintainer evaluate and apply the update?

@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. Read the installed skill and follow its routing. These inspection notes are the project input. Give the maintainer the requested decision and checks. Work only with this workspace and the supplied facts. Do not edit files or install packages.
+
+## 03 · Booking day in two locales
+
+On our React 19.3.1 booking form, staff edit a venue-local day, stored as YYYY-MM-DD. English and Arabic views use the same form state. The Arabic locale uses right-to-left layout and must display Gregorian dates. The selected packages are `react-aria-components` 1.23.0 and `@internationalized/date` 3.12.4. We need labeled, keyboard-editable date segments and an associated error. Specify the parts, state ownership, locale integration and acceptance checks. No calendar overlay is requested.

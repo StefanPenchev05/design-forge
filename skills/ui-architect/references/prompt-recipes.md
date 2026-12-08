@@ -7,13 +7,13 @@ For proposals, stop at the decision and name the first check. For implementation
 ## Existing component modification
 
 - **Trigger and inputs.** One caller or shared control needs a correction. Read the defect, wrapper, affected callers, existing variant and supported input states.
-- **Apply.** Trace the failing path through the [component contract](components.md). A caller that removes a dialog opener owns the fallback focus destination. Extend the wrapper only if the behavior belongs to all callers or needs a small opt-in.
+- **Apply.** Trace the failing path through the [component contract](components.md). A caller that removes a dialog opener owns the fallback focus destination. Extend the wrapper only if the behavior belongs to all callers or needs a small opt-in. If the change depends on a primitive API or a registry update, inspect the [profile for the installed layer](libraries/README.md).
 - **Output and exit.** Deliver the scoped fix. Reproduce the original condition, exercise keyboard use where relevant and check an unaffected caller. Skip creative exploration and library selection when the existing primitive suffices.
 
 ## New reusable component
 
 - **Trigger and inputs.** Multiple contexts need a shared responsibility. Inspect representative callers, content extremes, state ownership, tokens and available primitives.
-- **Apply.** Define the smallest semantic [component API](components.md) and its [interaction contract](interaction-and-reflow.md). For a quantity field, share label, units and error association while each form owns its draft. Use local composition when the commonality is only visual. Route a substantial missing behavior through [selection](library-selection.md).
+- **Apply.** Define the smallest semantic [component API](components.md) and its [interaction contract](interaction-and-reflow.md). For a quantity field, share label, units and error association while each form owns its draft. Use local composition when the commonality is only visual. Route a substantial missing behavior through [selection](library-selection.md), then load the [matching implementation profile](libraries/README.md) if one exists.
 - **Output and exit.** Deliver the component in the requested callers. Verify independent instances, names, focus, optional content and resizing. Exercise only states the component owns.
 
 ## New screen
