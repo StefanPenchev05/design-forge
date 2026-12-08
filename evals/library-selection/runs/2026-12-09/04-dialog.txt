@@ -1,0 +1,9 @@
+Keep the local shadcn/Radix dialog and let the **reservations view own the focus fallback**. That view knows whether completing a reservation removes its row and has a persistent search field where the user can continue working.
+
+- **When the opener survives**, use the wrapper’s existing focus restoration. This covers Escape, Cancel, and successful completion when the row still matches the filter.
+- **When completion removes the opener**, focus the search field during the dialog’s close-focus callback. Suppress default restoration only for that close. Base the decision on the updated filtered list so a delayed row removal cannot take focus away again.
+- **At the wrapper boundary**, check whether the local dialog content forwards Radix’s `onCloseAutoFocus`. If needed, forward that optional callback while preserving the default for existing callers. Keep the current markup, styling, and keyboard handling.
+
+**Verify with a keyboard.** Open a reservation from the filtered list, check Tab and Shift+Tab containment, then press Escape and confirm focus returns to the opener. Reopen and complete the last matching reservation. Once the list settles, the search field should have visible focus, retain its query, and accept typing immediately. Check ordinary dismissal in the other two views as well.
+
+The wrapper API and runtime behavior remain unverified because only inspection notes were supplied.

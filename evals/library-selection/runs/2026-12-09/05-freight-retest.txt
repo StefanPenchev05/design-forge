@@ -1,0 +1,15 @@
+Use **native React controls for the workspace and a specialist grid for the ledger**. My first ledger candidate is the MIT-licensed **Glide Data Grid**, conditional on React-version compatibility and a keyboard acceptance check. Its editing interface exposes the paste destination and a two-dimensional array of clipboard values. That lets the application validate each freight amount while preserving the spreadsheet’s row and column alignment. [Glide Data Grid](https://github.com/glideapps/glide-data-grid) · [Editing and paste documentation](https://docs.grid.glideapps.com/api/dataeditor/editing)
+
+| Owner | Responsibility |
+|---|---|
+| Workspace controls | Use labeled inputs, selects and buttons for filters, paging and saving. Own the shared typography, spacing, focus and status colors, and apply them to the grid. |
+| Ledger grid | Own the active cell, keyboard traversal, inline editor, range selection and paste gesture. Keep rows compact, right-align amounts and reserve space for text such as **Edited** or **Invalid amount**. Associate each error with its cell so a clerk can find and correct it by keyboard. |
+| Reconciliation state | Fetch pages from the 80,000-row ledger. Keep drafts outside the rendered page, keyed by stable charge ID and field. Preserve the raw text and validation result for every edited cell. Merge server responses by ID and clear only the draft revision the server accepted. |
+
+**Make recovery the acceptance test.** Paste a three-row, two-column range with one malformed amount. All six entries should remain visible as drafts, with the invalid cell identified. The clerk should be able to page away and back, reach the error by keyboard, correct it and save without re-entering the other five values. For a paste extending beyond the loaded page, resolve every destination ID before applying it, or reject the whole paste with a page-boundary message. Silent truncation would leave the clerk reconciling an incomplete range.
+
+**What could change the choice**
+
+- **React version and accessibility.** Glide 6.0.3 declares React and React DOM support through 18, plus peers on `lodash`, `marked` and `react-responsive-carousel`. If the workspace targets React 19 or later, select a release or grid with matching peers. With no application supplied, runtime compatibility, keyboard focus, screen-reader error feedback and WCAG AA contrast remain unverified. [Glide 6.0.3 package](https://www.npmjs.com/package/@glideapps/glide-data-grid/v/6.0.3)
+- **Commercial approval.** If the developer approves a paid license, AG Grid Enterprise becomes worth comparing for its built-in clipboard operations. Its clipboard feature is Enterprise-tier. Server paging alone does not justify that purchase. [AG Grid clipboard documentation](https://www.ag-grid.com/react-data-grid/clipboard/)
+- **A simpler editing workflow.** If clerks move to one-record-at-a-time editing and drop rectangular paste and cell traversal, a native table with a row form becomes the simpler choice. With the current brief, a headless table leaves the team responsible for implementing and maintaining those spreadsheet interactions.

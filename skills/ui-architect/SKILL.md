@@ -7,6 +7,8 @@ description: Design, implement, improve or review web UI and UX in Codex. Use fo
 
 Inspect project instructions, representative screens and callers, manifests, active lockfile, CSS entry points, tokens, fonts, assets, primitives and available run/test/browser tools. Preserve the established stack and product language. Identify the user's main job in ordinary language, such as reading, understanding, finding, comparing, deciding, entering information or completing an action.
 
+For a small change covered by existing components, inspect the wrapper and caller, keep the foundation and skip the catalog. Load [library selection](references/library-selection.md) for a new app without a foundation, a substantial new interaction, a library evaluation or choice, a requirement the existing system cannot meet, or an explicitly requested component-system migration. Carry the selected foundation and any specialist into the design contract before implementation. Derive visual direction from the brief and product.
+
 | Request | Scope and first decision |
 | --- | --- |
 | Component or section | Identify its callers and responsibility. Use the [component contract](references/components.md) and verify it in context. Keep the surrounding page within the requested scope. |

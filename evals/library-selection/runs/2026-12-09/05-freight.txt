@@ -1,0 +1,15 @@
+Use **native React form controls with shared CSS for the workspace** and **a specialist grid for the ledger**. My first ledger candidate is MIT-licensed Glide Data Grid 6.0.3 if React 18 fits the project. Its declared React and React DOM peer ranges end at 18, so the React major is the first decision gate. [Glide 6.0.3 package metadata](https://raw.githubusercontent.com/glideapps/glide-data-grid/v6.0.3/packages/core/package.json)
+
+| Owner | Responsibility |
+|---|---|
+| Workspace controls | Use labeled inputs, selects and buttons for filters, paging and saving. Define density, typography, focus and status colors once, and apply them to both controls and ledger. |
+| Ledger grid | Own the active cell, keyboard traversal, inline editor and rectangular paste. Keep rows compact, right-align amounts and reserve space for a visible edit status. Glide exposes the paste target and a two-dimensional array of strings, so the app can inspect every amount before conversion. [Glide editing and paste](https://docs.grid.glideapps.com/api/dataeditor/editing) |
+| Application | Fetch bounded server pages from the 80,000-row ledger. Keep drafts independently of the page cache, keyed by stable charge ID and column. Preserve each raw entry and its validation result. Clear only the draft revision the server acknowledges. |
+
+If a clerk pastes six amounts and one is invalid, **keep all six entries**. Mark the affected cell “Invalid amount,” show “Edited” on the other changed rows, and let the clerk return by keyboard to correct that one value. Paging away and back should restore the drafts. I’d initially scope paste to the loaded page and reject an overhanging rectangle in full with a message, so a clerk can never mistake a truncated paste for a successful one.
+
+**What could change the choice**
+
+- **A newer React major or an accessibility gap.** Reopen grid selection if the chosen React version falls outside the release’s peer range. Before adoption, verify a keyboard-only paste, correction, page change and save in the target browsers. Check that a screen reader identifies the row, column and error, and that focus and status meet the WCAG AA contrast target. These behaviors remain unverified in this workspace.
+- **Cross-page paste.** If clerks routinely paste across pages, require a server contract that resolves the entire rectangle to stable charge IDs in the current sort order before staging edits. That changes the grid evaluation more than the total row count does.
+- **Commercial approval.** AG Grid Enterprise becomes an alternative if the developer approves its license and prefers its built-in clipboard workflow. AG Grid places spreadsheet paste in Enterprise. A headless table is another option if the team explicitly accepts ownership of keyboard traversal, editors and range paste. [AG Grid clipboard](https://www.ag-grid.com/react-data-grid/clipboard/) · [TanStack Table overview](https://tanstack.com/table/latest/docs/overview)

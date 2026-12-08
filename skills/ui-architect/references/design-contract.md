@@ -2,6 +2,8 @@
 
 For a substantial new screen, record the audience and job, success condition, dominant content, reading/action order, composition and reason, type and surface roles, assets, supported themes and narrow-screen transformation. A sentence or two usually suffices. For a small change, inspect a neighboring screen and preserve its established hierarchy.
 
+When the task includes a component strategy decision, name the foundation, any specialist's responsibility and the integration constraints that affect the screen. Use that decision when choosing primitives and defining verification.
+
 **Example contract.** A desk clerk scans today's arrivals in time order and opens one stay to check in a guest. Put the date and outstanding counts above aligned rows so the clerk can compare times, use a quiet surface and restrained status labels, and keep secondary stay details in the dialog on a phone.
 
 When [creative discovery](creative-discovery.md) or the [designer team](design-team.md) informed the direction, retain its chosen structure, key tradeoff, relevant evidence and consequential assumptions in this same contract. Distinguish proposed visual values from measured ones. Pass required behaviours to component selection, and name what the first rendered slice should verify. A separate design document is optional.

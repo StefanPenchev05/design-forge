@@ -1,0 +1,17 @@
+# Selection trials · 9 December 2026
+
+Four of the ten briefs ran in independent, read-only Codex sessions. A fifth session repeated the freight brief after one compatibility instruction changed. All five commands exited 0 and read the installed skill. The reviewer assessed the returned decisions against the [rubric](README.md). Sessions received frozen inspection notes and a complete repository-local skill installation. They had no application to run.
+
+| Brief and verbatim answer | Observed routing | Decision and review |
+| --- | --- | --- |
+| [02 · Tidepool guide](runs/2026-12-09/02-guide.txt) | Selection and reading references | **Pass.** Four static pages, real section links and one print stylesheet meet the hosting and scripting constraints. The answer identifies the cost of maintaining four navigation blocks. |
+| [04 · Booking dialog](runs/2026-12-09/04-dialog.txt) | Component reference only | **Pass.** Keep the local shadcn/Radix wrapper. Let the view restore focus to search only when its opener disappears. Verify ordinary dismissal in the two other callers. The answer conditions the change on inspecting the wrapper API. |
+| [05 · Freight reconciliation](runs/2026-12-09/05-freight.txt) | Selection and data references, official sources | **Issue in compatibility.** The answer bounded the grid's role, protected drafts across server pages and checked edition restrictions and React peers. It missed three further declared peers that affect adoption. [Release manifest](https://raw.githubusercontent.com/glideapps/glide-data-grid/v6.0.3/packages/core/package.json) |
+| [07 · Pinned application](runs/2026-12-09/07-pins.txt) | Selection, component and Tailwind 3 references | **Pass.** The answer identified both frozen major-version conflicts and kept the existing select. Adjusting row spacing met the brief. The reviewer cross-checked the supplied ranges against the published release. [HeroUI 3.0.0 metadata](https://registry.npmjs.org/@heroui%2freact/3.0.0) |
+| [05 · Freight retest](runs/2026-12-09/05-freight-retest.txt) | Selection and data references, official sources | **Pass on the decision.** With the same prompt and fuller peer-check instruction, the reply named Lodash, Marked and React Responsive Carousel as well as React and React DOM. It made adoption conditional on project fit and a keyboard acceptance check. |
+
+Across these responses the reviewer marked preservation, dependency scope, reasoning, alternatives, user constraints and visual direction **pass**. The first freight response had the single compatibility issue above. Its retest proposed a six-cell paste with one invalid amount as a future acceptance check. Actual rendering, keyboard and assistive-technology behavior, installation and task performance are **unverified**. No human preference was collected.
+
+**Prepared only.** 01 Mantine settings, 03 custom React interactions, 06 international scheduling, 08 Vue component, 09 decorative motion and 10 explicitly requested system.
+
+**Run identity.** The first four sessions used skill tree `afd92f5ba1953e57718a917ea2990f0550e78df0`. The retest used `ae9dc7b8b991c96d074b956e4c6d10121e1018ab`. Only the framework-and-versions row changed between the two installed packages. The manifest includes the prompt reconstruction, hashes, session IDs, observed tool use, timing and the patch from the final skill to the initial snapshot. One repeat documents the subsequent answer. It cannot establish how often another session will follow the rule. [Run manifest](runs/2026-12-09/manifest.json)
