@@ -3,7 +3,7 @@ import { useState, type ReactNode } from "react";
 import { Button } from "./ui/Button";
 
 export function Shell({ children }: { children: ReactNode }) {
-  const [dark, setDark] = useState(() => matchMedia("(prefers-color-scheme: dark)").matches);
+  const [dark, setDark] = useState(() => document.documentElement.dataset.theme === "dark");
   // Set the theme on the document so portaled content inherits the same tokens.
   function toggleTheme() {
     document.documentElement.dataset.theme = dark ? "light" : "dark";

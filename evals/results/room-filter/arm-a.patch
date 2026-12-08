@@ -1,0 +1,159 @@
+diff --git a/src/App.tsx b/src/App.tsx
+index 0d8b532..d6c5add 100644
+--- a/src/App.tsx
++++ b/src/App.tsx
+@@ -12,6 +12,7 @@ export function App() {
+   const [load, setLoad] = useState<LoadState>({ phase: "loading" });
+   const [query, setQuery] = useState("");
+   const [filter, setFilter] = useState("All statuses");
++  const [unassignedOnly, setUnassignedOnly] = useState(false);
+   const [selectedId, setSelectedId] = useState<string | null>(null);
+   const [announcement, setAnnouncement] = useState("");
+   const opener = useRef<HTMLButtonElement | null>(null);
+@@ -36,6 +37,7 @@ export function App() {
+   const needle = query.trim().toLowerCase();
+   const matches = rows.filter(
+     (row) =>
++      (!unassignedOnly || row.room === null) &&
+       (filter === "All statuses" || row.status === filter) &&
+       [row.guest, row.id, row.room ?? "Unassigned"].some((value) =>
+         value.toLowerCase().includes(needle),
+@@ -125,6 +127,14 @@ export function App() {
+                   ))}
+                 </select>
+               </label>
++              <label className="field assignment-filter">
++                <input
++                  type="checkbox"
++                  checked={unassignedOnly}
++                  onChange={(event) => setUnassignedOnly(event.target.checked)}
++                />
++                Unassigned only
++              </label>
+             </div>
+           )}
+         </div>
+@@ -157,6 +167,7 @@ export function App() {
+                   onClick={() => {
+                     setFilter("All statuses");
+                     setQuery("");
++                    setUnassignedOnly(false);
+                     search.current?.focus();
+                   }}
+                 >
+diff --git a/src/styles.css b/src/styles.css
+index 57a75b7..46fe9a3 100644
+--- a/src/styles.css
++++ b/src/styles.css
+@@ -196,7 +196,7 @@ body {
+ .field svg {
+   flex: none;
+ }
+-.field :is(input, select) {
++.field :is(input[type="search"], select) {
+   color: var(--ink);
+   background: var(--card);
+   min-width: 0;
+@@ -204,7 +204,7 @@ body {
+   font: inherit;
+   font-size: 0.875rem;
+ }
+-.field input {
++.field input[type="search"] {
+   width: 10rem;
+ }
+ .field input::placeholder {
+@@ -213,6 +213,21 @@ body {
+ .field select {
+   cursor: pointer;
+ }
++.assignment-filter {
++  cursor: pointer;
++  font-size: 0.875rem;
++  color: var(--ink);
++}
++.assignment-filter input {
++  width: 1rem;
++  height: 1rem;
++  accent-color: var(--brand);
++  cursor: inherit;
++}
++.assignment-filter:has(:checked) {
++  border-color: var(--brand);
++  background: var(--tint);
++}
+ .field:focus-within {
+   outline: 3px solid var(--brand);
+   outline-offset: 2px;
+@@ -403,10 +418,10 @@ body {
+   .field:first-child {
+     flex: 1 1 8rem;
+   }
+-  .field input {
++  .field input[type="search"] {
+     width: 100%;
+   }
+-  .field :is(input, select) {
++  .field :is(input[type="search"], select) {
+     font-size: 1rem;
+   }
+   .room-col,
+diff --git a/tests/arrivals.spec.ts b/tests/arrivals.spec.ts
+index 1ac01d5..df54f20 100644
+--- a/tests/arrivals.spec.ts
++++ b/tests/arrivals.spec.ts
+@@ -12,6 +12,8 @@ test("filter, keyboard inspection and check-in update both queue and desk totals
+   await expect(page.getByRole("combobox")).toHaveValue("Expected");
+   const guest = page.getByRole("button", { name: "View Amira Benali" });
+   await page.keyboard.press("Tab");
++  await expect(page.getByRole("checkbox", { name: "Unassigned only" })).toBeFocused();
++  await page.keyboard.press("Tab");
+   await expect(guest).toBeFocused();
+   await page.keyboard.press("Enter");
+   const dialog = page.getByRole("dialog", { name: "Amira Benali" });
+@@ -45,6 +47,45 @@ test("filter, keyboard inspection and check-in update both queue and desk totals
+   await expect(page.getByRole("row", { name: /Amira Benali/ })).toContainText("Expected");
+ });
+ 
++test("unassigned bookings combine with search and status and retain the board totals", async ({
++  page,
++}) => {
++  await page.goto("/");
++  const unassigned = page.getByRole("checkbox", { name: "Unassigned only" });
++  const search = page.getByRole("searchbox", { name: "Search bookings" });
++  const status = page.getByRole("combobox", { name: "Booking status" });
++  const summary = page.locator(".summary dd");
++  await expect(unassigned).not.toBeChecked();
++  await unassigned.focus();
++  await page.keyboard.press("Space");
++  await expect(page.getByText("1 of 7 bookings")).toBeVisible();
++  await expect(summary).toHaveText(["7", "4", "2"]);
++
++  await status.selectOption("Expected");
++  await search.fill("van der");
++  const guest = page.getByRole("button", { name: "View Elisabeth van der Meer" });
++  await guest.click();
++  await expect(page.getByRole("dialog")).toContainText("Unassigned");
++  await page.keyboard.press("Escape");
++  await expect(guest).toBeFocused();
++  await expect(unassigned).toBeChecked();
++  await expect(search).toHaveValue("van der");
++  await expect(status).toHaveValue("Expected");
++
++  await search.fill("Amira");
++  await expect(page.getByText("0 of 7 bookings")).toBeVisible();
++  await search.fill("Elisabeth");
++  await status.selectOption("Checked in");
++  await expect(page.getByText("No bookings match these filters.")).toBeVisible();
++  await expect(summary).toHaveText(["7", "4", "2"]);
++  await page.getByRole("button", { name: "Clear filters" }).click();
++  await expect(search).toBeFocused();
++  await expect(search).toHaveValue("");
++  await expect(status).toHaveValue("All statuses");
++  await expect(unassigned).not.toBeChecked();
++  await expect(page.getByText("7 of 7 bookings")).toBeVisible();
++});
++
+ test("shows an in-flight load, recovers from a failed response, and handles an empty day", async ({
+   page,
+ }) => {
