@@ -1,0 +1,308 @@
+{
+  "part6": [
+    {
+      "receipt": "evals/integrated/results/editorial-A/receipt.json",
+      "thread": "01a25842-541f-7731-84a9-47c7c1cef194",
+      "usage": {
+        "input_tokens": 70097,
+        "cached_input_tokens": 45568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4163,
+        "reasoning_output_tokens": 108
+      },
+      "uncached_input": 24529,
+      "seconds": 90.18,
+      "model_invocations_observed": 3,
+      "shell_commands": 3,
+      "shell_output_bytes": 3620,
+      "tool_calls": 2,
+      "tool_return_text_bytes": 4246,
+      "children": []
+    },
+    {
+      "receipt": "evals/integrated/results/editorial-B/receipt.json",
+      "thread": "01a25842-9ff3-7390-a739-992b6f82bf01",
+      "usage": {
+        "input_tokens": 111117,
+        "cached_input_tokens": 99584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4535,
+        "reasoning_output_tokens": 209
+      },
+      "uncached_input": 11533,
+      "seconds": 99.39,
+      "model_invocations_observed": 4,
+      "shell_commands": 6,
+      "shell_output_bytes": 40016,
+      "tool_calls": 3,
+      "tool_return_text_bytes": 41477,
+      "children": []
+    },
+    {
+      "receipt": "evals/integrated/results/editorial-C/receipt.json",
+      "thread": "01a25843-161b-73b3-b9c7-1c22119c8202",
+      "usage": {
+        "input_tokens": 114980,
+        "cached_input_tokens": 81536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5672,
+        "reasoning_output_tokens": 394
+      },
+      "uncached_input": 33444,
+      "seconds": 121.15,
+      "model_invocations_observed": 4,
+      "shell_commands": 7,
+      "shell_output_bytes": 57226,
+      "tool_calls": 3,
+      "tool_return_text_bytes": 47705,
+      "children": []
+    },
+    {
+      "receipt": "evals/integrated/results/editorial-D/receipt.json",
+      "thread": "01a25843-2d27-78c3-a358-d212368d1bbd",
+      "usage": {
+        "input_tokens": 338169,
+        "cached_input_tokens": 320512,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6843,
+        "reasoning_output_tokens": 1036
+      },
+      "uncached_input": 17657,
+      "seconds": 152.04,
+      "model_invocations_observed": 10,
+      "shell_commands": 7,
+      "shell_output_bytes": 98755,
+      "tool_calls": 6,
+      "tool_return_text_bytes": 62223,
+      "children": [
+        {
+          "role": "/root/research",
+          "thread": "01a25843-56d3-7f81-b6d7-6c694db0fcab",
+          "usage": {
+            "input_tokens": 110498,
+            "cached_input_tokens": 85632,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 503,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 111001
+          },
+          "seconds": 14.903,
+          "model_invocations_observed": 3,
+          "tool_calls": 2,
+          "tool_return_text_bytes": 20130
+        },
+        {
+          "role": "/root/director",
+          "thread": "01a25843-9c31-72f1-ab0e-a841cd9e4265",
+          "usage": {
+            "input_tokens": 119707,
+            "cached_input_tokens": 99200,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 422,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 120129
+          },
+          "seconds": 12.631,
+          "model_invocations_observed": 3,
+          "tool_calls": 2,
+          "tool_return_text_bytes": 18947
+        }
+      ]
+    },
+    {
+      "receipt": "evals/integrated/results/recruitment-A/receipt.json",
+      "thread": "01a25840-42b1-7cf2-9bea-73891c7e4741",
+      "usage": {
+        "input_tokens": 69035,
+        "cached_input_tokens": 45312,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6315,
+        "reasoning_output_tokens": 182
+      },
+      "uncached_input": 23723,
+      "seconds": 133.49,
+      "model_invocations_observed": 3,
+      "shell_commands": 2,
+      "shell_output_bytes": 2515,
+      "tool_calls": 2,
+      "tool_return_text_bytes": 2724,
+      "children": []
+    },
+    {
+      "receipt": "evals/integrated/results/recruitment-B/receipt.json",
+      "thread": "01a25840-4311-72a3-814f-f6303ed75ca1",
+      "usage": {
+        "input_tokens": 183293,
+        "cached_input_tokens": 147712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8850,
+        "reasoning_output_tokens": 707
+      },
+      "uncached_input": 35581,
+      "seconds": 188.21,
+      "model_invocations_observed": 6,
+      "shell_commands": 8,
+      "shell_output_bytes": 59410,
+      "tool_calls": 5,
+      "tool_return_text_bytes": 52559,
+      "children": []
+    },
+    {
+      "receipt": "evals/integrated/results/recruitment-C/receipt.json",
+      "thread": "01a25840-4311-73c3-bac8-9f2beb43a77f",
+      "usage": {
+        "input_tokens": 114627,
+        "cached_input_tokens": 80128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8760,
+        "reasoning_output_tokens": 534
+      },
+      "uncached_input": 34499,
+      "seconds": 182.97,
+      "model_invocations_observed": 4,
+      "shell_commands": 8,
+      "shell_output_bytes": 78942,
+      "tool_calls": 3,
+      "tool_return_text_bytes": 50759,
+      "children": []
+    },
+    {
+      "receipt": "evals/integrated/results/recruitment-D/receipt.json",
+      "thread": "01a25840-4311-73b2-bc54-c0f60f496fce",
+      "usage": {
+        "input_tokens": 148764,
+        "cached_input_tokens": 114432,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7188,
+        "reasoning_output_tokens": 121
+      },
+      "uncached_input": 34332,
+      "seconds": 152.89,
+      "model_invocations_observed": 5,
+      "shell_commands": 9,
+      "shell_output_bytes": 78945,
+      "tool_calls": 4,
+      "tool_return_text_bytes": 49555,
+      "children": []
+    }
+  ],
+  "part7": [
+    {
+      "receipt": "evals/architecture/decisions/runs/pilot/01-reading/receipt.json",
+      "thread": "01a25857-2c75-74f0-8aa8-75e7c387d89f",
+      "usage": {
+        "input_tokens": 126978,
+        "cached_input_tokens": 119680,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 686,
+        "reasoning_output_tokens": 0
+      },
+      "uncached_input": 7298,
+      "seconds": 26.74,
+      "model_invocations_observed": 5,
+      "shell_commands": 13,
+      "shell_output_bytes": 26455,
+      "tool_calls": 4,
+      "tool_return_text_bytes": 27508,
+      "children": []
+    },
+    {
+      "receipt": "evals/architecture/decisions/runs/pilot/03-bench/receipt.json",
+      "thread": "01a25857-2c75-78f0-ac7b-5bb853f67649",
+      "usage": {
+        "input_tokens": 104687,
+        "cached_input_tokens": 95744,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 695,
+        "reasoning_output_tokens": 0
+      },
+      "uncached_input": 8943,
+      "seconds": 23.52,
+      "model_invocations_observed": 4,
+      "shell_commands": 10,
+      "shell_output_bytes": 34814,
+      "tool_calls": 3,
+      "tool_return_text_bytes": 35908,
+      "children": []
+    },
+    {
+      "receipt": "evals/architecture/decisions/runs/pilot/04-desk/receipt.json",
+      "thread": "01a25857-8d3b-7990-98fa-2377de122d25",
+      "usage": {
+        "input_tokens": 104004,
+        "cached_input_tokens": 95360,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1102,
+        "reasoning_output_tokens": 0
+      },
+      "uncached_input": 8644,
+      "seconds": 30.35,
+      "model_invocations_observed": 4,
+      "shell_commands": 8,
+      "shell_output_bytes": 30968,
+      "tool_calls": 3,
+      "tool_return_text_bytes": 31937,
+      "children": []
+    },
+    {
+      "receipt": "evals/architecture/decisions/runs/pilot/06-date/receipt.json",
+      "thread": "01a25857-9ec1-7b01-81d9-c622caddd28c",
+      "usage": {
+        "input_tokens": 146472,
+        "cached_input_tokens": 125696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1225,
+        "reasoning_output_tokens": 14
+      },
+      "uncached_input": 20776,
+      "seconds": 35.5,
+      "model_invocations_observed": 5,
+      "shell_commands": 13,
+      "shell_output_bytes": 51040,
+      "tool_calls": 4,
+      "tool_return_text_bytes": 52588,
+      "children": []
+    },
+    {
+      "receipt": "evals/architecture/decisions/runs/pilot/07-live/receipt.json",
+      "thread": "01a25858-08a1-7e01-ab00-95b4e2bacf63",
+      "usage": {
+        "input_tokens": 142565,
+        "cached_input_tokens": 130176,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1222,
+        "reasoning_output_tokens": 9
+      },
+      "uncached_input": 12389,
+      "seconds": 33.87,
+      "model_invocations_observed": 5,
+      "shell_commands": 9,
+      "shell_output_bytes": 46605,
+      "tool_calls": 4,
+      "tool_return_text_bytes": 47928,
+      "children": []
+    },
+    {
+      "receipt": "evals/architecture/recruitment/run/receipt.json",
+      "thread": "01a25857-3015-7a52-995c-dd20019a9735",
+      "usage": {
+        "input_tokens": 227314,
+        "cached_input_tokens": 210688,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7919,
+        "reasoning_output_tokens": 293
+      },
+      "uncached_input": 16626,
+      "seconds": 171.41,
+      "model_invocations_observed": 7,
+      "shell_commands": 11,
+      "shell_output_bytes": 78695,
+      "tool_calls": 6,
+      "tool_return_text_bytes": 63081,
+      "children": []
+    }
+  ],
+  "monetary_cost": null,
+  "invocations_method": "Distinct host token_usage_record response IDs for this session after its own task_started. Unknown where trace unavailable.",
+  "wall_clock": "Elapsed seconds per lead. These were multiple independent or concurrent sessions. No comparable cross-phase makespan."
+}

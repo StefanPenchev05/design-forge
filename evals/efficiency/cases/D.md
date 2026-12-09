@@ -1,0 +1,1 @@
+Advise the maintainer of the existing Redux Toolkit dispatch desk described in inspection.md how to prevent tenant K-9 collisions and late updates on account change. Give one architecture decision, ownership and dependency boundaries, a precise failure sequence and checks with the installed version. Decision only.

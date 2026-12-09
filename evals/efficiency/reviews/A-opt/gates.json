@@ -1,0 +1,68 @@
+[
+  {
+    "command": [
+      "npm",
+      "ci",
+      "--strict-peer-deps",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "exit": 0,
+    "output": "\nadded 74 packages in 2s\n"
+  },
+  {
+    "command": [
+      "npm",
+      "ls",
+      "--depth=0"
+    ],
+    "exit": 0,
+    "output": "pilot-application@0.1.0 /private<consumer>\n├── @biomejs/biome@2.6.10\n├── @fontsource-variable/inter@5.3.1\n├── @playwright/test@1.65.2\n├── @radix-ui/react-dialog@1.3.4\n├── @tailwindcss/vite@4.3.5\n├── @types/node@22.20.7\n├── @types/react-dom@19.3.0\n├── @types/react@19.3.3\n├── @vitejs/plugin-react@6.3.1\n├── lucide-react@1.89.0\n├── react-dom@19.3.1\n├── react@19.3.1\n├── tailwindcss@4.3.5\n├── typescript@7.0.2\n└── vite@8.4.2\n\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "lint"
+    ],
+    "exit": 0,
+    "output": "\n> pilot-application@0.1.0 lint\n> biome lint src tests *.ts\n\nsrc/main.tsx:3:12 lint/style/noNonNullAssertion ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n  ! Forbidden non-null assertion.\n  \n    1 │ import { createRoot } from \"react-dom/client\";\n    2 │ import App from \"./App\";\n  > 3 │ createRoot(document.getElementById(\"root\")!).render(<App />);\n      │            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    4 │ \n  \n  i A non-null assertion tells TypeScript to ignore a possible null or undefined value. If the value is missing at runtime, the code fails with an error that the compiler could not catch.\n  \n  i Check that the value is defined before using it, for example with an if statement or optional chaining, instead of asserting it.\n  \n\nChecked 8 files in 11ms. No fixes applied.\nFound 1 warning.\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "typecheck"
+    ],
+    "exit": 0,
+    "output": "\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "exit": 0,
+    "output": "\n> pilot-application@0.1.0 build\n> npm run typecheck && vite build\n\n\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\nvite v8.4.2 building client environment for production...\ntransforming...\n✓ 18 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   0.36 kB │ gzip:  0.26 kB\ndist/assets/index-DSPjmX2h.css    0.74 kB │ gzip:  0.43 kB\ndist/assets/index-Cd1N6019.js   220.45 kB │ gzip: 69.03 kB\n\n✓ built in 69ms\n"
+  },
+  {
+    "command": [
+      "npm",
+      "test"
+    ],
+    "exit": 0,
+    "output": "\n> pilot-application@0.1.0 test\n> playwright test\n\n\nRunning 1 test using 1 worker\n\n  ✓  1 tests/shell.spec.ts:2:1 › the project mounts its primary content (115ms)\n\n  1 passed (884ms)\n[WebServer] (node:69577) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)\n(node:69626) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "command": [
+      "node",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/efficiency/check-ui.mjs",
+      "A",
+      "/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/press-review-y83fa8zn",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/efficiency/reviews/A-opt"
+    ],
+    "exit": 0,
+    "output": ""
+  }
+]

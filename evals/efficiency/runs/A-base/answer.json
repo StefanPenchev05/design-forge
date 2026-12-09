@@ -1,0 +1,9 @@
+{
+  "files": [
+    {
+      "path": "src/App.tsx",
+      "contents": "import { useState } from \"react\";\nimport { TitleField } from \"./TitleField\";\nimport { usePins } from \"./pins\";\nimport \"./desk.css\";\n\nexport default function App() {\n  const [label, setLabel] = useState(\"\");\n  const [proof, setProof] = useState(\"\");\n  const [notice, setNotice] = useState(\"\");\n  const { pins, toggle } = usePins();\n  return <main>\n    <header><p>West Pier workshop</p><h1>Print desk</h1></header>\n    <section><h2>Edition label</h2>\n      <form onSubmit={event => {\n        event.preventDefault();\n        if (label.trim().length < 4) {\n          setNotice(\"Use at least four characters.\");\n          return;\n        }\n        setLabel(\"\");\n        setNotice(\"Label saved.\");\n      }}>\n        <TitleField id=\"label\" value={label} onChange={setLabel} label=\"Label title\" />\n        <button type=\"submit\">Save label</button>\n      </form>\n      <p role=\"status\">{notice}</p>\n    </section>\n    <section><h2>Proof note</h2>\n      <TitleField id=\"proof\" value={proof} onChange={setProof} label=\"Proof title\" />\n    </section>\n    <section><h2>Pinned stock</h2>\n      {[\"Rag white\", \"Flax grey\"].map(name =>\n        <button key={name} type=\"button\" aria-pressed={pins.includes(name)} onClick={() => toggle(name)}>{name}</button>)}\n    </section>\n  </main>;\n}\n"
+    }
+  ],
+  "handoff": "Kept the existing four-character minimum after trimming. Reproduced the draft loss in memory and checked the revised handler: “Ink” stays in Label title with “Use at least four characters.” Correcting it to “Ink trial” and saving clears the label and shows “Label saved.” Source inspection confirmed Proof title uses independent state that neither submit path updates. Lint, TypeScript, build and browser tests were not run."
+}

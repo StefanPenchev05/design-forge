@@ -25,9 +25,17 @@ Open Codex in the target repository and invoke the skill. For a standing project
 | Visual review | Use $ui-architect to compare our rendered article with the attached reference at phone and desktop widths. Report where headline measure, crop or reading order changes comprehension. |
 | Creative direction | Use $ui-architect to design a distinctive seed-library explorer. Gardeners need to compare varieties and request a packet. Research relevant references, use a designer team if available, and choose a direction. Use your judgment; keep the existing stack. |
 
-**Choose a pattern from the task.** Access, forms/settings/onboarding, operational data, browse/search/detail, editorial content and product introductions each have worked choices for hierarchy, controls, reflow and recovery. A screen can combine patterns. **Choose direction from the product.** In an established app, inspect neighboring screens, tokens and interactions. For a new brief, use audience, content and available assets to choose typography, density, imagery and emphasis. Minimal SaaS is one option for a restrained workspace. [Pattern references](skills/ui-architect/references/) · [Composition choices](skills/ui-architect/references/design-contract.md) · [Direction and visual references](skills/ui-architect/references/direction-and-assets.md)
+## Choose how much context the task needs
 
-**Use a recipe within the discovery mode.** Preserve, Default and Explore determine how much discovery the task needs. The recipe identifies the relevant design guidance, expected deliverable and exit checks. A developer can request a scoped field correction, an editorial reading experience, a reference-led redesign or a critique without running the full workflow. For substantial work, the lead carries the selected concept and capability requirements into technical selection, then records the foundation and verification targets in the same design contract. [Prompt recipes](skills/ui-architect/references/prompt-recipes.md) · [Shared handoff](skills/ui-architect/references/design-contract.md#shared-handoff-for-substantial-work)
+| Mode | How the skill works |
+| --- | --- |
+| **Preserve** | For a scoped fix or fidelity target, the lead traces the affected caller and a working sibling. A rejected form submission often needs a caller fix and a regression check. |
+| **Default** | For a clear screen or short flow, read the matching recipe, then the one pattern or API section that can change the implementation. Follow the established foundation. |
+| **Explore** | For a genuinely open product direction, research a focused question and have the director compare two or three alternatives before implementation. Keep the selected direction and verification targets in the design contract. |
+
+In repeat projects, an optional `.ui-architect/context.md` can record design tokens, owners, source revisions and verification commands. The skill checks the relevant current source, manifest and lockfile before reusing a fact. Creating or maintaining a note requires project scope. Ordinary tasks work directly from the code. Resource budgets guide reads and handoffs. Actual limits depend on the host. [Efficient execution and example](skills/ui-architect/references/efficiency.md) · [Prompt recipes](skills/ui-architect/references/prompt-recipes.md) · [Design contract](skills/ui-architect/references/design-contract.md)
+
+For a new foundation, a substantial missing behavior or a requested migration, compare only compatible strategies. For an installed component API, go to its implementation profile. Choose typography, imagery, density and navigation from the product brief. [Library selection](skills/ui-architect/references/library-selection.md) · [Library profiles](skills/ui-architect/references/libraries/README.md) · [Visual direction](skills/ui-architect/references/direction-and-assets.md)
 
 ## Choose React architecture from the task
 
@@ -94,6 +102,8 @@ The 12 Chromium tests cover booking announcements, focus, dialogs, totals, loadi
 The [firing journal fixture](skills/ui-architect/assets/fixtures/firing-journal/README.md) combines sortable records with a signed temperature trace and exact readings. Its isolated npm project includes the installation, build and browser checks.
 
 ## Reproduce the evaluations
+
+The Part 8 pilot measured token use and quality on matched tasks. The first routing revision used 29.1% less input on the caller fix. After tightening source-only verification, the final revision used 27.3% less input on the saved-data migration and 46.8% more on the stock screen than Part 7. Both final deliveries passed their build, lint and three-width browser checks. The creative comparison used 2.9% more input when both designer agents were counted. Each condition has one observation. Billing and human visual preference remain unknown. [Measured results and screenshots](evals/efficiency/results.md) · [Frozen snapshots and replay](evals/efficiency/README.md)
 
 The [Part 7 architecture evaluation](evals/architecture/README.md) records the frozen skill, independent decisions, matched recruitment repeat and route-loading measurements.
 

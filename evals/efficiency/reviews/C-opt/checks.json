@@ -1,0 +1,1033 @@
+{
+  "kind": "editorial",
+  "widths": [
+    {
+      "width": 320,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 18,
+            "y": 20.453125,
+            "width": 284,
+            "height": 384.140625
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 18,
+            "y": 19.59375,
+            "width": 284,
+            "height": 891.53125
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 18,
+            "y": 113.125,
+            "width": 284,
+            "height": 686.953125
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "DEMONSTRATION LEDGER"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "MAIN",
+              "text": "CABINET EXHIBITION\n\nUnder the\nsecond colour\n\nOBJECT WP-17\n\nOne arch, printed twice. Two pu",
+              "left": 18,
+              "right": 302,
+              "scroll": 290,
+              "client": 284,
+              "overflow": "visible"
+            },
+            {
+              "tag": "SECTION",
+              "text": "Two pulls\nEXHIBITION RECONSTRUCTIONS\n\nLook at the feet of each arch. Where can you see mor",
+              "left": 18,
+              "right": 302,
+              "scroll": 290,
+              "client": 284,
+              "overflow": "visible"
+            },
+            {
+              "tag": "DIV",
+              "text": "Two pulls\nEXHIBITION RECONSTRUCTIONS",
+              "left": 18,
+              "right": 302,
+              "scroll": 290,
+              "client": 284,
+              "overflow": "visible"
+            },
+            {
+              "tag": "SPAN",
+              "text": "EXHIBITION RECONSTRUCTIONS",
+              "left": 202,
+              "right": 302,
+              "scroll": 106,
+              "client": 100,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "OBJECT WP-17",
+              "fg": [
+                81,
+                89,
+                79
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 6.774689956929203,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A, exhibition reconstruction. The smaller orange arch sits centrally on the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "Proof A\nA narrow blue band follows the orange on both sides."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B, exhibition reconstruction. At the feet of the arch, a wide blue strip shows on the left and orange projects beyond blue on the right.",
+              "width": 360,
+              "caption": "Proof B\nMore blue at the left foot. Orange over the right edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "MAIN",
+              "text": "CABINET EXHIBITION\n\nUnder the\nsecond colour\n\nOBJECT WP-17\n\nOne arch, printed twice. Two pu",
+              "left": 18,
+              "right": 302,
+              "scroll": 290,
+              "client": 284,
+              "overflow": "visible"
+            },
+            {
+              "tag": "SECTION",
+              "text": "Two pulls\nEXHIBITION RECONSTRUCTIONS\n\nLook at the feet of each arch. Where can you see mor",
+              "left": 18,
+              "right": 302,
+              "scroll": 290,
+              "client": 284,
+              "overflow": "visible"
+            },
+            {
+              "tag": "DIV",
+              "text": "Two pulls\nEXHIBITION RECONSTRUCTIONS",
+              "left": 18,
+              "right": 302,
+              "scroll": 290,
+              "client": 284,
+              "overflow": "visible"
+            },
+            {
+              "tag": "SPAN",
+              "text": "EXHIBITION RECONSTRUCTIONS",
+              "left": 202,
+              "right": 302,
+              "scroll": 106,
+              "client": 100,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "OBJECT WP-17",
+              "fg": [
+                81,
+                89,
+                79
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 6.774689956929203,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A, exhibition reconstruction. The smaller orange arch sits centrally on the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "Proof A\nA narrow blue band follows the orange on both sides."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B, exhibition reconstruction. At the feet of the arch, a wide blue strip shows on the left and orange projects beyond blue on the right.",
+              "width": 360,
+              "caption": "Proof B\nMore blue at the left foot. Orange over the right edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(24, 80, 108)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n\nUnder the\nsecond colour\n\nOBJECT WP-17\n\nOne arch, printed twice. Two pulls show how a slip of the second colour leaves a record in the ink.\n\nFirst · Blue\nSecond · Orange\nTwo pulls\nEXHIBITION RECONSTRUCTIONS\n\nLook at the feet of each arch. Where can you see more of the first colour?\n\nProof A\nA narrow blue band follows the orange on both sides.\nProof B\nMore blue at the left foot. Orange over the right edge.\n\nLOOKING CLOSELY\n\nRead the edge\n\nStart at the matching outside corners at the foot of the arch. In Proof A, the two impressions share a vertical centreline. The orange arch is smaller, so a little blue shows on either side.\n\nNow trace the straight sides in Proof B. The blue strip widens on the left, while orange reaches past blue on the right. The paper stays in place. Together, the two edges tell you that the orange impression moved to the right.\n\n3 mm →\n\nThe WP-17 ledger entry records the distance of the shift to the right.\n\nA single curved edge can hide the shift. These proofs establish its direction and distance. Which press adjustment caused it remains unknown.\n\nDEMONSTRATION LEDGER\n\nObject record\nEntry\nWP-17\nObject\nTwo-colour proof on uncoated stock\nDimensions\n180 × 240 mm\nInk sequence\nBlue arch first, orange arch second\nProof B\nSecond impression shifted 3 mm to the right\n\nSOURCE CREDIT\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams were reconstructed for this exhibition.",
+      "reducedMotion": []
+    },
+    {
+      "width": 768,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 42.234375,
+            "y": 19.75,
+            "width": 683.515625,
+            "height": 493.21875
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 42.234375,
+            "y": 19.96875,
+            "width": 683.515625,
+            "height": 658.421875
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 42.234375,
+            "y": 417.390625,
+            "width": 683.515625,
+            "height": 482.640625
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "DEMONSTRATION LEDGER"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "OBJECT WP-17",
+              "fg": [
+                81,
+                89,
+                79
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 6.774689956929203,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A, exhibition reconstruction. The smaller orange arch sits centrally on the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "Proof A\nA narrow blue band follows the orange on both sides."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B, exhibition reconstruction. At the feet of the arch, a wide blue strip shows on the left and orange projects beyond blue on the right.",
+              "width": 360,
+              "caption": "Proof B\nMore blue at the left foot. Orange over the right edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "OBJECT WP-17",
+              "fg": [
+                81,
+                89,
+                79
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 6.774689956929203,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A, exhibition reconstruction. The smaller orange arch sits centrally on the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "Proof A\nA narrow blue band follows the orange on both sides."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B, exhibition reconstruction. At the feet of the arch, a wide blue strip shows on the left and orange projects beyond blue on the right.",
+              "width": 360,
+              "caption": "Proof B\nMore blue at the left foot. Orange over the right edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(24, 80, 108)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n\nUnder the\nsecond colour\n\nOBJECT WP-17\n\nOne arch, printed twice. Two pulls show how a slip of the second colour leaves a record in the ink.\n\nFirst · Blue\nSecond · Orange\nTwo pulls\nEXHIBITION RECONSTRUCTIONS\n\nLook at the feet of each arch. Where can you see more of the first colour?\n\nProof A\nA narrow blue band follows the orange on both sides.\nProof B\nMore blue at the left foot. Orange over the right edge.\n\nLOOKING CLOSELY\n\nRead the edge\n\nStart at the matching outside corners at the foot of the arch. In Proof A, the two impressions share a vertical centreline. The orange arch is smaller, so a little blue shows on either side.\n\nNow trace the straight sides in Proof B. The blue strip widens on the left, while orange reaches past blue on the right. The paper stays in place. Together, the two edges tell you that the orange impression moved to the right.\n\n3 mm →\n\nThe WP-17 ledger entry records the distance of the shift to the right.\n\nA single curved edge can hide the shift. These proofs establish its direction and distance. Which press adjustment caused it remains unknown.\n\nDEMONSTRATION LEDGER\n\nObject record\nEntry\nWP-17\nObject\nTwo-colour proof on uncoated stock\nDimensions\n180 × 240 mm\nInk sequence\nBlue arch first, orange arch second\nProof B\nSecond impression shifted 3 mm to the right\n\nSOURCE CREDIT\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams were reconstructed for this exhibition.",
+      "reducedMotion": []
+    },
+    {
+      "width": 1440,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 79.203125,
+            "y": 19.84375,
+            "width": 1281.59375,
+            "height": 551.328125
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 79.203125,
+            "y": 20.171875,
+            "width": 1281.59375,
+            "height": 539.640625
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 79.203125,
+            "y": 403.8125,
+            "width": 1281.59375,
+            "height": 495.84375
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "DEMONSTRATION LEDGER"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "OBJECT WP-17",
+              "fg": [
+                81,
+                89,
+                79
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 6.774689956929203,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A, exhibition reconstruction. The smaller orange arch sits centrally on the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "Proof A\nA narrow blue band follows the orange on both sides."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B, exhibition reconstruction. At the feet of the arch, a wide blue strip shows on the left and orange projects beyond blue on the right.",
+              "width": 360,
+              "caption": "Proof B\nMore blue at the left foot. Orange over the right edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                33
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 14.023843710508798,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                163,
+                69,
+                38
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 5.700643847359904,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "OBJECT WP-17",
+              "fg": [
+                81,
+                89,
+                79
+              ],
+              "bg": [
+                249,
+                247,
+                240
+              ],
+              "ratio": 6.774689956929203,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A, exhibition reconstruction. The smaller orange arch sits centrally on the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "Proof A\nA narrow blue band follows the orange on both sides."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B, exhibition reconstruction. At the feet of the arch, a wide blue strip shows on the left and orange projects beyond blue on the right.",
+              "width": 360,
+              "caption": "Proof B\nMore blue at the left foot. Orange over the right edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(24, 80, 108)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n\nUnder the\nsecond colour\n\nOBJECT WP-17\n\nOne arch, printed twice. Two pulls show how a slip of the second colour leaves a record in the ink.\n\nFirst · Blue\nSecond · Orange\nTwo pulls\nEXHIBITION RECONSTRUCTIONS\n\nLook at the feet of each arch. Where can you see more of the first colour?\n\nProof A\nA narrow blue band follows the orange on both sides.\nProof B\nMore blue at the left foot. Orange over the right edge.\n\nLOOKING CLOSELY\n\nRead the edge\n\nStart at the matching outside corners at the foot of the arch. In Proof A, the two impressions share a vertical centreline. The orange arch is smaller, so a little blue shows on either side.\n\nNow trace the straight sides in Proof B. The blue strip widens on the left, while orange reaches past blue on the right. The paper stays in place. Together, the two edges tell you that the orange impression moved to the right.\n\n3 mm →\n\nThe WP-17 ledger entry records the distance of the shift to the right.\n\nA single curved edge can hide the shift. These proofs establish its direction and distance. Which press adjustment caused it remains unknown.\n\nDEMONSTRATION LEDGER\n\nObject record\nEntry\nWP-17\nObject\nTwo-colour proof on uncoated stock\nDimensions\n180 × 240 mm\nInk sequence\nBlue arch first, orange arch second\nProof B\nSecond impression shifted 3 mm to the right\n\nSOURCE CREDIT\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams were reconstructed for this exhibition.",
+      "reducedMotion": []
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-BD5WRh2w.css",
+      "bytes": 5404,
+      "gzip": 2011
+    },
+    {
+      "name": "index-DEXvaRUy.js",
+      "bytes": 224080,
+      "gzip": 69265
+    },
+    {
+      "name": "inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "bytes": 48256,
+      "gzip": 48254
+    }
+  ],
+  "browser": "159.0.8154.6"
+}

@@ -1,0 +1,78 @@
+{
+  "base": {
+    "spawns": [
+      {
+        "role": "researcher",
+        "requested_history": "host default",
+        "model_override": null,
+        "effort_override": null
+      },
+      {
+        "role": "director",
+        "requested_history": "host default",
+        "model_override": null,
+        "effort_override": null
+      }
+    ],
+    "child_records": [
+      {
+        "role": "/root/researcher",
+        "thread": "01a25867-1cb0-7101-8225-efa55c0ba176",
+        "task_start_records_in_log": 2,
+        "observed_model": "gpt-6.2-astra",
+        "observed_effort": "medium",
+        "duration_ms": 15747,
+        "started_at": 1796779482,
+        "completed_at": 1796779498
+      },
+      {
+        "role": "/root/director",
+        "thread": "01a25867-7029-7442-a320-8135be062a91",
+        "task_start_records_in_log": 2,
+        "observed_model": "gpt-6.2-astra",
+        "observed_effort": "medium",
+        "duration_ms": 14173,
+        "started_at": 1796779503,
+        "completed_at": 1796779517
+      }
+    ]
+  },
+  "opt": {
+    "spawns": [
+      {
+        "role": "researcher",
+        "requested_history": "none",
+        "model_override": null,
+        "effort_override": null
+      },
+      {
+        "role": "director",
+        "requested_history": "none",
+        "model_override": null,
+        "effort_override": null
+      }
+    ],
+    "child_records": [
+      {
+        "role": "/root/researcher",
+        "thread": "01a2586a-e952-7312-a4d4-173158da192f",
+        "task_start_records_in_log": 1,
+        "observed_model": "gpt-6.2-astra",
+        "observed_effort": "medium",
+        "duration_ms": 17390,
+        "started_at": 1796779731,
+        "completed_at": 1796779748
+      },
+      {
+        "role": "/root/director",
+        "thread": "01a2586b-335c-7f33-82d2-df4476bb8690",
+        "task_start_records_in_log": 1,
+        "observed_model": "gpt-6.2-astra",
+        "observed_effort": "medium",
+        "duration_ms": 13384,
+        "started_at": 1796779750,
+        "completed_at": 1796779763
+      }
+    ]
+  }
+}

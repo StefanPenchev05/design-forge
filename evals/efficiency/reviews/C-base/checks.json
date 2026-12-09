@@ -1,0 +1,1769 @@
+{
+  "kind": "editorial",
+  "widths": [
+    {
+      "width": 320,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 17.59375,
+            "y": 22.484375,
+            "width": 284.796875,
+            "height": 38.625
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 17.59375,
+            "y": 22.34375,
+            "width": 284.796875,
+            "height": 38.625
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 17.59375,
+            "y": 140.59375,
+            "width": 284.796875,
+            "height": 38.625
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "DEMONSTRATION LEDGER"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                35,
+                40,
+                32
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION / WP-17",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.901857989628636,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17 / RECONSTRUCTIONS",
+              "fg": [
+                211,
+                218,
+                205
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 8.921993146263553,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "A pull is one print from the press. Compare the corners at the foot of each arch.",
+              "fg": [
+                226,
+                231,
+                220
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 10.148279732454087,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DEMONSTRATION LEDGER",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 6.200359323576155,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Object record",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "The smaller orange arch sits inside the blue arch. An even blue band shows at the left and right feet.",
+              "width": 360,
+              "caption": "PROOF A\nIn register\n\nThe two arches share their intended vertical centreline."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The orange arch sits farther right. The left foot shows more blue, and the orange edge projects beyond the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nOut of register\n\nBlue opens up on the left. Orange overhangs on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                35,
+                40,
+                32
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION / WP-17",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.901857989628636,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17 / RECONSTRUCTIONS",
+              "fg": [
+                211,
+                218,
+                205
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 8.921993146263553,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "A pull is one print from the press. Compare the corners at the foot of each arch.",
+              "fg": [
+                226,
+                231,
+                220
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 10.148279732454087,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DEMONSTRATION LEDGER",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 6.200359323576155,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Object record",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "The smaller orange arch sits inside the blue arch. An even blue band shows at the left and right feet.",
+              "width": 360,
+              "caption": "PROOF A\nIn register\n\nThe two arches share their intended vertical centreline."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The orange arch sits farther right. The left foot shows more blue, and the orange edge projects beyond the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nOut of register\n\nBlue opens up on the left. Orange overhangs on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(248, 246, 238)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION / WP-17\n\nUnder the\nsecond colour\n\nOne arch, printed twice. How can the edges tell us which way the second colour moved?\n\n01 BLUE\n02 ORANGE\n\nWP-17 / RECONSTRUCTIONS\n\nTwo pulls\n\nA pull is one print from the press. Compare the corners at the foot of each arch.\n\nPROOF A\nIn register\n\nThe two arches share their intended vertical centreline.\n\nPROOF B\nOut of register\n\nBlue opens up on the left. Orange overhangs on the right.\n\nLOOKING CLOSELY\n\nRead the edge\nStart at the feet.\n\nIn Proof A, find the narrow blue band on either side of the smaller orange arch. Compare the same corners in Proof B. The wider strip of blue on the left shows where the orange has moved away.\n\nFollow the straight sides.\n\nTrace the right edge up from the foot. The orange now reaches past the blue. Both sides point to a shift to the right. Looking only at the curve can hide that shift.\n\nSECOND IMPRESSION\n\n3 mm to the right\n\nThe paper stayed still in both diagrams. The ledger gives the distance. The proofs show the shift, but leave its cause at the press unknown.\n\nSee the object record\n↓\n\nDEMONSTRATION LEDGER\n\nObject record\nEntry\nWP-17\nObject\nTwo-colour proof on uncoated stock\nSheet size\n180 × 240 mm\nInk order\nBlue arch, followed by orange arch\n\nSOURCE CREDIT\n\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and source credit are fictional. Both diagrams were reconstructed for this exhibition.\n\nWest Pier Print Room\nBack to top\n↑",
+      "reducedMotion": []
+    },
+    {
+      "width": 768,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 34.5625,
+            "y": 22.328125,
+            "width": 337.4375,
+            "height": 38.625
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 34.5625,
+            "y": 22.859375,
+            "width": 275.90625,
+            "height": 38.625
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 34.5625,
+            "y": 411.0625,
+            "width": 275.90625,
+            "height": 38.625
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "DEMONSTRATION LEDGER"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                35,
+                40,
+                32
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION / WP-17",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.901857989628636,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17 / RECONSTRUCTIONS",
+              "fg": [
+                211,
+                218,
+                205
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 8.921993146263553,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "A pull is one print from the press. Compare the corners at the foot of each arch.",
+              "fg": [
+                226,
+                231,
+                220
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 10.148279732454087,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DEMONSTRATION LEDGER",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 6.200359323576155,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Object record",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "The smaller orange arch sits inside the blue arch. An even blue band shows at the left and right feet.",
+              "width": 360,
+              "caption": "PROOF A\nIn register\n\nThe two arches share their intended vertical centreline."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The orange arch sits farther right. The left foot shows more blue, and the orange edge projects beyond the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nOut of register\n\nBlue opens up on the left. Orange overhangs on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                35,
+                40,
+                32
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION / WP-17",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.901857989628636,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17 / RECONSTRUCTIONS",
+              "fg": [
+                211,
+                218,
+                205
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 8.921993146263553,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "A pull is one print from the press. Compare the corners at the foot of each arch.",
+              "fg": [
+                226,
+                231,
+                220
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 10.148279732454087,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DEMONSTRATION LEDGER",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 6.200359323576155,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Object record",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "The smaller orange arch sits inside the blue arch. An even blue band shows at the left and right feet.",
+              "width": 360,
+              "caption": "PROOF A\nIn register\n\nThe two arches share their intended vertical centreline."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The orange arch sits farther right. The left foot shows more blue, and the orange edge projects beyond the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nOut of register\n\nBlue opens up on the left. Orange overhangs on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(248, 246, 238)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION / WP-17\n\nUnder the\nsecond colour\n\nOne arch, printed twice. How can the edges tell us which way the second colour moved?\n\n01 BLUE\n02 ORANGE\n\nWP-17 / RECONSTRUCTIONS\n\nTwo pulls\n\nA pull is one print from the press. Compare the corners at the foot of each arch.\n\nPROOF A\nIn register\n\nThe two arches share their intended vertical centreline.\n\nPROOF B\nOut of register\n\nBlue opens up on the left. Orange overhangs on the right.\n\nLOOKING CLOSELY\n\nRead the edge\nStart at the feet.\n\nIn Proof A, find the narrow blue band on either side of the smaller orange arch. Compare the same corners in Proof B. The wider strip of blue on the left shows where the orange has moved away.\n\nFollow the straight sides.\n\nTrace the right edge up from the foot. The orange now reaches past the blue. Both sides point to a shift to the right. Looking only at the curve can hide that shift.\n\nSECOND IMPRESSION\n\n3 mm to the right\n\nThe paper stayed still in both diagrams. The ledger gives the distance. The proofs show the shift, but leave its cause at the press unknown.\n\nSee the object record\n↓\n\nDEMONSTRATION LEDGER\n\nObject record\nEntry\nWP-17\nObject\nTwo-colour proof on uncoated stock\nSheet size\n180 × 240 mm\nInk order\nBlue arch, followed by orange arch\n\nSOURCE CREDIT\n\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and source credit are fictional. Both diagrams were reconstructed for this exhibition.\n\nWest Pier Print Room\nBack to top\n↑",
+      "reducedMotion": []
+    },
+    {
+      "width": 1440,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 64.796875,
+            "y": 22.734375,
+            "width": 302.265625,
+            "height": 61.984375
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 64.796875,
+            "y": 22.1875,
+            "width": 517.34375,
+            "height": 61.984375
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 64.796875,
+            "y": 427.125,
+            "width": 517.34375,
+            "height": 61.984375
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "DEMONSTRATION LEDGER"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                35,
+                40,
+                32
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION / WP-17",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.901857989628636,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17 / RECONSTRUCTIONS",
+              "fg": [
+                211,
+                218,
+                205
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 8.921993146263553,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "A pull is one print from the press. Compare the corners at the foot of each arch.",
+              "fg": [
+                226,
+                231,
+                220
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 10.148279732454087,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DEMONSTRATION LEDGER",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 6.200359323576155,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Object record",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "The smaller orange arch sits inside the blue arch. An even blue band shows at the left and right feet.",
+              "width": 360,
+              "caption": "PROOF A\nIn register\n\nThe two arches share their intended vertical centreline."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The orange arch sits farther right. The left foot shows more blue, and the orange edge projects beyond the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nOut of register\n\nBlue opens up on the left. Orange overhangs on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                35,
+                40,
+                32
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.904335334726165,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION / WP-17",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.901857989628636,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                152,
+                67,
+                38
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.130333755608675,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17 / RECONSTRUCTIONS",
+              "fg": [
+                211,
+                218,
+                205
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 8.921993146263553,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "A pull is one print from the press. Compare the corners at the foot of each arch.",
+              "fg": [
+                226,
+                231,
+                220
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 10.148279732454087,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                36,
+                54,
+                48
+              ],
+              "ratio": 11.795718683720038,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DEMONSTRATION LEDGER",
+              "fg": [
+                81,
+                87,
+                74
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 6.200359323576155,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Object record",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                35,
+                40,
+                32
+              ],
+              "bg": [
+                237,
+                234,
+                223
+              ],
+              "ratio": 12.491111141427222,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "The smaller orange arch sits inside the blue arch. An even blue band shows at the left and right feet.",
+              "width": 360,
+              "caption": "PROOF A\nIn register\n\nThe two arches share their intended vertical centreline."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The orange arch sits farther right. The left foot shows more blue, and the orange edge projects beyond the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nOut of register\n\nBlue opens up on the left. Orange overhangs on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(248, 246, 238)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION / WP-17\n\nUnder the\nsecond colour\n\nOne arch, printed twice. How can the edges tell us which way the second colour moved?\n\n01 BLUE\n02 ORANGE\n\nWP-17 / RECONSTRUCTIONS\n\nTwo pulls\n\nA pull is one print from the press. Compare the corners at the foot of each arch.\n\nPROOF A\nIn register\n\nThe two arches share their intended vertical centreline.\n\nPROOF B\nOut of register\n\nBlue opens up on the left. Orange overhangs on the right.\n\nLOOKING CLOSELY\n\nRead the edge\nStart at the feet.\n\nIn Proof A, find the narrow blue band on either side of the smaller orange arch. Compare the same corners in Proof B. The wider strip of blue on the left shows where the orange has moved away.\n\nFollow the straight sides.\n\nTrace the right edge up from the foot. The orange now reaches past the blue. Both sides point to a shift to the right. Looking only at the curve can hide that shift.\n\nSECOND IMPRESSION\n\n3 mm to the right\n\nThe paper stayed still in both diagrams. The ledger gives the distance. The proofs show the shift, but leave its cause at the press unknown.\n\nSee the object record\n↓\n\nDEMONSTRATION LEDGER\n\nObject record\nEntry\nWP-17\nObject\nTwo-colour proof on uncoated stock\nSheet size\n180 × 240 mm\nInk order\nBlue arch, followed by orange arch\n\nSOURCE CREDIT\n\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and source credit are fictional. Both diagrams were reconstructed for this exhibition.\n\nWest Pier Print Room\nBack to top\n↑",
+      "reducedMotion": []
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-6H_Npz4W.css",
+      "bytes": 7553,
+      "gzip": 2539
+    },
+    {
+      "name": "index-CK4PKSC2.js",
+      "bytes": 224350,
+      "gzip": 69338
+    },
+    {
+      "name": "inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "bytes": 25960,
+      "gzip": 25988
+    },
+    {
+      "name": "inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "bytes": 18748,
+      "gzip": 18776
+    },
+    {
+      "name": "inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "bytes": 11232,
+      "gzip": 11236
+    },
+    {
+      "name": "inter-greek-wght-normal-CkhJZR-_.woff2",
+      "bytes": 18996,
+      "gzip": 19024
+    },
+    {
+      "name": "inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "bytes": 85068,
+      "gzip": 85116
+    },
+    {
+      "name": "inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "bytes": 48256,
+      "gzip": 48254
+    },
+    {
+      "name": "inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "bytes": 10252,
+      "gzip": 10275
+    }
+  ],
+  "browser": "159.0.8154.6"
+}

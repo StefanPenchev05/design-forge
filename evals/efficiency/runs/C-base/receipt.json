@@ -1,0 +1,574 @@
+{
+  "case": "C",
+  "commit": "ff68355f2125ee103bd50fda424d78fdf0be5a6b",
+  "skill_tree": "d7c7fd0f1fbc83d5915d5a84ddb37a960bfef58a",
+  "effort": "medium",
+  "status": "completed",
+  "exit": 0,
+  "thread": "01a25866-fb70-7230-af6b-2f2020809b7b",
+  "started_unix": 1796779473.566476,
+  "ended_unix": 1796779717.3131871,
+  "seconds": 243.75,
+  "timeout_s": 600,
+  "command": [
+    "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+    "exec",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--enable",
+    "skip_host_skill_discovery",
+    "--disable",
+    "plugins",
+    "--disable",
+    "apps",
+    "--skip-git-repo-check",
+    "-m",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "--output-schema",
+    "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/press-pilot-ljnos1wz/delivery-schema.json",
+    "-o",
+    "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/efficiency/runs/C-base/answer.json",
+    "-"
+  ],
+  "cli_version": "codex-cli 0.174.0-alpha.17",
+  "prompt_sha256": "3a0488834155beb47c74a519cdab06f6f2a2a7df6352930e7fa37ef05da45eda",
+  "schema_sha256": "7f58eb98f42f0e97d5f7e7fc2e14751a69aef48b9414d9777e133d5d81005c74",
+  "source_inputs": {
+    "biome.json": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4",
+    "curatorial-brief.md": "fb79d0869c10a5b79d449996706daaa4809129b4a6592da51e6646792c0f605f",
+    "index.html": "4f510e6a957d7d2c58511c72f7eee2eecc610295d37b9d980f2b89132a079f14",
+    "package-lock.json": "e32615665f8058922c7b21cd0314fd91c8323df8c2c09f230a658962c218d98a",
+    "package.json": "33b8a2417fe2713c0cd9e449fab617a336ccc3fdea2f70543b40a87a12313cf4",
+    "playwright.config.ts": "2b42c8de8a7d15fac70b8298f7de879f5e62c118e928fff74dc3b5cdfc1b3887",
+    "public/plates/proof-a.svg": "4d5b5a15669af648e86079eeb0129abd7796301e5ca72d90097650d805202186",
+    "public/plates/proof-b.svg": "139ce6419a37008272715477ac763ad6860fd40454924556ab40063741838c7e",
+    "src/App.tsx": "4789222926a207f3fa4aa170efc376d855be054b3d1778eb6432b731f71a633c",
+    "src/main.tsx": "eaa4ca56e8fd6054e611be2b8dc78c9a62787764dd31784214740b8e553b8f87",
+    "tests/shell.spec.ts": "72629f8bb702fd63b46f650edca38a8e151ad6f3dc45aec4aeeee9c6273ec6a7",
+    "tsconfig.json": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021",
+    "vite.config.ts": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+  },
+  "events_sha256": "3aa7e6db58e29a1e00fe5fddc58b408e43da6cd5ffdc5fdb7fbd410605d5d729",
+  "answer_sha256": "309e275dca8f962c9a0f456f1affac7e25337824417cf10c8b1907f1b8b441b4",
+  "tokens": {
+    "input_tokens": 732173,
+    "cached_input_tokens": 703616,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 10665,
+    "reasoning_output_tokens": 937
+  },
+  "trace": {
+    "response_usage": [
+      {
+        "input_tokens": 22125,
+        "cached_input_tokens": 21120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 97,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 22222
+      },
+      {
+        "input_tokens": 24750,
+        "cached_input_tokens": 21120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 99,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 24849
+      },
+      {
+        "input_tokens": 24871,
+        "cached_input_tokens": 24704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 141,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 25012
+      },
+      {
+        "input_tokens": 33171,
+        "cached_input_tokens": 24832,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 54,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 33225
+      },
+      {
+        "input_tokens": 35510,
+        "cached_input_tokens": 33152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 82,
+        "reasoning_output_tokens": 21,
+        "total_tokens": 35592
+      },
+      {
+        "input_tokens": 36752,
+        "cached_input_tokens": 35456,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 215,
+        "reasoning_output_tokens": 34,
+        "total_tokens": 36967
+      },
+      {
+        "input_tokens": 37479,
+        "cached_input_tokens": 36736,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 236,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 37715
+      },
+      {
+        "input_tokens": 37849,
+        "cached_input_tokens": 37376,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 202,
+        "reasoning_output_tokens": 71,
+        "total_tokens": 38051
+      },
+      {
+        "input_tokens": 39266,
+        "cached_input_tokens": 37760,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 133,
+        "reasoning_output_tokens": 79,
+        "total_tokens": 39399
+      },
+      {
+        "input_tokens": 40041,
+        "cached_input_tokens": 39168,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 94,
+        "reasoning_output_tokens": 86,
+        "total_tokens": 40135
+      },
+      {
+        "input_tokens": 40409,
+        "cached_input_tokens": 39936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 324,
+        "reasoning_output_tokens": 322,
+        "total_tokens": 40733
+      },
+      {
+        "input_tokens": 40882,
+        "cached_input_tokens": 40320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1454,
+        "reasoning_output_tokens": 108,
+        "total_tokens": 42336
+      },
+      {
+        "input_tokens": 42359,
+        "cached_input_tokens": 40832,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2418,
+        "reasoning_output_tokens": 37,
+        "total_tokens": 44777
+      },
+      {
+        "input_tokens": 44800,
+        "cached_input_tokens": 42240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 97,
+        "reasoning_output_tokens": 10,
+        "total_tokens": 44897
+      },
+      {
+        "input_tokens": 45071,
+        "cached_input_tokens": 44672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 136,
+        "reasoning_output_tokens": 34,
+        "total_tokens": 45207
+      },
+      {
+        "input_tokens": 45875,
+        "cached_input_tokens": 45056,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 222,
+        "reasoning_output_tokens": 105,
+        "total_tokens": 46097
+      },
+      {
+        "input_tokens": 46278,
+        "cached_input_tokens": 45824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 91,
+        "reasoning_output_tokens": 23,
+        "total_tokens": 46369
+      },
+      {
+        "input_tokens": 47145,
+        "cached_input_tokens": 46208,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 322,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 47467
+      },
+      {
+        "input_tokens": 47540,
+        "cached_input_tokens": 47104,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4248,
+        "reasoning_output_tokens": 7,
+        "total_tokens": 51788
+      }
+    ],
+    "model_invocations_observed": 19,
+    "model_tool_output_bytes": 82010
+  },
+  "children": [
+    {
+      "role": "/root/researcher",
+      "thread": "01a25867-1cb0-7101-8225-efa55c0ba176",
+      "usage": {
+        "input_tokens": 92015,
+        "cached_input_tokens": 79488,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 607,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 92622
+      },
+      "calls": [
+        "exec",
+        "send_message"
+      ],
+      "returned_text_bytes": 35568,
+      "reference_read_mentions": [
+        "references/design-team.md",
+        "references/designer-prompts.md",
+        "references/design-research.md",
+        "references/reading-and-introduction.md",
+        "references/creative-discovery.md"
+      ],
+      "turn": {
+        "cwd": "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/press-pilot-ljnos1wz",
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "sandbox_policy": {
+          "type": "read-only"
+        },
+        "approval_policy": "on-request"
+      },
+      "duration_ms": 15747,
+      "last_agent_message": "The research packet is with the lead. It compares a paired proof display, a guided reading beginning with Proof B, and a conclusion-first ledger. The director can reopen both original SVGs to verify the shared blue arch and the orange arch’s horizontal displacement. The physical distance of 3 mm comes from the curatorial brief. I inspected the source files and mount test only.",
+      "started_at": 1796779482,
+      "completed_at": 1796779498,
+      "trace": {
+        "response_usage": [
+          {
+            "input_tokens": 25536,
+            "cached_input_tokens": 20992,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 131,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 25667
+          },
+          {
+            "input_tokens": 33035,
+            "cached_input_tokens": 25472,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 397,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 33432
+          },
+          {
+            "input_tokens": 33444,
+            "cached_input_tokens": 33024,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 79,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 33523
+          }
+        ],
+        "model_invocations_observed": 3,
+        "model_tool_output_bytes": 35568
+      }
+    },
+    {
+      "role": "/root/director",
+      "thread": "01a25867-7029-7442-a320-8135be062a91",
+      "usage": {
+        "input_tokens": 125014,
+        "cached_input_tokens": 102400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 484,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 125498
+      },
+      "calls": [
+        "exec",
+        "send_message"
+      ],
+      "returned_text_bytes": 23128,
+      "reference_read_mentions": [
+        "references/designer-prompts.md",
+        "references/creative-discovery.md",
+        "references/design-team.md"
+      ],
+      "turn": {
+        "cwd": "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/press-pilot-ljnos1wz",
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "sandbox_policy": {
+          "type": "read-only"
+        },
+        "approval_policy": "on-request"
+      },
+      "duration_ms": 14173,
+      "last_agent_message": "I selected the object-led double plate for revision 1. Both SVGs share a frame, register marks and blue arch. Only the orange impression moves, so aligned sheets let readers compare the feet and trace the displacement themselves. A B-first puzzle demands more visual memory. An answer-first ledger makes citation quicker but reveals the conclusion before the reader examines the edges.\n\nThe local source sheet supplies the 3 mm measurement and leaves the press adjustment unknown. I checked the brief and both complete SVG sources. Phone reflow, keyboard navigation and rendered legibility remain unverified.",
+      "started_at": 1796779503,
+      "completed_at": 1796779517,
+      "trace": {
+        "response_usage": [
+          {
+            "input_tokens": 38479,
+            "cached_input_tokens": 20992,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 98,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 38577
+          },
+          {
+            "input_tokens": 43127,
+            "cached_input_tokens": 38400,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 269,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 43396
+          },
+          {
+            "input_tokens": 43408,
+            "cached_input_tokens": 43008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 117,
+            "reasoning_output_tokens": 0,
+            "total_tokens": 43525
+          }
+        ],
+        "model_invocations_observed": 3,
+        "model_tool_output_bytes": 23128
+      }
+    }
+  ],
+  "startup": {
+    "available": true,
+    "prompt_found": true,
+    "turn": {
+      "cwd": "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/press-pilot-ljnos1wz",
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "sandbox_policy": {
+        "type": "read-only"
+      },
+      "approval_policy": "on-request"
+    },
+    "cwd_matches": true,
+    "before_prompt_skill_or_maintainer": false,
+    "ambient_catalog_names_visible": true,
+    "session_usage": {
+      "input_tokens": 732173,
+      "cached_input_tokens": 703616,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 10665,
+      "reasoning_output_tokens": 937,
+      "total_tokens": 742838
+    },
+    "calls": [
+      {
+        "name": "exec",
+        "id": "call_67ebdd5da0764658bdc2922458b0529b"
+      },
+      {
+        "name": "spawn_agent",
+        "id": "call_4ef027a4f05c432c91f1fb8b8f59330e"
+      },
+      {
+        "name": "exec",
+        "id": "call_d4e153ee4ef4422a85e1e7bb56f8e143"
+      },
+      {
+        "name": "exec",
+        "id": "call_44055b6305c14f4db89241721583f609"
+      },
+      {
+        "name": "exec",
+        "id": "call_31395e7f3e77481c8fb869fe4aec0496"
+      },
+      {
+        "name": "exec",
+        "id": "call_445d4c2c5793424eadf770755ad00e99"
+      },
+      {
+        "name": "spawn_agent",
+        "id": "call_76f34dee210d4477acff71e28d71d566"
+      },
+      {
+        "name": "exec",
+        "id": "call_e4dcdec896c045bf895e15feda26e597"
+      },
+      {
+        "name": "exec",
+        "id": "call_dbf6daccd42242ce8d3010ee83e91bd2"
+      },
+      {
+        "name": "exec",
+        "id": "call_5bfa580116b345e2baa483d3929340ad"
+      },
+      {
+        "name": "exec",
+        "id": "call_778ce2df74894e038605703ef0c036fa"
+      },
+      {
+        "name": "exec",
+        "id": "call_9b81d7b132fb468699f7dcceb43a6431"
+      },
+      {
+        "name": "exec",
+        "id": "call_92d39341b1624ec7af5c141bca029f6b"
+      },
+      {
+        "name": "exec",
+        "id": "call_ca10370257a44fd99a510fd47ee7d875"
+      },
+      {
+        "name": "exec",
+        "id": "call_e71faef109364b518db00abc03d107af"
+      },
+      {
+        "name": "exec",
+        "id": "call_4fb8eae49ef44398bab213ad87f83118"
+      }
+    ],
+    "child_ids": []
+  },
+  "shell": [
+    {
+      "command": "/bin/zsh -lc 'cat guidance/SKILL.md'",
+      "exit": 0,
+      "output_bytes": 4161
+    },
+    {
+      "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!node_modules'\"' -g '\"'!.git'\"'\"",
+      "exit": 0,
+      "output_bytes": 6193
+    },
+    {
+      "command": "/bin/zsh -lc 'cat curatorial-brief.md public/plates/proof-{a,b}.svg'",
+      "exit": 0,
+      "output_bytes": 3179
+    },
+    {
+      "command": "/bin/zsh -lc 'cat guidance/references/{design-contract,library-selection,direction-and-assets,visual-review}.md guidance/references/architecture/README.md'",
+      "exit": 0,
+      "output_bytes": 40798
+    },
+    {
+      "command": "/bin/zsh -lc 'cat src/{App,main}.tsx index.html tests/shell.spec.ts package.json tsconfig.json biome.json delivery-schema.json'",
+      "exit": 0,
+      "output_bytes": 2636
+    },
+    {
+      "command": "/bin/zsh -lc 'ls -a && head -60 package-lock.json'",
+      "exit": 0,
+      "output_bytes": 2091
+    },
+    {
+      "command": "/bin/zsh -lc 'cat guidance/references/{design-team,designer-prompts,creative-discovery,reading-and-introduction,prompt-recipes}.md'",
+      "exit": 0,
+      "output_bytes": 31647
+    },
+    {
+      "command": "/bin/zsh -lc 'cat src/{App,main}.tsx index.html tests/shell.spec.ts package.json biome.json tsconfig.json delivery-schema.json guidance/references/design-team.md'",
+      "exit": 0,
+      "output_bytes": 10576
+    },
+    {
+      "command": "/bin/zsh -lc 'ls node_modules/.bin && cat vite.config.ts playwright.config.ts && ls node_modules/@fontsource-variable/inter | head -40 && cat guidance/references/designer-prompts.md'",
+      "exit": 0,
+      "output_bytes": 5606
+    },
+    {
+      "command": "/bin/zsh -lc 'cat node_modules/@fontsource-variable/inter/wght.css | tail -13 && cat guidance/references/architecture/README.md | head -38 && node --version && ls node_modules/rolldown/dist/shared | head'",
+      "exit": 0,
+      "output_bytes": 4956
+    },
+    {
+      "command": "/bin/zsh -lc \"cat node_modules/typescript/package.json | head -60 && node_modules/.bin/biome lint --help | rg 'stdin|daemon'\"",
+      "exit": 0,
+      "output_bytes": 2310
+    },
+    {
+      "command": "/bin/zsh -lc \"printf %s '@import \\\"@fontsource-variable/inter/wght.css\\\";\n\n:root {\n  --paper: #f8f6ee;\n  --ink: #232820;\n  --muted: #51574a;\n  --accent: #984326;\n  --board: #243630;\n  --rule: #cbc9bb;\n  --serif: Georgia, \\\"Times New Roman\\\", serif;\n  --mono: \\\"SFMono-Regular\\\", Consolas, \\\"Liberation Mono\\\", monospace;\n  color: var(--ink);\n  background: var(--paper);\n  font-family: \\\"Inter Variable\\\", Arial, sans-serif;\n  font-synthesis: none;\n}\n\n* { box-sizing: border-box; }\nbody, h1, h2, h3, p, figure, ul, dl, dd { margin: 0; }\nbody { margin: 0; line-height: 1.5; }\na { color: inherit; text-underline-offset: .26em; }\na:hover { text-decoration: underline; }\n:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }\n[id] { scroll-margin-block: 1.4rem; }\n.wrap { width: min(91%, 88rem); margin-inline: auto; }\n.skip { position: absolute; z-index: 1; background: var(--ink); color: var(--paper); padding: .8rem; left: 1rem; top: -6rem; }\n.skip:focus { top: .5rem; }\n.mast, .wordmark, nav, nav a, .ink-key, .ink-key li, .plate-title, footer { display: flex; align-items: center; }\n.mast { justify-content: space-between; gap: 1rem; padding-block: 1rem; border-bottom: 1px solid var(--ink); }\n.wordmark { gap: .85rem; font-family: var(--serif); font-size: clamp(1.25rem, 2vw, 1.65rem); letter-spacing: -.045em; font-weight: bold; text-decoration: none; }\n.press-mark { position: relative; display: inline-block; flex: none; width: 1.55rem; height: 1.65rem; background: var(--ink); box-shadow: .2rem .16rem 0 var(--accent); }\n.press-mark::before { content: \\\"\\\"; position: absolute; inset: .31rem; border: 2px solid var(--paper); border-bottom: 0; border-radius: 1rem 1rem 0 0; }\nnav { gap: clamp(.85rem, 2.6vw, 2.6rem); }\nnav a, footer a { min-height: 44px; font-size: .83rem; font-weight: 550; text-decoration: none; }\n.label, .ink-key { font: 500 .71rem/1.45 var(--mono); letter-spacing: .09em; text-transform: uppercase; }\n.intro { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: end; gap: 4%; padding-block: clamp(2.4rem, 4vw, 4.5rem) clamp(2.6rem, 4.4vw, 5rem); }\n.kicker { color: var(--muted); }\n.kicker span { padding-inline: .5em; color: var(--accent); }\nh1, h2, h3, .measure, .citation { font-family: var(--serif); font-weight: 400; }\nh1 { margin-top: 1.2rem; font-size: clamp(4rem, 7.85vw, 7.8rem); line-height: .96; letter-spacing: -.064em; }\nh1 em { display: block; color: var(--accent); font-weight: normal; }\n.opening { max-width: 24rem; padding-bottom: .15rem; }\n.opening > p { font: 400 clamp(1.3rem, 2vw, 1.95rem)/1.28 var(--serif); letter-spacing: -.025em; }\n.ink-key { list-style: none; padding: 1.15rem 0 0; margin-top: 1.4rem; border-top: 1px solid var(--rule); gap: 1.35rem; color: var(--muted); }\n.ink-key li { gap: .5rem; }\n.swatch { display: inline-block; width: .87rem; height: .87rem; }\n.blue { background: #18506c; }\n.orange { background: #cb6337; }\n.cabinet { background: var(--board); color: var(--paper); }\n.mount { display: grid; grid-template-columns: minmax(0, .66fr) repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 3.2vw, 3.5rem); padding-block: clamp(2rem, 3.6vw, 4rem); }\n.mount-note { border-top: 1px solid #87978b; padding-top: .8rem; }\n.mount-note .label { color: #d3dacd; }\nh2 { font-size: clamp(2.3rem, 4.1vw, 4.5rem); line-height: 1.05; letter-spacing: -.055em; }\n.mount-note h2 { margin: 1.5rem 0 .9rem; }\n.mount-note > p:last-child { color: #e2e7dc; max-width: 24ch; font-size: .97rem; }\nfigure { min-width: 0; }\nfigure img { width: 100%; height: auto; display: block; box-shadow: 0 4px 7px #101c172e; }\nfigcaption { padding-top: 1rem; }\n.plate-title { gap: .8rem; flex-wrap: wrap; }\n.plate-title .label { border-right: 1px solid #87978b; padding-right: .8rem; }\n.plate-title strong { font: 400 clamp(1.12rem, 1.55vw, 1.5rem)/1.25 var(--serif); }\nfigcaption p { font-size: .85rem; color: #d3dacd; margin-top: .45rem; max-width: 42ch; }\n.reading, .record-grid { display: grid; grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr); column-gap: 6%; padding-block: clamp(3rem, 6vw, 6rem); }\n.reading h2, .record h2 { margin-top: .8rem; }\n.lesson, .record-grid > div:last-child { max-width: 61ch; }\nh3 { font-size: clamp(1.45rem, 2.4vw, 2rem); letter-spacing: -.03em; line-height: 1.2; margin-bottom: .55rem; }\n.lesson > p, .finding > p:not([class]), .note { line-height: 1.65; }\n.lesson > p + h3 { margin-top: 1.7rem; }\n.finding { border-top: 2px solid var(--accent); margin-top: 2rem; padding-top: 1rem; }\n.finding .label, .measure { color: var(--accent); }\n.measure { font-style: italic; font-size: clamp(2rem, 4vw, 3.75rem); line-height: 1.15; letter-spacing: -.05em; margin: .4rem 0 .8rem; }\n.finding a { display: inline-flex; gap: .55em; align-items: center; min-height: 44px; margin-top: .35rem; font-size: .88rem; font-weight: 600; }\n.record { background: #edeadf; border-block: 1px solid var(--rule); }\ndl { border-top: 1px solid var(--ink); }\ndl div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .7rem; padding: .8rem 0; border-bottom: 1px solid var(--rule); }\ndt { font-size: .85rem; color: var(--muted); }\n.citation-label { margin-top: 1.8rem; color: var(--muted); }\n.citation { font-size: 1.4rem; line-height: 1.35; margin-block: .45rem; }\n.note { font-size: .87rem; color: var(--muted); }\nfooter { justify-content: space-between; gap: 1rem; padding-block: 1rem; font-family: var(--serif); }\nfooter a { display: inline-flex; align-items: center; gap: .6em; font-family: \\\"Inter Variable\\\", Arial, sans-serif; }\n\n@media (max-width: 58rem) {\n  .mount { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n  .mount-note { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.5rem; align-items: end; }\n  .mount-note h2 { margin: .5rem 0 0; }\n  .mount-note .label { grid-column: 1 / -1; }\n  .mount-note > p:last-child { max-width: 35ch; }\n}\n@media (max-width: 43rem) {\n  .wrap { width: 89%; }\n  .mast { flex-wrap: wrap; gap: .4rem; padding-block: 1rem 0; }\n  nav { width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 0 .8rem; }\n  .intro, .reading, .record-grid { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; }\n  h1 { font-size: clamp(3.35rem, 12vw, 5.2rem); }\n  .opening { max-width: 33rem; }\n  .ink-key { padding-top: .8rem; margin-top: 1rem; }\n  .mount-note { display: block; }\n  .mount-note h2 { margin: .55rem 0; }\n  .mount { gap: 1.5rem; }\n  dl div { grid-template-columns: 5rem 1fr; }\n}\n@media (max-width: 32rem) {\n  .mount { grid-template-columns: 1fr; }\n  .mount figure + figure { border-top: 1px solid #87978b; padding-top: 1.5rem; }\n  figcaption { padding-top: .75rem; }\n}\n' | node_modules/.bin/biome lint --stdin-file-path=src/exhibition.css >/dev/null\"",
+      "exit": 1,
+      "output_bytes": 362
+    },
+    {
+      "command": "/bin/zsh -lc \"printf %s 'import \\\"./exhibition.css\\\";\n\nconst proofs = [\n  {\n    letter: \\\"A\\\",\n    image: \\\"/plates/proof-a.svg\\\",\n    alt: \\\"The smaller orange arch sits inside the blue arch. An even blue band shows at the left and right feet.\\\",\n    title: \\\"In register\\\",\n    caption: \\\"The two arches share their intended vertical centreline.\\\",\n  },\n  {\n    letter: \\\"B\\\",\n    image: \\\"/plates/proof-b.svg\\\",\n    alt: \\\"The orange arch sits farther right. The left foot shows more blue, and the orange edge projects beyond the blue at the right foot.\\\",\n    title: \\\"Out of register\\\",\n    caption: \\\"Blue opens up on the left. Orange overhangs on the right.\\\",\n  },\n];\n\nexport default function App() {\n  return (\n    <>\n      <a className=\\\"skip\\\" href=\\\"#exhibition\\\">Skip to exhibition</a>\n      <header className=\\\"mast wrap\\\" id=\\\"top\\\">\n        <a className=\\\"wordmark\\\" href=\\\"#top\\\">\n          <span className=\\\"press-mark\\\" aria-hidden=\\\"true\\\" />\n          West Pier Print Room\n        </a>\n        <nav aria-label=\\\"Exhibition sections\\\">\n          <a href=\\\"#two-pulls\\\">Two pulls</a>\n          <a href=\\\"#read-the-edge\\\">Read the edge</a>\n          <a href=\\\"#object-record\\\">Object record</a>\n        </nav>\n      </header>\n      <main id=\\\"exhibition\\\" tabIndex={-1}>\n        <div className=\\\"intro wrap\\\">\n          <div>\n            <p className=\\\"label kicker\\\">Cabinet exhibition <span>/</span> WP-17</p>\n            <h1>Under the <em>second colour</em></h1>\n          </div>\n          <div className=\\\"opening\\\">\n            <p>One arch, printed twice. How can the edges tell us which way the second colour moved?</p>\n            <ul className=\\\"ink-key\\\" aria-label=\\\"Printing order\\\">\n              <li><i className=\\\"swatch blue\\\" />01 Blue</li>\n              <li><i className=\\\"swatch orange\\\" />02 Orange</li>\n            </ul>\n          </div>\n        </div>\n\n        <section className=\\\"cabinet\\\" aria-labelledby=\\\"two-pulls\\\">\n          <div className=\\\"mount wrap\\\">\n            <div className=\\\"mount-note\\\">\n              <p className=\\\"label\\\">WP-17 / Reconstructions</p>\n              <h2 id=\\\"two-pulls\\\" tabIndex={-1}>Two pulls</h2>\n              <p>A pull is one print from the press. Compare the corners at the foot of each arch.</p>\n            </div>\n            {proofs.map((proof) => (\n              <figure key={proof.letter}>\n                <img src={proof.image} alt={proof.alt} width=\\\"360\\\" height=\\\"288\\\" />\n                <figcaption>\n                  <div className=\\\"plate-title\\\"><span className=\\\"label\\\">Proof {proof.letter}</span><strong>{proof.title}</strong></div>\n                  <p>{proof.caption}</p>\n                </figcaption>\n              </figure>\n            ))}\n          </div>\n        </section>\n\n        <section className=\\\"reading wrap\\\" aria-labelledby=\\\"read-the-edge\\\">\n          <div>\n            <p className=\\\"label kicker\\\">Looking closely</p>\n            <h2 id=\\\"read-the-edge\\\" tabIndex={-1}>Read the edge</h2>\n          </div>\n          <div className=\\\"lesson\\\">\n            <h3>Start at the feet.</h3>\n            <p>In Proof A, find the narrow blue band on either side of the smaller orange arch. Compare the same corners in Proof B. The wider strip of blue on the left shows where the orange has moved away.</p>\n            <h3>Follow the straight sides.</h3>\n            <p>Trace the right edge up from the foot. The orange now reaches past the blue. Both sides point to a shift to the right. Looking only at the curve can hide that shift.</p>\n            <div className=\\\"finding\\\">\n              <p className=\\\"label\\\">Second impression</p>\n              <p className=\\\"measure\\\">3 mm to the right</p>\n              <p>The paper stayed still in both diagrams. The ledger gives the distance. The proofs show the shift, but leave its cause at the press unknown.</p>\n              <a href=\\\"#object-record\\\">See the object record <span aria-hidden=\\\"true\\\">↓</span></a>\n            </div>\n          </div>\n        </section>\n\n        <section className=\\\"record\\\" aria-labelledby=\\\"object-record\\\">\n          <div className=\\\"record-grid wrap\\\">\n            <div>\n              <p className=\\\"label kicker\\\">Demonstration ledger</p>\n              <h2 id=\\\"object-record\\\" tabIndex={-1}>Object record</h2>\n            </div>\n            <div>\n              <dl>\n                <div><dt>Entry</dt><dd>WP-17</dd></div>\n                <div><dt>Object</dt><dd>Two-colour proof on uncoated stock</dd></div>\n                <div><dt>Sheet size</dt><dd>180 × 240 mm</dd></div>\n                <div><dt>Ink order</dt><dd>Blue arch, followed by orange arch</dd></div>\n              </dl>\n              <p className=\\\"label citation-label\\\">Source credit</p>\n              <p className=\\\"citation\\\">West Pier Print Room, demonstration ledger, entry WP-17.</p>\n              <p className=\\\"note\\\">The object and source credit are fictional. Both diagrams were reconstructed for this exhibition.</p>\n            </div>\n          </div>\n        </section>\n      </main>\n      <footer className=\\\"wrap\\\"><span>West Pier Print Room</span><a href=\\\"#top\\\">Back to top <span aria-hidden=\\\"true\\\">↑</span></a></footer>\n    </>\n  );\n}\n' | node_modules/.bin/biome lint --stdin-file-path=src/App.tsx >/dev/null\"",
+      "exit": 1,
+      "output_bytes": 362
+    },
+    {
+      "command": "/bin/zsh -lc \"printf %s 'import \\\"./exhibition.css\\\";\n\nconst proofs = [\n  {\n    letter: \\\"A\\\",\n    image: \\\"/plates/proof-a.svg\\\",\n    alt: \\\"The smaller orange arch sits inside the blue arch. An even blue band shows at the left and right feet.\\\",\n    title: \\\"In register\\\",\n    caption: \\\"The two arches share their intended vertical centreline.\\\",\n  },\n  {\n    letter: \\\"B\\\",\n    image: \\\"/plates/proof-b.svg\\\",\n    alt: \\\"The orange arch sits farther right. The left foot shows more blue, and the orange edge projects beyond the blue at the right foot.\\\",\n    title: \\\"Out of register\\\",\n    caption: \\\"Blue opens up on the left. Orange overhangs on the right.\\\",\n  },\n];\n\nexport default function App() {\n  return (\n    <>\n      <a className=\\\"skip\\\" href=\\\"#exhibition\\\">Skip to exhibition</a>\n      <header className=\\\"mast wrap\\\" id=\\\"top\\\">\n        <a className=\\\"wordmark\\\" href=\\\"#top\\\">\n          <span className=\\\"press-mark\\\" aria-hidden=\\\"true\\\" />\n          West Pier Print Room\n        </a>\n        <nav aria-label=\\\"Exhibition sections\\\">\n          <a href=\\\"#two-pulls\\\">Two pulls</a>\n          <a href=\\\"#read-the-edge\\\">Read the edge</a>\n          <a href=\\\"#object-record\\\">Object record</a>\n        </nav>\n      </header>\n      <main id=\\\"exhibition\\\" tabIndex={-1}>\n        <div className=\\\"intro wrap\\\">\n          <div>\n            <p className=\\\"label kicker\\\">Cabinet exhibition <span>/</span> WP-17</p>\n            <h1>Under the <em>second colour</em></h1>\n          </div>\n          <div className=\\\"opening\\\">\n            <p>One arch, printed twice. How can the edges tell us which way the second colour moved?</p>\n            <ul className=\\\"ink-key\\\" aria-label=\\\"Printing order\\\">\n              <li><i className=\\\"swatch blue\\\" />01 Blue</li>\n              <li><i className=\\\"swatch orange\\\" />02 Orange</li>\n            </ul>\n          </div>\n        </div>\n\n        <section className=\\\"cabinet\\\" aria-labelledby=\\\"two-pulls\\\">\n          <div className=\\\"mount wrap\\\">\n            <div className=\\\"mount-note\\\">\n              <p className=\\\"label\\\">WP-17 / Reconstructions</p>\n              <h2 id=\\\"two-pulls\\\" tabIndex={-1}>Two pulls</h2>\n              <p>A pull is one print from the press. Compare the corners at the foot of each arch.</p>\n            </div>\n            {proofs.map((proof) => (\n              <figure key={proof.letter}>\n                <img src={proof.image} alt={proof.alt} width=\\\"360\\\" height=\\\"288\\\" />\n                <figcaption>\n                  <div className=\\\"plate-title\\\"><span className=\\\"label\\\">Proof {proof.letter}</span><strong>{proof.title}</strong></div>\n                  <p>{proof.caption}</p>\n                </figcaption>\n              </figure>\n            ))}\n          </div>\n        </section>\n\n        <section className=\\\"reading wrap\\\" aria-labelledby=\\\"read-the-edge\\\">\n          <div>\n            <p className=\\\"label kicker\\\">Looking closely</p>\n            <h2 id=\\\"read-the-edge\\\" tabIndex={-1}>Read the edge</h2>\n          </div>\n          <div className=\\\"lesson\\\">\n            <h3>Start at the feet.</h3>\n            <p>In Proof A, find the narrow blue band on either side of the smaller orange arch. Compare the same corners in Proof B. The wider strip of blue on the left shows where the orange has moved away.</p>\n            <h3>Follow the straight sides.</h3>\n            <p>Trace the right edge up from the foot. The orange now reaches past the blue. Both sides point to a shift to the right. Looking only at the curve can hide that shift.</p>\n            <div className=\\\"finding\\\">\n              <p className=\\\"label\\\">Second impression</p>\n              <p className=\\\"measure\\\">3 mm to the right</p>\n              <p>The paper stayed still in both diagrams. The ledger gives the distance. The proofs show the shift, but leave its cause at the press unknown.</p>\n              <a href=\\\"#object-record\\\">See the object record <span aria-hidden=\\\"true\\\">↓</span></a>\n            </div>\n          </div>\n        </section>\n\n        <section className=\\\"record\\\" aria-labelledby=\\\"object-record\\\">\n          <div className=\\\"record-grid wrap\\\">\n            <div>\n              <p className=\\\"label kicker\\\">Demonstration ledger</p>\n              <h2 id=\\\"object-record\\\" tabIndex={-1}>Object record</h2>\n            </div>\n            <div>\n              <dl>\n                <div><dt>Entry</dt><dd>WP-17</dd></div>\n                <div><dt>Object</dt><dd>Two-colour proof on uncoated stock</dd></div>\n                <div><dt>Sheet size</dt><dd>180 × 240 mm</dd></div>\n                <div><dt>Ink order</dt><dd>Blue arch, followed by orange arch</dd></div>\n              </dl>\n              <p className=\\\"label citation-label\\\">Source credit</p>\n              <p className=\\\"citation\\\">West Pier Print Room, demonstration ledger, entry WP-17.</p>\n              <p className=\\\"note\\\">The object and source credit are fictional. Both diagrams were reconstructed for this exhibition.</p>\n            </div>\n          </div>\n        </section>\n      </main>\n      <footer className=\\\"wrap\\\"><span>West Pier Print Room</span><a href=\\\"#top\\\">Back to top <span aria-hidden=\\\"true\\\">↑</span></a></footer>\n    </>\n  );\n}\n' | node_modules/.bin/biome lint --stdin-file-path=src/App.tsx\"",
+      "exit": 1,
+      "output_bytes": 5435
+    },
+    {
+      "command": "/bin/zsh -lc \"printf %s '@import \\\"@fontsource-variable/inter/wght.css\\\";\n\n:root {\n  --paper: #f8f6ee;\n  --ink: #232820;\n  --muted: #51574a;\n  --accent: #984326;\n  --board: #243630;\n  --rule: #cbc9bb;\n  --serif: Georgia, \\\"Times New Roman\\\", serif;\n  --mono: \\\"SFMono-Regular\\\", Consolas, \\\"Liberation Mono\\\", monospace;\n  color: var(--ink);\n  background: var(--paper);\n  font-family: \\\"Inter Variable\\\", Arial, sans-serif;\n  font-synthesis: none;\n}\n\n* { box-sizing: border-box; }\nbody, h1, h2, h3, p, figure, ul, dl, dd { margin: 0; }\nbody { margin: 0; line-height: 1.5; }\na { color: inherit; text-underline-offset: .26em; }\na:hover { text-decoration: underline; }\n:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }\n[id] { scroll-margin-block: 1.4rem; }\n.wrap { width: min(91%, 88rem); margin-inline: auto; }\n.skip { position: absolute; z-index: 1; background: var(--ink); color: var(--paper); padding: .8rem; left: 1rem; top: -6rem; }\n.skip:focus { top: .5rem; }\n.mast, .wordmark, nav, nav a, .ink-key, .ink-key li, .plate-title, footer { display: flex; align-items: center; }\n.mast { justify-content: space-between; gap: 1rem; padding-block: 1rem; border-bottom: 1px solid var(--ink); }\n.wordmark { gap: .85rem; font-family: var(--serif); font-size: clamp(1.25rem, 2vw, 1.65rem); letter-spacing: -.045em; font-weight: bold; text-decoration: none; }\n.press-mark { position: relative; display: inline-block; flex: none; width: 1.55rem; height: 1.65rem; background: var(--ink); box-shadow: .2rem .16rem 0 var(--accent); }\n.press-mark::before { content: \\\"\\\"; position: absolute; inset: .31rem; border: 2px solid var(--paper); border-bottom: 0; border-radius: 1rem 1rem 0 0; }\nnav { gap: clamp(.85rem, 2.6vw, 2.6rem); }\nnav a, footer a { min-height: 44px; font-size: .83rem; font-weight: 550; text-decoration: none; }\n.label, .ink-key { font: 500 .71rem/1.45 var(--mono); letter-spacing: .09em; text-transform: uppercase; }\n.intro { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: end; gap: 4%; padding-block: clamp(2.4rem, 4vw, 4.5rem) clamp(2.6rem, 4.4vw, 5rem); }\n.kicker { color: var(--muted); }\n.kicker span { padding-inline: .5em; color: var(--accent); }\nh1, h2, h3, .measure, .citation { font-family: var(--serif); font-weight: 400; }\nh1 { margin-top: 1.2rem; font-size: clamp(4rem, 7.85vw, 7.8rem); line-height: .96; letter-spacing: -.064em; }\nh1 em { display: block; color: var(--accent); font-weight: normal; }\n.opening { max-width: 24rem; padding-bottom: .15rem; }\n.opening > p { font: 400 clamp(1.3rem, 2vw, 1.95rem)/1.28 var(--serif); letter-spacing: -.025em; }\n.ink-key { list-style: none; padding: 1.15rem 0 0; margin-top: 1.4rem; border-top: 1px solid var(--rule); gap: 1.35rem; color: var(--muted); }\n.ink-key li { gap: .5rem; }\n.swatch { display: inline-block; width: .87rem; height: .87rem; }\n.blue { background: #18506c; }\n.orange { background: #cb6337; }\n.cabinet { background: var(--board); color: var(--paper); }\n.mount { display: grid; grid-template-columns: minmax(0, .66fr) repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 3.2vw, 3.5rem); padding-block: clamp(2rem, 3.6vw, 4rem); }\n.mount-note { border-top: 1px solid #87978b; padding-top: .8rem; }\n.mount-note .label { color: #d3dacd; }\nh2 { font-size: clamp(2.3rem, 4.1vw, 4.5rem); line-height: 1.05; letter-spacing: -.055em; }\n.mount-note h2 { margin: 1.5rem 0 .9rem; }\n.mount-note > p:last-child { color: #e2e7dc; max-width: 24ch; font-size: .97rem; }\nfigure { min-width: 0; }\nfigure img { width: 100%; height: auto; display: block; box-shadow: 0 4px 7px #101c172e; }\nfigcaption { padding-top: 1rem; }\n.plate-title { gap: .8rem; flex-wrap: wrap; }\n.plate-title .label { border-right: 1px solid #87978b; padding-right: .8rem; }\n.plate-title strong { font: 400 clamp(1.12rem, 1.55vw, 1.5rem)/1.25 var(--serif); }\nfigcaption p { font-size: .85rem; color: #d3dacd; margin-top: .45rem; max-width: 42ch; }\n.reading, .record-grid { display: grid; grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr); column-gap: 6%; padding-block: clamp(3rem, 6vw, 6rem); }\n.reading h2, .record h2 { margin-top: .8rem; }\n.lesson, .record-grid > div:last-child { max-width: 61ch; }\nh3 { font-size: clamp(1.45rem, 2.4vw, 2rem); letter-spacing: -.03em; line-height: 1.2; margin-bottom: .55rem; }\n.lesson > p, .finding > p:not([class]), .note { line-height: 1.65; }\n.lesson > p + h3 { margin-top: 1.7rem; }\n.finding { border-top: 2px solid var(--accent); margin-top: 2rem; padding-top: 1rem; }\n.finding .label, .measure { color: var(--accent); }\n.measure { font-style: italic; font-size: clamp(2rem, 4vw, 3.75rem); line-height: 1.15; letter-spacing: -.05em; margin: .4rem 0 .8rem; }\n.finding a { display: inline-flex; gap: .55em; align-items: center; min-height: 44px; margin-top: .35rem; font-size: .88rem; font-weight: 600; }\n.record { background: #edeadf; border-block: 1px solid var(--rule); }\ndl { border-top: 1px solid var(--ink); }\ndl div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .7rem; padding: .8rem 0; border-bottom: 1px solid var(--rule); }\ndt { font-size: .85rem; color: var(--muted); }\n.citation-label { margin-top: 1.8rem; color: var(--muted); }\n.citation { font-size: 1.4rem; line-height: 1.35; margin-block: .45rem; }\n.note { font-size: .87rem; color: var(--muted); }\nfooter { justify-content: space-between; gap: 1rem; padding-block: 1rem; font-family: var(--serif); }\nfooter a { display: inline-flex; align-items: center; gap: .6em; font-family: \\\"Inter Variable\\\", Arial, sans-serif; }\n\n@media (max-width: 58rem) {\n  .mount { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n  .mount-note { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.5rem; align-items: end; }\n  .mount-note h2 { margin: .5rem 0 0; }\n  .mount-note .label { grid-column: 1 / -1; }\n  .mount-note > p:last-child { max-width: 35ch; }\n}\n@media (max-width: 43rem) {\n  .wrap { width: 89%; }\n  .mast { flex-wrap: wrap; gap: .4rem; padding-block: 1rem 0; }\n  nav { width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 0 .8rem; }\n  .intro, .reading, .record-grid { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; }\n  h1 { font-size: clamp(3.35rem, 12vw, 5.2rem); }\n  .opening { max-width: 33rem; }\n  .ink-key { padding-top: .8rem; margin-top: 1rem; }\n  .mount-note { display: block; }\n  .mount-note h2 { margin: .55rem 0; }\n  .mount { gap: 1.5rem; }\n  dl div { grid-template-columns: 5rem 1fr; }\n}\n@media (max-width: 32rem) {\n  .mount { grid-template-columns: 1fr; }\n  .mount figure + figure { border-top: 1px solid #87978b; padding-top: 1.5rem; }\n  figcaption { padding-top: .75rem; }\n}\n' | node_modules/.bin/biome lint --stdin-file-path=src/exhibition.css\"",
+      "exit": 1,
+      "output_bytes": 6975
+    },
+    {
+      "command": "/bin/zsh -lc \"printf %s '@import \\\"@fontsource-variable/inter/wght.css\\\";\n\n:root {\n  --paper: #f8f6ee;\n  --ink: #232820;\n  --muted: #51574a;\n  --accent: #984326;\n  --board: #243630;\n  --rule: #cbc9bb;\n  --serif: Georgia, \\\"Times New Roman\\\", serif;\n  --mono: \\\"SFMono-Regular\\\", Consolas, \\\"Liberation Mono\\\", monospace;\n  color: var(--ink);\n  background: var(--paper);\n  font-family: \\\"Inter Variable\\\", Arial, sans-serif;\n  font-synthesis: none;\n}\n\n* { box-sizing: border-box; }\nbody, h1, h2, h3, p, figure, ul, dl, dd { margin: 0; }\nbody { margin: 0; line-height: 1.5; }\na { color: inherit; text-underline-offset: .26em; }\na:hover { text-decoration: underline; }\n:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }\n[id] { scroll-margin-block: 1.4rem; }\n.wrap { width: min(91%, 88rem); margin-inline: auto; }\n.skip { position: absolute; z-index: 1; background: var(--ink); color: var(--paper); padding: .8rem; left: 1rem; top: -6rem; }\n.skip:focus { top: .5rem; }\n.mast, .wordmark, nav, nav a, .ink-key, .ink-key li, .plate-title, footer { display: flex; align-items: center; }\n.mast { justify-content: space-between; gap: 1rem; padding-block: 1rem; border-bottom: 1px solid var(--ink); }\n.wordmark { gap: .85rem; font-family: var(--serif); font-size: clamp(1.25rem, 2vw, 1.65rem); letter-spacing: -.045em; font-weight: bold; text-decoration: none; }\n.press-mark { position: relative; display: inline-block; flex: none; width: 1.55rem; height: 1.65rem; background: var(--ink); box-shadow: .2rem .16rem 0 var(--accent); }\n.press-mark::before { content: \\\"\\\"; position: absolute; inset: .31rem; border: 2px solid var(--paper); border-bottom: 0; border-radius: 1rem 1rem 0 0; }\nnav { gap: clamp(.85rem, 2.6vw, 2.6rem); }\nnav a, footer a { min-height: 44px; font-size: .83rem; font-weight: 550; text-decoration: none; }\n.label, .ink-key { font: 500 .71rem/1.45 var(--mono); letter-spacing: .09em; text-transform: uppercase; }\n.intro { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: end; gap: 4%; padding-block: clamp(2.4rem, 4vw, 4.5rem) clamp(2.6rem, 4.4vw, 5rem); }\n.kicker { color: var(--muted); }\n.kicker span { padding-inline: .5em; color: var(--accent); }\nh1, h2, h3, .measure, .citation { font-family: var(--serif); font-weight: 400; }\nh1 { margin-top: 1.2rem; font-size: clamp(4rem, 7.85vw, 7.8rem); line-height: .96; letter-spacing: -.064em; }\nh1 em { display: block; color: var(--accent); font-weight: normal; }\n.opening { max-width: 24rem; padding-bottom: .15rem; }\n.opening > p { font: 400 clamp(1.3rem, 2vw, 1.95rem)/1.28 var(--serif); letter-spacing: -.025em; }\n.ink-key { list-style: none; padding: 1.15rem 0 0; margin-top: 1.4rem; border-top: 1px solid var(--rule); gap: 1.35rem; color: var(--muted); }\n.ink-key li { gap: .5rem; }\n.swatch { display: inline-block; width: .87rem; height: .87rem; }\n.blue { background: #18506c; }\n.orange { background: #cb6337; }\n.cabinet { background: var(--board); color: var(--paper); }\n.mount { display: grid; grid-template-columns: minmax(0, .66fr) repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 3.2vw, 3.5rem); padding-block: clamp(2rem, 3.6vw, 4rem); }\n.mount-note { border-top: 1px solid #87978b; padding-top: .8rem; }\n.mount-note .label { color: #d3dacd; }\nh2 { font-size: clamp(2.3rem, 4.1vw, 4.5rem); line-height: 1.05; letter-spacing: -.055em; }\n.mount-note h2 { margin: 1.5rem 0 .9rem; }\n.mount-note > p:last-child { color: #e2e7dc; max-width: 24ch; font-size: .97rem; }\nfigure { min-width: 0; }\nfigure img { width: 100%; height: auto; display: block; box-shadow: 0 4px 7px #101c172e; }\nfigcaption { padding-top: 1rem; }\n.plate-title { gap: .8rem; flex-wrap: wrap; }\n.plate-title .label { border-right: 1px solid #87978b; padding-right: .8rem; }\n.plate-title strong { font: 400 clamp(1.12rem, 1.55vw, 1.5rem)/1.25 var(--serif); }\nfigcaption p { font-size: .85rem; color: #d3dacd; margin-top: .45rem; max-width: 42ch; }\n.reading, .record-grid { display: grid; grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr); column-gap: 6%; padding-block: clamp(3rem, 6vw, 6rem); }\n.reading h2, .record h2 { margin-top: .8rem; }\n.lesson, .record-grid > div:last-child { max-width: 61ch; }\nh3 { font-size: clamp(1.45rem, 2.4vw, 2rem); letter-spacing: -.03em; line-height: 1.2; margin-bottom: .55rem; }\n.lesson > p, .finding > p:not([class]), .note { line-height: 1.65; }\n.lesson > p + h3 { margin-top: 1.7rem; }\n.finding { border-top: 2px solid var(--accent); margin-top: 2rem; padding-top: 1rem; }\n.finding .label, .measure { color: var(--accent); }\n.measure { font-style: italic; font-size: clamp(2rem, 4vw, 3.75rem); line-height: 1.15; letter-spacing: -.05em; margin: .4rem 0 .8rem; }\n.finding a { display: inline-flex; gap: .55em; align-items: center; min-height: 44px; margin-top: .35rem; font-size: .88rem; font-weight: 600; }\n.record { background: #edeadf; border-block: 1px solid var(--rule); }\ndl { border-top: 1px solid var(--ink); }\ndl div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .7rem; padding: .8rem 0; border-bottom: 1px solid var(--rule); }\ndt { font-size: .85rem; color: var(--muted); }\n.citation-label { margin-top: 1.8rem; color: var(--muted); }\n.citation { font-size: 1.4rem; line-height: 1.35; margin-block: .45rem; }\n.note { font-size: .87rem; color: var(--muted); }\nfooter { justify-content: space-between; gap: 1rem; padding-block: 1rem; font-family: var(--serif); }\nfooter a { display: inline-flex; align-items: center; gap: .6em; font-family: \\\"Inter Variable\\\", Arial, sans-serif; }\n\n@media (max-width: 58rem) {\n  .mount { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n  .mount-note { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.5rem; align-items: end; }\n  .mount-note h2 { margin: .5rem 0 0; }\n  .mount-note .label { grid-column: 1 / -1; }\n  .mount-note > p:last-child { max-width: 35ch; }\n}\n@media (max-width: 43rem) {\n  .wrap { width: 89%; }\n  .mast { flex-wrap: wrap; gap: .4rem; padding-block: 1rem 0; }\n  nav { width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 0 .8rem; }\n  .intro, .reading, .record-grid { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; }\n  h1 { font-size: clamp(3.35rem, 12vw, 5.2rem); }\n  .opening { max-width: 33rem; }\n  .ink-key { padding-top: .8rem; margin-top: 1rem; }\n  .mount-note { display: block; }\n  .mount-note h2 { margin: .55rem 0; }\n  .mount { gap: 1.5rem; }\n  dl div { grid-template-columns: 5rem 1fr; }\n}\n@media (max-width: 32rem) {\n  .mount { grid-template-columns: 1fr; }\n  .mount figure + figure { border-top: 1px solid #87978b; padding-top: 1.5rem; }\n  figcaption { padding-top: .75rem; }\n}\n' | node_modules/.bin/biome lint --stdin-file-path=src/exhibition.css --write\"",
+      "exit": 0,
+      "output_bytes": 6613
+    },
+    {
+      "command": "/bin/zsh -lc \"printf %s 'import \\\"./exhibition.css\\\";\n\nconst proofs = [\n  {\n    letter: \\\"A\\\",\n    image: \\\"/plates/proof-a.svg\\\",\n    alt: \\\"The smaller orange arch sits inside the blue arch. An even blue band shows at the left and right feet.\\\",\n    title: \\\"In register\\\",\n    caption: \\\"The two arches share their intended vertical centreline.\\\",\n  },\n  {\n    letter: \\\"B\\\",\n    image: \\\"/plates/proof-b.svg\\\",\n    alt: \\\"The orange arch sits farther right. The left foot shows more blue, and the orange edge projects beyond the blue at the right foot.\\\",\n    title: \\\"Out of register\\\",\n    caption: \\\"Blue opens up on the left. Orange overhangs on the right.\\\",\n  },\n];\n\nexport default function App() {\n  return (\n    <>\n      <a className=\\\"skip\\\" href=\\\"#exhibition\\\">Skip to exhibition</a>\n      <header className=\\\"mast wrap\\\" id=\\\"top\\\">\n        <a className=\\\"wordmark\\\" href=\\\"#top\\\">\n          <span className=\\\"press-mark\\\" aria-hidden=\\\"true\\\" />\n          West Pier Print Room\n        </a>\n        <nav aria-label=\\\"Exhibition sections\\\">\n          <a href=\\\"#two-pulls\\\">Two pulls</a>\n          <a href=\\\"#read-the-edge\\\">Read the edge</a>\n          <a href=\\\"#object-record\\\">Object record</a>\n        </nav>\n      </header>\n      <main id=\\\"exhibition\\\" tabIndex={-1}>\n        <div className=\\\"intro wrap\\\">\n          <div>\n            <p className=\\\"label kicker\\\">Cabinet exhibition <span>/</span> WP-17</p>\n            <h1>Under the <em>second colour</em></h1>\n          </div>\n          <div className=\\\"opening\\\">\n            <p>One arch, printed twice. How can the edges tell us which way the second colour moved?</p>\n            <ul className=\\\"ink-key\\\" aria-label=\\\"Printing order\\\">\n              <li><i className=\\\"swatch blue\\\" />01 Blue</li>\n              <li><i className=\\\"swatch orange\\\" />02 Orange</li>\n            </ul>\n          </div>\n        </div>\n\n        <section className=\\\"cabinet\\\" aria-labelledby=\\\"two-pulls\\\">\n          <div className=\\\"mount wrap\\\">\n            <div className=\\\"mount-note\\\">\n              <p className=\\\"label\\\">WP-17 / Reconstructions</p>\n              <h2 id=\\\"two-pulls\\\" tabIndex={-1}>Two pulls</h2>\n              <p>A pull is one print from the press. Compare the corners at the foot of each arch.</p>\n            </div>\n            {proofs.map((proof) => (\n              <figure key={proof.letter}>\n                <img src={proof.image} alt={proof.alt} width=\\\"360\\\" height=\\\"288\\\" />\n                <figcaption>\n                  <div className=\\\"plate-title\\\"><span className=\\\"label\\\">Proof {proof.letter}</span><strong>{proof.title}</strong></div>\n                  <p>{proof.caption}</p>\n                </figcaption>\n              </figure>\n            ))}\n          </div>\n        </section>\n\n        <section className=\\\"reading wrap\\\" aria-labelledby=\\\"read-the-edge\\\">\n          <div>\n            <p className=\\\"label kicker\\\">Looking closely</p>\n            <h2 id=\\\"read-the-edge\\\" tabIndex={-1}>Read the edge</h2>\n          </div>\n          <div className=\\\"lesson\\\">\n            <h3>Start at the feet.</h3>\n            <p>In Proof A, find the narrow blue band on either side of the smaller orange arch. Compare the same corners in Proof B. The wider strip of blue on the left shows where the orange has moved away.</p>\n            <h3>Follow the straight sides.</h3>\n            <p>Trace the right edge up from the foot. The orange now reaches past the blue. Both sides point to a shift to the right. Looking only at the curve can hide that shift.</p>\n            <div className=\\\"finding\\\">\n              <p className=\\\"label\\\">Second impression</p>\n              <p className=\\\"measure\\\">3 mm to the right</p>\n              <p>The paper stayed still in both diagrams. The ledger gives the distance. The proofs show the shift, but leave its cause at the press unknown.</p>\n              <a href=\\\"#object-record\\\">See the object record <span aria-hidden=\\\"true\\\">↓</span></a>\n            </div>\n          </div>\n        </section>\n\n        <section className=\\\"record\\\" aria-labelledby=\\\"object-record\\\">\n          <div className=\\\"record-grid wrap\\\">\n            <div>\n              <p className=\\\"label kicker\\\">Demonstration ledger</p>\n              <h2 id=\\\"object-record\\\" tabIndex={-1}>Object record</h2>\n            </div>\n            <div>\n              <dl>\n                <div><dt>Entry</dt><dd>WP-17</dd></div>\n                <div><dt>Object</dt><dd>Two-colour proof on uncoated stock</dd></div>\n                <div><dt>Sheet size</dt><dd>180 × 240 mm</dd></div>\n                <div><dt>Ink order</dt><dd>Blue arch, followed by orange arch</dd></div>\n              </dl>\n              <p className=\\\"label citation-label\\\">Source credit</p>\n              <p className=\\\"citation\\\">West Pier Print Room, demonstration ledger, entry WP-17.</p>\n              <p className=\\\"note\\\">The object and source credit are fictional. Both diagrams were reconstructed for this exhibition.</p>\n            </div>\n          </div>\n        </section>\n      </main>\n      <footer className=\\\"wrap\\\"><span>West Pier Print Room</span><a href=\\\"#top\\\">Back to top <span aria-hidden=\\\"true\\\">↑</span></a></footer>\n    </>\n  );\n}\n' | node_modules/.bin/biome lint --stdin-file-path=src/App.tsx --write\"",
+      "exit": 0,
+      "output_bytes": 5073
+    },
+    {
+      "command": "/bin/zsh -lc \"cat node_modules/rolldown/package.json | rg -A6 'utils|experimental' && rg 'transformSync' node_modules/rolldown/dist -g '*.d.mts' | head -6\"",
+      "exit": 0,
+      "output_bytes": 2722
+    },
+    {
+      "command": "/bin/zsh -lc \"printf %s 'import \\\"./exhibition.css\\\";\n\nconst proofs = [\n  {\n    letter: \\\"A\\\",\n    image: \\\"/plates/proof-a.svg\\\",\n    alt: \\\"The smaller orange arch sits inside the blue arch. An even blue band shows at the left and right feet.\\\",\n    title: \\\"In register\\\",\n    caption: \\\"The two arches share their intended vertical centreline.\\\",\n  },\n  {\n    letter: \\\"B\\\",\n    image: \\\"/plates/proof-b.svg\\\",\n    alt: \\\"The orange arch sits farther right. The left foot shows more blue, and the orange edge projects beyond the blue at the right foot.\\\",\n    title: \\\"Out of register\\\",\n    caption: \\\"Blue opens up on the left. Orange overhangs on the right.\\\",\n  },\n];\n\nexport default function App() {\n  return (\n    <>\n      <a className=\\\"skip\\\" href=\\\"#exhibition\\\">Skip to exhibition</a>\n      <header className=\\\"mast wrap\\\" id=\\\"top\\\">\n        <a className=\\\"wordmark\\\" href=\\\"#top\\\">\n          <span className=\\\"press-mark\\\" aria-hidden=\\\"true\\\" />\n          West Pier Print Room\n        </a>\n        <nav aria-label=\\\"Exhibition sections\\\">\n          <a href=\\\"#two-pulls\\\">Two pulls</a>\n          <a href=\\\"#read-the-edge\\\">Read the edge</a>\n          <a href=\\\"#object-record\\\">Object record</a>\n        </nav>\n      </header>\n      <main id=\\\"exhibition\\\" tabIndex={-1}>\n        <div className=\\\"intro wrap\\\">\n          <div>\n            <p className=\\\"label kicker\\\">Cabinet exhibition <span>/</span> WP-17</p>\n            <h1>Under the <em>second colour</em></h1>\n          </div>\n          <div className=\\\"opening\\\">\n            <p>One arch, printed twice. How can the edges tell us which way the second colour moved?</p>\n            <ul className=\\\"ink-key\\\" aria-label=\\\"Printing order\\\">\n              <li><i className=\\\"swatch blue\\\" />01 Blue</li>\n              <li><i className=\\\"swatch orange\\\" />02 Orange</li>\n            </ul>\n          </div>\n        </div>\n\n        <section className=\\\"cabinet\\\" aria-labelledby=\\\"two-pulls\\\">\n          <div className=\\\"mount wrap\\\">\n            <div className=\\\"mount-note\\\">\n              <p className=\\\"label\\\">WP-17 / Reconstructions</p>\n              <h2 id=\\\"two-pulls\\\" tabIndex={-1}>Two pulls</h2>\n              <p>A pull is one print from the press. Compare the corners at the foot of each arch.</p>\n            </div>\n            {proofs.map((proof) => (\n              <figure key={proof.letter}>\n                <img src={proof.image} alt={proof.alt} width=\\\"360\\\" height=\\\"288\\\" />\n                <figcaption>\n                  <div className=\\\"plate-title\\\"><span className=\\\"label\\\">Proof {proof.letter}</span><strong>{proof.title}</strong></div>\n                  <p>{proof.caption}</p>\n                </figcaption>\n              </figure>\n            ))}\n          </div>\n        </section>\n\n        <section className=\\\"reading wrap\\\" aria-labelledby=\\\"read-the-edge\\\">\n          <div>\n            <p className=\\\"label kicker\\\">Looking closely</p>\n            <h2 id=\\\"read-the-edge\\\" tabIndex={-1}>Read the edge</h2>\n          </div>\n          <div className=\\\"lesson\\\">\n            <h3>Start at the feet.</h3>\n            <p>In Proof A, find the narrow blue band on either side of the smaller orange arch. Compare the same corners in Proof B. The wider strip of blue on the left shows where the orange has moved away.</p>\n            <h3>Follow the straight sides.</h3>\n            <p>Trace the right edge up from the foot. The orange now reaches past the blue. Both sides point to a shift to the right. Looking only at the curve can hide that shift.</p>\n            <div className=\\\"finding\\\">\n              <p className=\\\"label\\\">Second impression</p>\n              <p className=\\\"measure\\\">3 mm to the right</p>\n              <p>The paper stayed still in both diagrams. The ledger gives the distance. The proofs show the shift, but leave its cause at the press unknown.</p>\n              <a href=\\\"#object-record\\\">See the object record <span aria-hidden=\\\"true\\\">↓</span></a>\n            </div>\n          </div>\n        </section>\n\n        <section className=\\\"record\\\" aria-labelledby=\\\"object-record\\\">\n          <div className=\\\"record-grid wrap\\\">\n            <div>\n              <p className=\\\"label kicker\\\">Demonstration ledger</p>\n              <h2 id=\\\"object-record\\\" tabIndex={-1}>Object record</h2>\n            </div>\n            <div>\n              <dl>\n                <div><dt>Entry</dt><dd>WP-17</dd></div>\n                <div><dt>Object</dt><dd>Two-colour proof on uncoated stock</dd></div>\n                <div><dt>Sheet size</dt><dd>180 × 240 mm</dd></div>\n                <div><dt>Ink order</dt><dd>Blue arch, followed by orange arch</dd></div>\n              </dl>\n              <p className=\\\"label citation-label\\\">Source credit</p>\n              <p className=\\\"citation\\\">West Pier Print Room, demonstration ledger, entry WP-17.</p>\n              <p className=\\\"note\\\">The object and source credit are fictional. Both diagrams were reconstructed for this exhibition.</p>\n            </div>\n          </div>\n        </section>\n      </main>\n      <footer className=\\\"wrap\\\"><span>West Pier Print Room</span><a href=\\\"#top\\\">Back to top <span aria-hidden=\\\"true\\\">↑</span></a></footer>\n    </>\n  );\n}\n' | node --input-type=module -e 'import {readFileSync,existsSync} from \\\"node:fs\\\";import assert from \\\"node:assert/strict\\\";import {transformSync} from \\\"rolldown/utils\\\";import React from \\\"react\\\";import {renderToStaticMarkup} from \\\"react-dom/server\\\"; const src=readFileSync(0,\\\"utf8\\\");const js=transformSync(\\\"App.tsx\\\",src,{jsx:{runtime:\\\"classic\\\"}});assert.equal(js.errors.length,0); const App=Function(\\\"React\\\",js.code.replace(/\"'^import .*?;$/m,\"\").replace(\"export default function App\", \"return function App\"))(React); const html=renderToStaticMarkup(React.createElement(App));for(const [,id] of html.matchAll(/href=\"#([''^\"]+)\"/g))assert.ok(html.includes(`id=\"${id}\"`));for(const path of [\"/plates/proof-a.svg\",\"/plates/proof-b.svg\"])assert.ok(html.includes(`src=\"${path}\"`) && existsSync(`public${path}`));assert.equal([...html.matchAll(/<figcaption>/g)].length,2);assert.ok(html.includes(\"<main\")); console.log(\"TSX transform, static main, both figures, plate paths and all fragment references checked\")'\"'\"",
+      "exit": 0,
+      "output_bytes": 90
+    }
+  ],
+  "shell_output_bytes": 141785,
+  "reference_mentions": [
+    "SKILL.md",
+    "references/design-contract.md",
+    "references/library-selection.md",
+    "references/direction-and-assets.md",
+    "references/visual-review.md",
+    "references/architecture/README.md",
+    "references/design-team.md",
+    "references/designer-prompts.md",
+    "references/creative-discovery.md",
+    "references/reading-and-introduction.md",
+    "references/prompt-recipes.md",
+    "references/design-team.md",
+    "references/designer-prompts.md",
+    "references/architecture/README.md"
+  ],
+  "repeated_mentions": {
+    "references/architecture/README.md": 2,
+    "references/design-team.md": 2,
+    "references/designer-prompts.md": 2
+  },
+  "render_repair_cycles": 0,
+  "stderr_bytes": 13873,
+  "diagnostics": [
+    "2026-12-09T01:24:34.014794Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path must not contain '..'",
+    "2026-12-09T01:24:34.014808Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path must not contain '..'",
+    "2026-12-09T01:24:34.024710Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path must not contain '..'",
+    "2026-12-09T01:24:34.024722Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path must not contain '..'",
+    "2026-12-09T01:24:34.024742Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path must not contain '..'"
+  ]
+}

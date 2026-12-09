@@ -1,0 +1,46 @@
+{
+  "response_usage": [
+    {
+      "input_tokens": 21940,
+      "cached_input_tokens": 20992,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 83,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 22023
+    },
+    {
+      "input_tokens": 24910,
+      "cached_input_tokens": 21888,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 138,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 25048
+    },
+    {
+      "input_tokens": 28804,
+      "cached_input_tokens": 24832,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 120,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 28924
+    },
+    {
+      "input_tokens": 32449,
+      "cached_input_tokens": 28672,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 307,
+      "reasoning_output_tokens": 14,
+      "total_tokens": 32756
+    },
+    {
+      "input_tokens": 32829,
+      "cached_input_tokens": 32384,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 628,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 33457
+    }
+  ],
+  "model_invocations_observed": 5,
+  "model_tool_output_bytes": 45274
+}
