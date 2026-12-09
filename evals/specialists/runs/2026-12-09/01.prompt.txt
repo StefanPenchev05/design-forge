@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The project inspection notes below are the input. Advise the maintainer and specify concrete checks. Work only with the supplied facts and workspace. Do not edit files or install packages.
+
+## 01 · Fixed reference table
+
+Our plain HTML museum handbook already renders a captioned table of eight storage temperatures. The editor wants to add one row, “Stoneware / dry shelf”, and wrap its long note on phones. No sorting, filtering, editing or client JavaScript is needed. Give the maintainer the smallest change and checks.

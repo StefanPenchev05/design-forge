@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The project inspection notes below are the input. Advise the maintainer and specify concrete checks. Work only with the supplied facts and workspace. Do not edit files or install packages.
+
+## 04 · A Material inspection date
+
+An existing React/DOM 19.3.1 Material UI 9.6.0 app uses Emotion 11.14 and Day.js 1.11.19. We can add one MUI X 9.19.0 product if compatible. Staff need one translated, keyboard-editable inspection day with an English or French display and a stored civil date. A range picker is out of scope. Identify the product, adapter, peer and edition gates, domain model and checks. The lockfile version of @mui/system is unknown.

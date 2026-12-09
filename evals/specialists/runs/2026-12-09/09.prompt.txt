@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The project inspection notes below are the input. Advise the maintainer and specify concrete checks. Work only with the supplied facts and workspace. Do not edit files or install packages.
+
+## 09 · Registry source in a redistributable kit
+
+We distribute a public template kit with editable source. Someone proposed Aceternity Background Lines behind a contact form. The payload imports motion/react, declares unpinned motion, and the kit currently has no animation dependency. The team has shown only the public demo, with no evidence of rights for redistributing component source. We cannot add paid dependencies or send inaccessible motion to users. Should we adopt this item? Give a feasible alternative and precise evidence needed to revisit.

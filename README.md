@@ -85,7 +85,11 @@ npm test
 
 The 12 Chromium tests cover booking announcements, focus, dialogs, totals, loading, retry and themes, plus local account access, recovery, article navigation and image failure, shared field states and responsive reachability. Settings, onboarding, marketing, browse/detail and Tailwind 3 have implementation guidance. Full accessibility conformance, real assistive-technology speech, other browser engines and human visual preference remain unverified. [Interaction tests](skills/ui-architect/assets/starter/tests/) · [Review contract](skills/ui-architect/references/visual-review.md)
 
+The [firing journal fixture](skills/ui-architect/assets/fixtures/firing-journal/README.md) combines sortable records with a signed temperature trace and exact readings. Its isolated npm project includes the installation, build and browser checks.
+
 ## Reproduce the evaluations
+
+The [specialist exercises](evals/specialists/README.md) cover data scope, paid feature boundaries, motion and expressive item review.
 
 The [styled-system exercises](evals/styled-systems/README.md) test five version-specific foundations, theme ownership and when to reuse an existing control.
 

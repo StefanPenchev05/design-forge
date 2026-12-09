@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The project inspection notes below are the input. Advise the maintainer and specify concrete checks. Work only with the supplied facts and workspace. Do not edit files or install packages.
+
+## 05 · A gap in a signed temperature trace
+
+Our React app uses Recharts 3.11.3. Three hourly samples report departure from target in °C: hour 1 is −4, hour 2 is missing, hour 3 is +6. A draft joins the readings, clamps the axis to zero and puts exact values only in a hover tooltip. The operator needs to know where readings were above or below target. Describe the data, visual and accessible fixes, including how to verify the gap. A fourth future sample may be exactly zero.

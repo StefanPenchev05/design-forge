@@ -13,6 +13,12 @@ Start from the existing caller or the [selection decision](../library-selection.
 | Ant Design tokens, forms, tables and contextual feedback | [Ant Design](ant-design.md) |
 | Chakra UI system, semantic tokens and recipes | [Chakra UI](chakra-ui.md) |
 | HeroUI major, CSS theme and compound parts | [HeroUI](heroui.md) |
+| Headless table state with local markup | [TanStack Table](tanstack-table.md) |
+| Module-based operational grid and row models | [AG Grid](ag-grid.md) |
+| A specific Material grid, picker, chart or tree | [MUI X](mui-x.md) |
+| Responsive React chart and equivalent exact values | [Recharts](recharts.md) |
+| Coordinated layout, presence or gesture | [Motion](motion.md) |
+| Individual registry pattern or effect | [Magic UI](magic-ui.md) or [Aceternity UI](aceternity-ui.md), according to item provenance |
 
 **Before adapting an example.** Resolve the package and subpath in the consuming workspace. Check the active lockfile, installed manifest, exports, declarations, all peer ranges and optional-peer metadata, including peers of any newly added transitive dependency. With npm, inspect the installed tree with `npm ls --all` and use `npm explain <package>` for duplicates. Compare exact versions with the published release. A snippet matching one release does not establish support in another. Keep the existing package manager, rendering boundaries, wrapper API and theme provider.
 

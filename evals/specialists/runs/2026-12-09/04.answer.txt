@@ -1,0 +1,19 @@
+Use **`@mui/x-date-pickers@9.19.0` Community** for a single keyboard-editable `DatePicker`, with `AdapterDayjs` from `@mui/x-date-pickers/AdapterDayjs`. The single-date picker is MIT-licensed and needs no commercial key. Range pickers are a Pro feature outside this requirement. **Adoption is conditional on the resolved `@mui/system` version.** [Workspace MUI X release profile](.agents/skills/ui-architect/references/libraries/mui-x.md)
+
+| Picker peer | Required range for this configuration | Assessment |
+|---|---|---|
+| `react` and `react-dom` | Each `^17.0.0 \|\| ^18.0.0 \|\| ^19.0.0` | Both 19.3.1 pass. |
+| `@mui/material` and `@mui/system` | Each `^7.3.0 \|\| ^9.0.0` | Material 9.6.0 passes. Check System independently in the consuming app’s lockfile. |
+| `@emotion/react` and `@emotion/styled` | `^11.9.0` and `^11.8.1`, respectively | Both are needed for the app’s Emotion engine. Confirm both resolve to the reported 11.14.x line. |
+| `dayjs` | `^1.10.7` for `AdapterDayjs` | 1.11.19 passes. The adapter ships in the picker package. |
+
+**Locale and storage.** Put `LocalizationProvider` inside the existing Material theme boundary. Drive `adapterLocale` and the picker’s `localeText` from the same app language setting. Load the matching Day.js locale data, including `dayjs/locale/fr` for French. Translate the field label and validation message through the app’s translations. Use the app’s English regional convention for field order.
+
+Keep a controlled `Dayjs | null` edit value. On save, require a complete, valid calendar day and serialize its calendar fields as `YYYY-MM-DD`. On load, validate that string and reconstruct the same year, month and day directly. A partial or invalid edit must block saving and preserve the last stored value. A civil date has no time or offset, so keep `Date`, UTC conversion and `toISOString()` out of the round trip.
+
+**Acceptance checks**
+
+1. Inspect the active lockfile for the peer versions above. Type-check the `DatePicker`, `LocalizationProvider`, adapter and locale imports against the resolved tree. The workspace profile records a type-check with System 9.6.0. The consuming app’s System resolution and browser behavior remain unverified.
+2. Enter **4 July 2028** by keyboard in English. Save, switch to French and reopen. Verify the localized field order, month name, control labels and accessible field name, with `2028-07-04` still stored. Repeat by selecting the day from the calendar.
+3. Accept `2028-02-29`. Reject `2027-02-29` and an unfinished year, show the translated error, and verify that neither edit overwrites the saved day. Reopen the valid record in time zones east and west of UTC and confirm the same calendar day.
+4. Using only the keyboard, tab to the field, edit its date sections, open the calendar, navigate with arrow keys, select with Enter and dismiss with Escape. Check focus returns to the opener after dismissal, the French controls fit at compact width, and text and focus indicators meet the app’s WCAG AA contrast target.

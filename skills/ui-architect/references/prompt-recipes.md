@@ -2,7 +2,7 @@
 
 The [discovery mode](creative-discovery.md) sets the amount of exploration. The recipe identifies the deliverable. Use the section closest to the requested outcome. Borrow another section only for a specific need, such as a date-selection decision inside a short flow. A recipe runs in the current task. Specialist participation follows the existing [team workflow](design-team.md).
 
-For proposals, stop at the decision and name the first check. For implementation, the exit checks below apply to the actual interface. For a clear existing-product change, derive decisions from the nearest comparable caller.
+For a named grid, plot, motion capability or visual registry item, use the existing selection gate and [matching implementation profile](libraries/README.md). Local markup or CSS can complete a simple change. For proposals, stop at the decision and name the first check. For implementation, the exit checks below apply to the actual interface. For a clear existing-product change, derive decisions from the nearest comparable caller.
 
 ## Existing component modification
 

@@ -47,7 +47,7 @@ For an architectural choice, capture the following in a short internal note or t
 
 Use the strategy in the [design contract](design-contract.md) and [component implementation](components.md). Set hierarchy, typography, density, imagery and motion from the audience, content and [visual brief](direction-and-assets.md). A library theme is a starting point. Verify the resulting interface using the [rendered review](visual-review.md).
 
-For implementation, open the [profile for the selected or already installed layer](libraries/README.md). Start with local source when a registry item is involved. Follow only the underlying primitive whose behavior needs work. For a styled foundation, resolve the provider and CSS integration, then [map the design contract to its theme](design-contract.md#translate-the-contract-into-the-installed-theme). A native or non-React solution can continue with its own framework and component contract.
+For implementation, open the [profile for the selected or already installed layer](libraries/README.md). Start with local source when a registry item is involved. Follow only the underlying primitive whose behavior needs work. For a styled foundation, resolve the provider and CSS integration, then [map the design contract to its theme](design-contract.md#translate-the-contract-into-the-installed-theme). For a specialist, record the missing operation, existing foundation, selected release and dependencies, one owner for each state/query, theme and portal scope, feature edition and terms, expected cost and the first verification slice. Load only the chosen profile. A native or non-React solution can continue with its own framework and component contract.
 
 ## Candidate catalog
 

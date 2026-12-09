@@ -27,6 +27,8 @@ For example, a director proposes two synchronized detail panes so a reader can c
 3. Put shared values in the existing theme or its source tokens. Put repeated control behavior and appearance in its defaults, recipes, slot overrides or local wrapper. Keep local layout with its caller. Use the [selected profile](libraries/README.md) to identify the provider, style order and portal scope. A second theme or token registry adds another owner.
 4. Inspect computed foreground/background, focus indicator, font, spacing and geometry in a representative caller and a portal, in each supported scheme. Measure contrast against the real surface, exercise keyboard and pointer states, switch schemes with an in-progress edit, and check narrow reflow. If the engine cannot deliver a consequential choice, record the constraint here and revisit that choice with its owner.
 
+When adding a specialist, attach its decision to the same contract. For example, the record owner controls the selected firing ID, a table orders records and a plot renders observations for that ID. Identify the shared unit, theme roles, edition/permission, data and render budget, and the task that will verify their integration. If scale, terms or capability contradict the brief, return that constraint to the owner of the affected creative or interaction decision.
+
 ## Pick an arrangement from the content
 
 | Decision | One arrangement | When the choice changes |

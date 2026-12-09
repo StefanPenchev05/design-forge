@@ -1,0 +1,10 @@
+{
+  "targets": [150, 340, 530, 720, 910, 1100, 1180],
+  "firings": [
+    {"id":"F-48","name":"Iron wash","kiln":"East","date":"9 Dec","measured":[147,344,542,null,917,1095,1179]},
+    {"id":"F-47","name":"Ash glaze","kiln":"West","date":"9 Dec","measured":[145,332,524,722,916,1104,1182]},
+    {"id":"F-46","name":"Porcelain slip","kiln":"East","date":"8 Dec","measured":[150,341,527,716,907,1102,1180]},
+    {"id":"F-45","name":"Tenmoku","kiln":"West","date":"8 Dec","measured":[158,350,546,727,911,1098,1177]},
+    {"id":"F-44","name":"Celadon","kiln":"East","date":"7 Dec","measured":[149,336,525,713,909,1101,1183]}
+  ]
+}

@@ -40,3 +40,7 @@ Inspect supplied and existing assets first. When a missing visual matters, obtai
 A chart must answer a named comparison or trend question. Derive marks from the same records as totals. Label units, dates and series, expose underlying values or a table, and preserve meaning without hue or hover. A short set of numbers can be more legible as a list.
 
 The [local river image](../assets/starter/src/examples/media/mississippi.webp) is a resized WebP of the Landsat 7 photograph credited to USGS/NASA. The article reserves its intrinsic aspect ratio so the detached bends stay visible, and retains the source link on image failure. [NASA image and credit](https://science.nasa.gov/resource/meandering-mississippi/)
+
+## Test an expressive idea against its subject
+
+Consider a spread with an editorial reading order, an interactive demonstration of the product, a custom illustration, an annotated data story, a deliberately asymmetric layout, or a quiet background derived from the subject. Describe what the reader learns or recognizes from it. Data-driven decoration should stay distinguishable from measured evidence. Keep one clear path to the content and action, including on touch and without movement. Compare a static composition and the live version for legibility, focus, interruption and runtime cost. If a registry effect fits, inspect that one item and its rights through the [profile index](libraries/README.md).

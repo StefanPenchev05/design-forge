@@ -1,0 +1,15 @@
+Hour 1 was **4 °C below target**. Hour 2 has **no reading**. Hour 3 was **6 °C above target**. Joining hours 1 and 3 would imply a time for the target crossing that the samples cannot establish.
+
+Keep one row per expected hour, ordered by hour, with departures `−4`, `null`, and `+6`. Use an explicit null check such as `departure == null` so a future `0` remains a measured value and displays as **0 °C, at target**.
+
+In Recharts 3.11.3, use a numeric hour axis with ticks at 1, 2, and 3. Label the vertical axis **Measured minus target (°C)** and give it a domain that includes zero and all measured values. Draw a labeled `<ReferenceLine y={0} />`. Use `type="linear"`, `connectNulls={false}`, and visible dots on the `Line`. For these three hours, the result should be two isolated dots, one below the target line and one above it.
+
+Put the three-hour summary beside the chart and provide a visible HTML table with headers for hour, departure (°C), and status. Write “No reading” in the missing row. Generate the table and plot from the same rows so exact values and their meaning are available without hover or color.
+
+**Acceptance checks**
+
+- Render the three rows with animation disabled. Inspect the series’ SVG geometry: expect two dots, no dot at hour 2, and no stroked segment spanning hour 2. Checking the `connectNulls` prop alone would miss a data transform that dropped the null row.
+- Append hour 4 with `departure: 0`. Expect a dot on the target line, a segment from hour 3 to hour 4, and the original gap at hour 2. Confirm the table reports “0 °C, at target” for hour 4 and still reports “No reading” for hour 2.
+- At narrow and wide widths, check that the negative dot, zero reference, and axis labels remain visible. With the pointer unused, read the summary and navigate the table with a screen reader. Confirm each value or missing state is associated with its hour, and check text and chart-mark contrast against WCAG AA.
+
+These are proposed checks. The workspace contains a Recharts reference fixture, but the app’s rendered trace was unavailable for verification.
