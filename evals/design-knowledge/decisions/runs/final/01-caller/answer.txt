@@ -1,0 +1,12 @@
+**Recommendation.** Change the batch submit callback to call `form.reset()` only when `result.ok` is true. This keeps a rejected location available for correction and clears an accepted batch for the next slip. The fix fits entirely in the batch callback. [editor.js, line 16](/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/ui-decision-raacis1g/editor.js:16)
+
+**Observed evidence.** Both forms use the same handler, which displays the adapter’s message and passes the result to the caller. The batch caller resets the form after every result. The individual caller takes no action. That difference locates the regression. [editor.js, lines 7–17](/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/ui-decision-raacis1g/editor.js:7)
+
+**Proposed check.** In each form, submit `Rack 5`, then correct it to `Rack 2` and submit again. Check the field and status after each save.
+
+| Submitted | Batch field | Individual field | Status on each form |
+|---|---|---|---|
+| `Rack 5` | `Rack 5` | `Rack 5` | Rack 5 is closed. Choose another rack. |
+| `Rack 2` | Empty | `Rack 2` | Slip saved. |
+
+I verified the caller behavior by source inspection. The table gives expected outcomes for the owner’s browser check.

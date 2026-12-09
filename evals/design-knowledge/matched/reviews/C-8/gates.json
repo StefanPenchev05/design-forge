@@ -1,0 +1,68 @@
+[
+  {
+    "command": [
+      "npm",
+      "ci",
+      "--strict-peer-deps",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "exit": 0,
+    "output": "\nadded 74 packages in 2s\n"
+  },
+  {
+    "command": [
+      "npm",
+      "ls",
+      "--depth=0"
+    ],
+    "exit": 0,
+    "output": "pilot-application@0.1.0 /private<consumer>\n├── @biomejs/biome@2.6.10\n├── @fontsource-variable/inter@5.3.1\n├── @playwright/test@1.65.2\n├── @radix-ui/react-dialog@1.3.4\n├── @tailwindcss/vite@4.3.5\n├── @types/node@22.20.7\n├── @types/react-dom@19.3.0\n├── @types/react@19.3.3\n├── @vitejs/plugin-react@6.3.1\n├── lucide-react@1.89.0\n├── react-dom@19.3.1\n├── react@19.3.1\n├── tailwindcss@4.3.5\n├── typescript@7.0.2\n└── vite@8.4.2\n\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "lint"
+    ],
+    "exit": 1,
+    "output": "\n> pilot-application@0.1.0 lint\n> biome lint src tests *.ts\n\nsrc/exhibition.css:37:1 lint/style/noDescendingSpecificity ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n  ! Descending specificity selector found. This selector specificity is (0, 0, 2)\n  \n    35 │ .wordmark i { font-weight: 400; }\n    36 │ nav { display: flex; flex-wrap: wrap; column-gap: clamp(.85rem, 2.8vw, 2.8rem); }\n  > 37 │ nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .85rem; font-weight: 550; text-decoration: none; }\n       │ ^^^^^\n    38 │ nav a:hover, nav a:focus-visible { text-decoration: underline; }\n    39 │ .opening { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: end; gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(2.4rem, 4vw, 4rem); }\n  \n  i This selector specificity is (0, 1, 1)\n  \n    26 │ body { border-top: 5px solid var(--ink); }\n    27 │ a { color: inherit; text-underline-offset: .27em; }\n  > 28 │ a:hover { color: var(--rust); }\n       │ ^^^^^^^\n    29 │ a:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }\n    30 │ .frame { width: min(91%, 80rem); margin-inline: auto; }\n  \n  i Descending specificity selector may not be applied. Consider rearranging the order of the selectors. See MDN web docs for more details.\n  \n\nsrc/exhibition.css:63:1 lint/style/noDescendingSpecificity ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n  ! Descending specificity selector found. This selector specificity is (0, 0, 2)\n  \n    61 │ figcaption { display: grid; grid-template-columns: auto 1fr; gap: .6rem 1.3rem; align-items: baseline; max-width: 28rem; margin: 1.3rem auto 0; }\n    62 │ figcaption strong { font: italic 400 1.55rem/1.2 var(--serif); white-space: nowrap; }\n  > 63 │ figcaption span { font-size: .85rem; line-height: 1.55; color: #c8d3cd; }\n       │ ^^^^^^^^^^^^^^^\n    64 │ .editorial-row { display: grid; grid-template-columns: 1fr 1.5fr; gap: clamp(2rem, 5vw, 5rem); border-top: 1px solid var(--ink); margin-top: clamp(3rem, 5vw, 5rem); padding-top: 1.65rem; }\n    65 │ .reading { max-width: 64ch; font-size: 1.04rem; line-height: 1.7; }\n  \n  i This selector specificity is (0, 1, 1)\n  \n    40 │ .label, dt, .record-id { font: 500 .74rem/1.5 var(--mono); letter-spacing: .095em; text-transform: uppercase; }\n    41 │ .catalogue { color: var(--rust); margin-bottom: 1rem; }\n  > 42 │ .catalogue span { margin-inline: .5em; }\n       │ ^^^^^^^^^^^^^^^\n    43 │ h1, h2, .finding { font-family: var(--serif); font-weight: 400; }\n    44 │ h1 { font-size: clamp(4.4rem, 7.6vw, 7.35rem); line-height: .96; letter-spacing: -.064em; }\n  \n  i Descending specificity selector may not be applied. Consider rearranging the order of the selectors. See MDN web docs for more details.\n  \n\nsrc/main.tsx:3:12 lint/style/noNonNullAssertion ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n  ! Forbidden non-null assertion.\n  \n    1 │ import { createRoot } from \"react-dom/client\";\n    2 │ import App from \"./App\";\n  > 3 │ createRoot(document.getElementById(\"root\")!).render(<App />);\n      │            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    4 │ \n  \n  i A non-null assertion tells TypeScript to ignore a possible null or undefined value. If the value is missing at runtime, the code fails with an error that the compiler could not catch.\n  \n  i Check that the value is defined before using it, for example with an if statement or optional chaining, instead of asserting it.\n  \n\nsrc/App.tsx:44:13 lint/a11y/useAriaPropsSupportedByRole ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n  × The ARIA attribute 'aria-label' is not supported by this element.\n  \n    42 │           <div className=\"introduction\">\n    43 │             <p>One arch, printed twice. Look at the feet of the arch to see which way the second impression moved.</p>\n  > 44 │             <div className=\"ink-key\" aria-label=\"Printing order\">\n       │             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    45 │               <span><i className=\"swatch blue\" />First ink · Blue</span>\n    46 │               <span><i className=\"swatch orange\" />Second ink · Orange</span>\n  \n  i Assistive technologies may ignore an ARIA attribute that the role of the element does not support, or report incorrect information to the user.\n  \n  i Remove the attribute, or use a role that supports it.\n  \n\nChecked 6 files in 15ms. No fixes applied.\nFound 1 error.\nFound 3 warnings.\nlint ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n  × Some errors were emitted while running checks.\n  \n\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "typecheck"
+    ],
+    "exit": 0,
+    "output": "\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "exit": 0,
+    "output": "\n> pilot-application@0.1.0 build\n> npm run typecheck && vite build\n\n\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\nvite v8.4.2 building client environment for production...\ntransforming...\n✓ 16 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                       0.48 kB │ gzip:  0.30 kB\ndist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2   48.25 kB\ndist/assets/index-BpnG8SMW.css                        5.13 kB │ gzip:  1.90 kB\ndist/assets/index-C-d5M9mR.js                       223.73 kB │ gzip: 69.99 kB\n\n✓ built in 81ms\n"
+  },
+  {
+    "command": [
+      "npm",
+      "test"
+    ],
+    "exit": 0,
+    "output": "\n> pilot-application@0.1.0 test\n> playwright test\n\n\nRunning 1 test using 1 worker\n\n  ✓  1 tests/shell.spec.ts:2:1 › the project mounts its primary content (348ms)\n\n  1 passed (1.2s)\n[WebServer] (node:24663) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)\n(node:24718) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+  },
+  {
+    "command": [
+      "node",
+      "<repository>/evals/integrated/reviewer.mjs",
+      "editorial",
+      "<consumer>",
+      "<repository>/evals/design-knowledge/matched/reviews/C-8"
+    ],
+    "exit": 0,
+    "output": ""
+  }
+]

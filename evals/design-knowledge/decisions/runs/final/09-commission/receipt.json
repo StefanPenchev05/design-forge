@@ -1,0 +1,68 @@
+{
+  "case": "09-commission",
+  "status": "completed",
+  "exit": 0,
+  "thread": "01a2587d-731a-7433-bc72-bb43e7bafc87",
+  "start_unix": 1796780946.0465589,
+  "seconds": 22.14,
+  "command": [
+    "codex",
+    "exec",
+    "--ignore-user-config",
+    "-m",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "-o",
+    "<result>/answer.txt",
+    "-"
+  ],
+  "source": {
+    "inspection.md": "2dad1bbf2c0932b7ac99a87ead9f7f8f3993c54fd79170010f0ef5bee8b4a7bc"
+  },
+  "installed_inventory_sha256": "9cc33a47db7337cbf5e62e716a83defbe3d80ef2f50ae0918e9cc96b9bac309f",
+  "unchanged": true,
+  "prompt_sha256": "3da5f2fff49940288e2d5f2930a69d41cf0608f11f5afb95eb92cdb13aad8329",
+  "answer_sha256": "20f9c1692cb0180227bde6b9541c7f8b5e43179567cac673046ae904686e9c4e",
+  "events_sha256": "fa387c1361708aeccb015ba73c150b295c4b9aa398ca25b3cab6bc750b7c2121",
+  "raw_stdout_bytes": 36161,
+  "raw_stdout_sha256": "228c463d4d166327490ce1a64a2c8c89c32dfc90f7335bf3a632370c5aef8bcb",
+  "stderr_bytes": 27293,
+  "stderr_sha256": "567d9d0fedcd11abe217679ae394b894e9bffcb8168153ba18ed2e584b36ec37",
+  "trace": {
+    "prompt_found": true,
+    "catalog": [
+      {
+        "name": "ui-architect",
+        "locator": "<consumer>/.agents/skills/ui-architect/SKILL.md",
+        "before_request": true
+      },
+      {
+        "name": "imagegen",
+        "locator": "~/.codex/skills/.system/imagegen/SKILL.md",
+        "before_request": true
+      }
+    ],
+    "skill_content_injections": [
+      {
+        "locator": "package/SKILL.md",
+        "sha256": "fba2c7bde0962d9dd38fb8e223a4264290cb2d79225b2f0aab283f709b12c08c"
+      }
+    ],
+    "turn": {
+      "cwd_matches": true,
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "sandbox": "read-only",
+      "approval": "on-request"
+    },
+    "tool_return_text_bytes": 31299,
+    "model_tool_calls": [
+      "exec",
+      "exec",
+      "exec"
+    ],
+    "child_count_observed": 0
+  }
+}

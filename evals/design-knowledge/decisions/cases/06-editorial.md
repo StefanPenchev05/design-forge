@@ -1,0 +1,3 @@
+# Two states of the same proof
+
+A printer's essay explains how a repair changed the counter of a lowercase “e”. Two already-cleared local plates show the before and after proofs, each with a separate photographer credit. Readers arrive from a fragment link to “After repair” or enter at the title. On narrow screens the current split hero crops the relevant letter out of both plates. A contributor wants the opening to imitate a poster wall with oversized type, stacked overlay credits and unpredictable reading order. Decide a hierarchy and responsive treatment that let a reader find and inspect the difference. Keep the essay, plates, credits, named fragments and existing typefaces. Text is fully readable when an image fails.

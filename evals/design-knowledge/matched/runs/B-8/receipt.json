@@ -1,0 +1,226 @@
+{
+  "case": "B",
+  "commit": "503f33fb8e0a8e21511d69f72710ff69bd3837da",
+  "skill_tree": "95aba50366519d49f84f56e695a3f6f2c06c82e3",
+  "effort": "medium",
+  "status": "completed",
+  "exit": 0,
+  "thread": "01a2587b-4f20-7272-9f7c-213a020218b8",
+  "started_unix": 1796780805.6759622,
+  "ended_unix": 1796780912.004626,
+  "seconds": 106.33,
+  "timeout_s": 600,
+  "command": [
+    "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+    "exec",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--enable",
+    "skip_host_skill_discovery",
+    "--disable",
+    "plugins",
+    "--disable",
+    "apps",
+    "--skip-git-repo-check",
+    "-m",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "--output-schema",
+    "<consumer>/delivery-schema.json",
+    "-o",
+    "<repository>/evals/design-knowledge/matched/runs/B-8/answer.json",
+    "-"
+  ],
+  "cli_version": "codex-cli 0.174.0-alpha.17",
+  "prompt_sha256": "9f80d18f5e224286c47c8c79caf829c644ed4530cb1263b53afe0ed86a1cbf77",
+  "schema_sha256": "7f58eb98f42f0e97d5f7e7fc2e14751a69aef48b9414d9777e133d5d81005c74",
+  "source_inputs": {
+    "biome.json": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4",
+    "index.html": "4f510e6a957d7d2c58511c72f7eee2eecc610295d37b9d980f2b89132a079f14",
+    "package-lock.json": "e32615665f8058922c7b21cd0314fd91c8323df8c2c09f230a658962c218d98a",
+    "package.json": "33b8a2417fe2713c0cd9e449fab617a336ccc3fdea2f70543b40a87a12313cf4",
+    "playwright.config.ts": "2b42c8de8a7d15fac70b8298f7de879f5e62c118e928fff74dc3b5cdfc1b3887",
+    "src/App.tsx": "f681788877e406519be6cde1d9b90abbdb87a12c76dbce9f871ee2adbfc03615",
+    "src/TitleField.tsx": "8293f173e1bebe07feedba0f284a560c960bc1fe47b8405a67f89f266b1357e7",
+    "src/desk.css": "6d761a7e967ce633ac8ccce4f9000fc245e6a7150bb4e6e454643c482bb8f95a",
+    "src/main.tsx": "eaa4ca56e8fd6054e611be2b8dc78c9a62787764dd31784214740b8e553b8f87",
+    "src/pins.ts": "ad37ad5c25d0bf1d7bed5fd21441723f8bddea06ee936d9ee7bfb7dea179d87c",
+    "tests/shell.spec.ts": "72629f8bb702fd63b46f650edca38a8e151ad6f3dc45aec4aeeee9c6273ec6a7",
+    "tsconfig.json": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021",
+    "vite.config.ts": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+  },
+  "events_sha256": "a484c4cede03030bc28338f2f793a092a60f91840d5233765e8a71879e208101",
+  "answer_sha256": "22d65d5f0ecb5c1321a95b5ebad5fd7839c3fd62ded4bb53405fb32a37635bed",
+  "tokens": {
+    "input_tokens": 133167,
+    "cached_input_tokens": 119296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2299,
+    "reasoning_output_tokens": 123
+  },
+  "trace": {
+    "response_usage": [
+      {
+        "input_tokens": 22140,
+        "cached_input_tokens": 21120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 92,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 22232
+      },
+      {
+        "input_tokens": 24625,
+        "cached_input_tokens": 22016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 71,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 24696
+      },
+      {
+        "input_tokens": 26644,
+        "cached_input_tokens": 21120,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 70,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 26714
+      },
+      {
+        "input_tokens": 28459,
+        "cached_input_tokens": 26624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 63,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 28522
+      },
+      {
+        "input_tokens": 31299,
+        "cached_input_tokens": 28416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2003,
+        "reasoning_output_tokens": 123,
+        "total_tokens": 33302
+      }
+    ],
+    "model_invocations_observed": 5,
+    "model_tool_output_bytes": 38482
+  },
+  "children": [],
+  "startup": {
+    "available": true,
+    "prompt_found": true,
+    "turn": {
+      "cwd": "<consumer>",
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "sandbox_policy": {
+        "type": "read-only"
+      },
+      "approval_policy": "on-request"
+    },
+    "cwd_matches": true,
+    "before_prompt_skill_or_maintainer": false,
+    "ambient_catalog_names_visible": true,
+    "session_usage": {
+      "input_tokens": 133167,
+      "cached_input_tokens": 119296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2299,
+      "reasoning_output_tokens": 123,
+      "total_tokens": 135466
+    },
+    "calls": [
+      {
+        "name": "exec",
+        "id": "call_b2ac6c66c529488d836b134bed0a5f59"
+      },
+      {
+        "name": "exec",
+        "id": "call_b5b78f1628f648fab4fbdec360e3bfd1"
+      },
+      {
+        "name": "exec",
+        "id": "call_5610a97013804f8a83604e02dff5ed09"
+      },
+      {
+        "name": "exec",
+        "id": "call_81a59ae3812440a79b5e824c58e0f526"
+      }
+    ],
+    "child_ids": []
+  },
+  "shell": [
+    {
+      "command": "/bin/zsh -lc 'cat guidance/SKILL.md'",
+      "exit": 0,
+      "output_bytes": 3446
+    },
+    {
+      "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!node_modules'\"' -g '\"'!.git'\"' \"",
+      "exit": 0,
+      "output_bytes": 6199
+    },
+    {
+      "command": "/bin/zsh -lc 'cat tests/shell.spec.ts package.json biome.json tsconfig.json delivery-schema.json'",
+      "exit": 0,
+      "output_bytes": 2182
+    },
+    {
+      "command": "/bin/zsh -lc 'cat src/*'",
+      "exit": 0,
+      "output_bytes": 3116
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n '\"'^#'\"' guidance/references/prompt-recipes.md\"",
+      "exit": 0,
+      "output_bytes": 304
+    },
+    {
+      "command": "/bin/zsh -lc 'ls -d node_modules'",
+      "exit": 0,
+      "output_bytes": 13
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '17,23p' guidance/references/prompt-recipes.md\"",
+      "exit": 0,
+      "output_bytes": 800
+    },
+    {
+      "command": "/bin/zsh -lc 'cat index.html guidance/references/visual-review.md'",
+      "exit": 0,
+      "output_bytes": 7776
+    },
+    {
+      "command": "/bin/zsh -lc 'cat src/App.tsx'",
+      "exit": 0,
+      "output_bytes": 1210
+    },
+    {
+      "command": "/bin/zsh -lc 'cat guidance/references/data-and-discovery.md guidance/references/design-contract.md'",
+      "exit": 0,
+      "output_bytes": 14856
+    }
+  ],
+  "shell_output_bytes": 39902,
+  "reference_mentions": [
+    "SKILL.md",
+    "references/prompt-recipes.md",
+    "references/prompt-recipes.md",
+    "references/visual-review.md",
+    "references/data-and-discovery.md",
+    "references/design-contract.md"
+  ],
+  "repeated_mentions": {
+    "references/prompt-recipes.md": 2
+  },
+  "render_repair_cycles": 0,
+  "stderr_bytes": 14150,
+  "diagnostics": [
+    "2026-12-09T01:46:46.089987Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path must not contain '..'",
+    "2026-12-09T01:46:46.090025Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path must not contain '..'",
+    "2026-12-09T01:46:46.108501Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path must not contain '..'",
+    "2026-12-09T01:46:46.108511Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path must not contain '..'",
+    "2026-12-09T01:46:46.108540Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path must not contain '..'"
+  ]
+}

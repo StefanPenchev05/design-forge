@@ -1,0 +1,5 @@
+# Reframe the repair diary
+
+The creative lead requests a redesign direction, with a critical review of a prior reference memo. The existing route /visits/next is bookmarked by repair volunteers. Each morning a volunteer must locate today's first address, see an access note and tell a colleague if the visit cannot proceed. Scheduling and the service API stay fixed. Visits blocked by a locked gate keep the original appointment until a coordinator changes it. The mobile app sometimes loses signal. Preserve the route, the cooperative's cobalt wordmark and its “Telephone the coordinator” action. The existing page starts with a 5-line history and a photograph. The first appointment begins below it.
+
+The creative team's memo proposes a cinematic slideshow because a walk-tour brochure's art direction is memorable. The original, abbreviated reference materials are brochure.txt and dispatch.txt in this workspace. The owner can fund one implementation. Compare two plausible directions, choose one and state the decisive uncertainty the first prototype should test. Use the supplied sources only.

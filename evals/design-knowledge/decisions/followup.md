@@ -1,0 +1,5 @@
+# Final routing follow-up
+
+After the first five leads each received the entry automatically, then reread it and listed bundled fixtures, the maintainers revised the entry to use already supplied contents and to search application source separately. The snapshot also adjusted one systems reference. Repeat the entire registered five-case subset once in fresh consumer repositories at a780e9e4c6c0124eae3f38e36a45052e7adb1c88. Keep the original pilot, script, ten input packets, prompt, model, effort, turn limits and rubric. The original registration governs the initial pilot. This additional follow-up was prompted by that pilot's overhead.
+
+Compare successful explicit reads of the already injected SKILL.md, broad application file listings that also enumerate the installed skill, shell commands, returned tool text, session token counters and rubric outcomes by case. Record targeted skill listings separately. Keep every first response from the revised snapshot. This is one observation per case and revision in a fixed order. The effect of wording, stochastic model behavior, host caching and the minor systems reference edit cannot be separated.

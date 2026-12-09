@@ -1,0 +1,33 @@
+[
+  {
+    "command": [
+      "npm",
+      "ci",
+      "--strict-peer-deps",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "exit": 0,
+    "output": "\nadded 74 packages in 2s\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "exit": 0,
+    "output": "\n> pilot-application@0.1.0 build\n> npm run typecheck && vite build\n\n\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\nvite v8.4.2 building client environment for production...\ntransforming...\n✓ 19 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   0.36 kB │ gzip:  0.26 kB\ndist/assets/index-kLqulQRL.css    1.42 kB │ gzip:  0.67 kB\ndist/assets/index-B9zdxWw-.js   222.39 kB │ gzip: 69.63 kB\n\n✓ built in 71ms\n"
+  },
+  {
+    "command": [
+      "node",
+      "<repository>/evals/design-knowledge/matched/observe.mjs",
+      "B",
+      "<consumer>",
+      "<repository>/evals/design-knowledge/matched/supplemental/B-8"
+    ],
+    "exit": 0,
+    "output": ""
+  }
+]

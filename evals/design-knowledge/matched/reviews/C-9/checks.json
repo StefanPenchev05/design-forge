@@ -1,0 +1,1103 @@
+{
+  "kind": "editorial",
+  "widths": [
+    {
+      "width": 320,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 16,
+            "y": 16.09375,
+            "width": 145.625,
+            "height": 40.703125
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 16,
+            "y": 15.515625,
+            "width": 288,
+            "height": 40.703125
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 16,
+            "y": 156.9375,
+            "width": 288,
+            "height": 40.703125
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                161,
+                72,
+                39
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 5.59387147443228,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Compare the corners at the foot of each arch. What do you see as you trace the straight si",
+              "fg": [
+                87,
+                91,
+                86
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 6.396450022773456,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the left foot of Proof B. The wider blue strip shows where the orange has pulled ",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a sheet with four corner crosses. The smaller orange arch sits centrally on the blue one, leaving an even blue edge along both outer sides.",
+              "width": 360,
+              "caption": "A\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The same blue arch and four corner crosses. A broad strip of blue is exposed at the left foot, while the orange foot projects beyond the blue at the right.",
+              "width": 360,
+              "caption": "B\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "The orange moved right.",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                161,
+                72,
+                39
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 5.59387147443228,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Compare the corners at the foot of each arch. What do you see as you trace the straight si",
+              "fg": [
+                87,
+                91,
+                86
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 6.396450022773456,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the left foot of Proof B. The wider blue strip shows where the orange has pulled ",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a sheet with four corner crosses. The smaller orange arch sits centrally on the blue one, leaving an even blue edge along both outer sides.",
+              "width": 360,
+              "caption": "A\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The same blue arch and four corner crosses. A broad strip of blue is exposed at the left foot, while the orange foot projects beyond the blue at the right.",
+              "width": 360,
+              "caption": "B\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "The orange moved right.",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(24, 80, 108)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nBlue went down first, then orange. Two pulls of the same arch show how a slip in the second colour leaves a clue at the edge.\n\n1st · Blue\n2nd · Orange\nTwo pulls\n\nCompare the corners at the foot of each arch. What do you see as you trace the straight sides?\n\nA\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch.\n\nB\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge.\n\nBoth diagrams are reconstructions for this exhibition.\n\nRead the edge\nThe orange moved right.\n\nStart at the left foot of Proof B. The wider blue strip shows where the orange has pulled away. Trace the right side and the orange sticks out. Together, those edges tell you which way the second impression moved.\n\nA single curved edge can hide the shift. The paper stays in place in both diagrams, so you can use the matching corners to compare the two pulls.\n\nThe ledger entry for WP-17 gives the distance as 3 mm to the right. Which press adjustment caused the shift remains unknown.\n\nObject record\n\nWP-17\n\nOBJECT\nTwo-colour proof on uncoated stock\nDIMENSIONS\n180 × 240 mm\nINK ORDER\nBlue arch, followed by orange arch\nSOURCE\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and its source credit are fictional.\n\nWest Pier Print Room\nReturn to the proofs\n↑",
+      "reducedMotion": []
+    },
+    {
+      "width": 768,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 38.40625,
+            "y": 15.734375,
+            "width": 145.625,
+            "height": 40.703125
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 38.40625,
+            "y": 16.484375,
+            "width": 691.1875,
+            "height": 40.703125
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 38.40625,
+            "y": 413.140625,
+            "width": 691.1875,
+            "height": 40.703125
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                161,
+                72,
+                39
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 5.59387147443228,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Compare the corners at the foot of each arch. What do you see as you trace the straight si",
+              "fg": [
+                87,
+                91,
+                86
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 6.396450022773456,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the left foot of Proof B. The wider blue strip shows where the orange has pulled ",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a sheet with four corner crosses. The smaller orange arch sits centrally on the blue one, leaving an even blue edge along both outer sides.",
+              "width": 360,
+              "caption": "A\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The same blue arch and four corner crosses. A broad strip of blue is exposed at the left foot, while the orange foot projects beyond the blue at the right.",
+              "width": 360,
+              "caption": "B\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "The orange moved right.",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                161,
+                72,
+                39
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 5.59387147443228,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Compare the corners at the foot of each arch. What do you see as you trace the straight si",
+              "fg": [
+                87,
+                91,
+                86
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 6.396450022773456,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the left foot of Proof B. The wider blue strip shows where the orange has pulled ",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a sheet with four corner crosses. The smaller orange arch sits centrally on the blue one, leaving an even blue edge along both outer sides.",
+              "width": 360,
+              "caption": "A\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The same blue arch and four corner crosses. A broad strip of blue is exposed at the left foot, while the orange foot projects beyond the blue at the right.",
+              "width": 360,
+              "caption": "B\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "The orange moved right.",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(24, 80, 108)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nBlue went down first, then orange. Two pulls of the same arch show how a slip in the second colour leaves a clue at the edge.\n\n1st · Blue\n2nd · Orange\nTwo pulls\n\nCompare the corners at the foot of each arch. What do you see as you trace the straight sides?\n\nA\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch.\n\nB\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge.\n\nBoth diagrams are reconstructions for this exhibition.\n\nRead the edge\nThe orange moved right.\n\nStart at the left foot of Proof B. The wider blue strip shows where the orange has pulled away. Trace the right side and the orange sticks out. Together, those edges tell you which way the second impression moved.\n\nA single curved edge can hide the shift. The paper stays in place in both diagrams, so you can use the matching corners to compare the two pulls.\n\nThe ledger entry for WP-17 gives the distance as 3 mm to the right. Which press adjustment caused the shift remains unknown.\n\nObject record\n\nWP-17\n\nOBJECT\nTwo-colour proof on uncoated stock\nDIMENSIONS\n180 × 240 mm\nINK ORDER\nBlue arch, followed by orange arch\nSOURCE\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and its source credit are fictional.\n\nWest Pier Print Room\nReturn to the proofs\n↑",
+      "reducedMotion": []
+    },
+    {
+      "width": 1440,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 64.796875,
+            "y": 16.03125,
+            "width": 212.96875,
+            "height": 59.515625
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 64.796875,
+            "y": 75.65625,
+            "width": 515.984375,
+            "height": 273.203125
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 64.796875,
+            "y": 498.609375,
+            "width": 515.984375,
+            "height": 59.515625
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                161,
+                72,
+                39
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 5.59387147443228,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Compare the corners at the foot of each arch. What do you see as you trace the straight si",
+              "fg": [
+                87,
+                91,
+                86
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 6.396450022773456,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the left foot of Proof B. The wider blue strip shows where the orange has pulled ",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a sheet with four corner crosses. The smaller orange arch sits centrally on the blue one, leaving an even blue edge along both outer sides.",
+              "width": 360,
+              "caption": "A\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The same blue arch and four corner crosses. A broad strip of blue is exposed at the left foot, while the orange foot projects beyond the blue at the right.",
+              "width": 360,
+              "caption": "B\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "The orange moved right.",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                34,
+                42,
+                41
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 13.568831463489609,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                161,
+                72,
+                39
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 5.59387147443228,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Compare the corners at the foot of each arch. What do you see as you trace the straight si",
+              "fg": [
+                87,
+                91,
+                86
+              ],
+              "bg": [
+                248,
+                246,
+                239
+              ],
+              "ratio": 6.396450022773456,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the left foot of Proof B. The wider blue strip shows where the orange has pulled ",
+              "fg": [
+                248,
+                246,
+                239
+              ],
+              "bg": [
+                30,
+                54,
+                62
+              ],
+              "ratio": 11.752382718732411,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a sheet with four corner crosses. The smaller orange arch sits centrally on the blue one, leaving an even blue edge along both outer sides.",
+              "width": 360,
+              "caption": "A\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "The same blue arch and four corner crosses. A broad strip of blue is exposed at the left foot, while the orange foot projects beyond the blue at the right.",
+              "width": 360,
+              "caption": "B\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "The orange moved right.",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(24, 80, 108)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nBlue went down first, then orange. Two pulls of the same arch show how a slip in the second colour leaves a clue at the edge.\n\n1st · Blue\n2nd · Orange\nTwo pulls\n\nCompare the corners at the foot of each arch. What do you see as you trace the straight sides?\n\nA\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch.\n\nB\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge.\n\nBoth diagrams are reconstructions for this exhibition.\n\nRead the edge\nThe orange moved right.\n\nStart at the left foot of Proof B. The wider blue strip shows where the orange has pulled away. Trace the right side and the orange sticks out. Together, those edges tell you which way the second impression moved.\n\nA single curved edge can hide the shift. The paper stays in place in both diagrams, so you can use the matching corners to compare the two pulls.\n\nThe ledger entry for WP-17 gives the distance as 3 mm to the right. Which press adjustment caused the shift remains unknown.\n\nObject record\n\nWP-17\n\nOBJECT\nTwo-colour proof on uncoated stock\nDIMENSIONS\n180 × 240 mm\nINK ORDER\nBlue arch, followed by orange arch\nSOURCE\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and its source credit are fictional.\n\nWest Pier Print Room\nReturn to the proofs\n↑",
+      "reducedMotion": []
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-CNirqMhg.css",
+      "bytes": 8274,
+      "gzip": 2670
+    },
+    {
+      "name": "index-Fr67uSwN.js",
+      "bytes": 224388,
+      "gzip": 69388
+    },
+    {
+      "name": "inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "bytes": 25960,
+      "gzip": 25988
+    },
+    {
+      "name": "inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "bytes": 18748,
+      "gzip": 18776
+    },
+    {
+      "name": "inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "bytes": 11232,
+      "gzip": 11236
+    },
+    {
+      "name": "inter-greek-wght-normal-CkhJZR-_.woff2",
+      "bytes": 18996,
+      "gzip": 19024
+    },
+    {
+      "name": "inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "bytes": 85068,
+      "gzip": 85116
+    },
+    {
+      "name": "inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "bytes": 48256,
+      "gzip": 48254
+    },
+    {
+      "name": "inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "bytes": 10252,
+      "gzip": 10275
+    }
+  ],
+  "browser": "159.0.8154.6"
+}

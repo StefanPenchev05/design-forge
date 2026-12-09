@@ -1,0 +1,9 @@
+**Use a comparison table at the 1280 px desk and a single-slip view on the 360 px handset.** Borrow the catalogue’s focus on one item for the stacks. At opening, its full-height panels would separate the rows the clerk compares across 60 slips. Its delayed identifier would also hide the simplest way to distinguish the two slips titled “City atlas.” [Inspection brief](./inspection.md)
+
+On the desk, show the transfer ID beside the title and align call number, destination and pickup-by time under shared headers. Give each row its own keyboard-accessible **Mark ready** action. On the handset, show those same labelled values above the action and return focus to the same slip when the colleague goes back. Preserve the existing type and state colours. On both layouts, show **Blocked — missing custody authorization** on the affected slip and disable its action.
+
+**Keep selection and focus tied to the transfer ID through a refresh.** Submit that ID with the revision the clerk reviewed. If the service rejects it as stale, show the refreshed slip and require a fresh decision before retrying.
+
+**Acceptance check.** Using only the keyboard, target R-219 (Annex, 10:15) beside R-104 (Map Room, 09:30), then refresh so their positions swap. Verify focus follows R-219, the request carries its ID and reviewed revision, and a stale rejection leaves both slips unmarked. At 360 px, repeat the identification and back-navigation check, then confirm the blocked slip explains why it cannot be marked ready.
+
+Only the written brief was available for inspection. The catalogue artwork and a runnable worklist were unavailable, so the layout and acceptance check remain proposals.

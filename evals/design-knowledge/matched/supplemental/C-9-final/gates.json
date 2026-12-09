@@ -1,0 +1,33 @@
+[
+  {
+    "command": [
+      "npm",
+      "ci",
+      "--strict-peer-deps",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "exit": 0,
+    "output": "\nadded 74 packages in 3s\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "exit": 0,
+    "output": "\n> pilot-application@0.1.0 build\n> npm run typecheck && vite build\n\n\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\nvite v8.4.2 building client environment for production...\ntransforming...\n✓ 17 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                              0.48 kB │ gzip:  0.30 kB\ndist/assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2     10.25 kB\ndist/assets/inter-greek-ext-wght-normal-DlzME5K_.woff2      11.23 kB\ndist/assets/inter-cyrillic-wght-normal-DqGufNeO.woff2       18.74 kB\ndist/assets/inter-greek-wght-normal-CkhJZR-_.woff2          18.99 kB\ndist/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2   25.96 kB\ndist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2          48.25 kB\ndist/assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2      85.06 kB\ndist/assets/index-C1WHkwu4.css                               8.38 kB │ gzip:  2.81 kB\ndist/assets/index-CD8V8fYS.js                              224.59 kB │ gzip: 70.15 kB\n\n✓ built in 78ms\n"
+  },
+  {
+    "command": [
+      "node",
+      "<repository>/evals/design-knowledge/matched/observe.mjs",
+      "C",
+      "<consumer>",
+      "<repository>/evals/design-knowledge/matched/supplemental/C-9-final"
+    ],
+    "exit": 0,
+    "output": ""
+  }
+]

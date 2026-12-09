@@ -37,6 +37,20 @@ In repeat projects, an optional `.ui-architect/context.md` can record design tok
 
 For a new foundation, a substantial missing behavior or a requested migration, compare only compatible strategies. For an installed component API, go to its implementation profile. Choose typography, imagery, density and navigation from the product brief. [Library selection](skills/ui-architect/references/library-selection.md) · [Library profiles](skills/ui-architect/references/libraries/README.md) · [Visual direction](skills/ui-architect/references/direction-and-assets.md)
 
+## Use professional design knowledge where it changes a decision
+
+A dense dispatch queue and a public claim form ask different things of their users. A dispatcher may need owner, severity and age visible together to compare faults. An applicant recovering from an upload failure needs to know which document arrived, what to correct and how to resume. The lead can open one relevant section on Apple’s design principles, Material, Fluent, Carbon, GOV.UK, HCI, design methods or Nielsen’s heuristics. The index distinguishes experimental findings, professional precedents, expert advice and applicable web requirements. [Design knowledge index](skills/ui-architect/references/design-knowledge/README.md)
+
+In Preserve, follow a settled correction directly to its caller. In Default, consult a principle for a specific unresolved decision. In Explore, the researcher can bring the director a source, its task and a limit on transferring it. The director can reopen the evidence, reject an analogy or weigh competing principles. Only the choice that affects the product, its trade-off and a way to check it enter the design contract. [Research guidance](skills/ui-architect/references/design-research.md) · [Director prompts](skills/ui-architect/references/designer-prompts.md)
+
+| Example invocation | What to expect |
+| --- | --- |
+| Use $ui-architect to review a rejected delivery-date change. Can the customer get back to the original slot with the basket intact? | A finding tied to the failed operation, its observed state, probable impact and a recovery check. |
+| Use $ui-architect to compare two layouts for the night dispatch desk. Keep fault IDs, custody and age available for keyboard comparison. | A decision about which facts must stay visible and which can wait, grounded in the operator’s task. |
+| Use $ui-architect to prepare a picture-desk brief for the attached article. Use our installed imagegen guidance for the two crop sizes. Deliver the brief only. | A bounded asset handoff. The article, chosen direction and implementation stay with their existing owners. |
+
+Optional specialist work needs an installed, trusted capability and appropriate access to the requested input. On the evaluated host, the browser specialist exercised a real error and recovery, imagegen contributed to a prompt-only commission, and Figma exposed inspection tools but had no supplied design file. A missing specialist leaves the native workflow available. [External skill routing](skills/ui-architect/references/design-knowledge/external-skills.md) · [Capabilities, provenance and terms](evals/design-knowledge/interop/README.md)
+
 ## Choose React architecture from the task
 
 For a new React app or a workflow crossing features, trace one user action through its route, state owner, service or storage boundary and resulting feedback. Follow the existing project's structure. For a new multi-feature app, start with features and add a domain rule or adapter when the workflow earns it. The lead records this choice in the shared design contract. The [architecture references](skills/ui-architect/references/architecture/README.md) cover module structure, DDD, client and server state, Redux Toolkit, forms, tests and runtime cost.
@@ -102,6 +116,8 @@ The 12 Chromium tests cover booking announcements, focus, dialogs, totals, loadi
 The [firing journal fixture](skills/ui-architect/assets/fixtures/firing-journal/README.md) combines sortable records with a signed temperature trace and exact readings. Its isolated npm project includes the installation, build and browser checks.
 
 ## Reproduce the evaluations
+
+The Part 9 release review includes ten design briefs, two five-case decision trials in freshly installed applications, matched first deliveries against the **final** Part 8 package, and standalone package regressions. In the five final discovery trials, the CLI loaded the full skill and every lead skipped the redundant entry read seen in the initial trials. The final caller repair used 0.4% more input, the stock screen 24.3% less, and the creative exhibition 32.6% less including both designer agents. All three exhibition deliveries built and failed the same ARIA lint rule. Each task has one observation per revision. Human preference remains unmeasured. [Part 9 evidence and replay](evals/design-knowledge/README.md) · [Matched results and screenshots](evals/design-knowledge/matched/results.md)
 
 The Part 8 pilot measured token use and quality on matched tasks. The first routing revision used 29.1% less input on the caller fix. After tightening source-only verification, the final revision used 27.3% less input on the saved-data migration and 46.8% more on the stock screen than Part 7. Both final deliveries passed their build, lint and three-width browser checks. The creative comparison used 2.9% more input when both designer agents were counted. Each condition has one observation. Billing and human visual preference remain unknown. [Measured results and screenshots](evals/efficiency/results.md) · [Frozen snapshots and replay](evals/efficiency/README.md)
 

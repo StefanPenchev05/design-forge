@@ -1,0 +1,3 @@
+# A shared allotment box
+
+A gardener can change next week's box collection until noon Tuesday. On their phone they choose Wednesday, 16:00, and type “Use the lower gate”. The Thursday collection stays confirmed until the service accepts their change. There is one Wednesday space left. During submission the connection may fail before or after the write. A subsequent read can recover the authoritative booking. The existing screen immediately changes “Next collection”, clears the note and shows a retry toast for three seconds when the write times out. The owner asks how the flow should give the gardener control of what happens next, including leaving without changing the box. Existing native form controls and account navigation are fixed.

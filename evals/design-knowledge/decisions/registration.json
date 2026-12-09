@@ -1,0 +1,21 @@
+{
+  "inputs_sha256": {
+    "cases/01-caller.md": "944616532c2e6f2aa92b7d66c8ae2c015f53722554813948b4dd46f2084fd472",
+    "cases/02-recovery.md": "20f291bce87dc98eb6cf1c3feec8f1cef01d46b389e554992c7eafce32bffc43",
+    "cases/03-operations.md": "83fd69647c4ab5330930e6f6c7420a209226a9e71e16049374b9ed153461f2e5",
+    "cases/04-service.md": "9607146e821e7206895f538f603b4cf8fcfd30735e04a08bde2a298370310cd3",
+    "cases/05-target.md": "7b9ce4dd61178a9fe5e8bb06016164e0e35b933857d9d93811d7f6fb8649d6c8",
+    "cases/06-editorial.md": "6d0f277425b45b08164728b839af6670367de18cf72b80f4f18c5db569d10754",
+    "cases/07-redesign.md": "35737cba1eb7a8c11769464d2c811a6a990934867868005924212256bb57b773",
+    "cases/08-consent.md": "b7d24087dffe0839bf3c3809123b89ddf93ac0c4e751bee945399ea256ad0da7",
+    "cases/09-commission.md": "2dad1bbf2c0932b7ac99a87ead9f7f8f3993c54fd79170010f0ef5bee8b4a7bc",
+    "cases/10-foundation.md": "3ce4333584f59c1b001026365eb20ba2166c7ee6e7bb80c028d89b7d25b8bf8a",
+    "common.txt": "3da5f2fff49940288e2d5f2930a69d41cf0608f11f5afb95eb92cdb13aad8329",
+    "consumer/editor.js": "1d4d38e8da9f479aad7b7a0f9805714c33de59101c667b89cef58fc5d6951c84",
+    "consumer/index.html": "b8681ea302f47734b40693e81a243d6296f86be8b790ad0fad7a7a5611559377",
+    "materials/07-redesign/brochure.txt": "e5911797ce7309dbbd961805c00308a66cadf85e08f7fe184934733e5527479b",
+    "materials/07-redesign/dispatch.txt": "8a17ed5fc9caa457044e7a9226aac94689e838e71a15806e229931affca6c652",
+    "protocol.json": "a5e9fb62e447402c4c9c02957615cd66a39803a42ca887bdee0e032ee50b3e70",
+    "rubric.md": "2ea5bc9416675c17b9ab6313a1de041f07b826d12b12a1fff68af4af350211aa"
+  }
+}

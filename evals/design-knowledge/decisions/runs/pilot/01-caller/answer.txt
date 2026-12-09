@@ -1,0 +1,7 @@
+**Recommendation.** In the batch submit callback, call `form.reset()` only when `result.ok` is true. This lets the assistant correct a rejected location and gives them a blank slip after a successful batch save. [Batch callback](/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/ui-decision-ckpa5i0q/editor.js:16)
+
+**Evidence.** Both forms use the same handler, which displays the save message and passes the result to the caller. The batch callback resets on every result. The individual pot callback does nothing. That difference locates the regression in the batch callback. [Shared handler and callers](/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/ui-decision-ckpa5i0q/editor.js:7)
+
+**Proposed check.** Submit `Rack 5` in each form. Both should display “Rack 5 is closed. Choose another rack.” and keep `Rack 5` visible for correction. Change each value to `Rack 2` and submit again. Both should display “Slip saved.” The batch field should clear, and the individual pot field should retain `Rack 2`.
+
+Source inspection established the cause. The browser check remains unrun.

@@ -1,0 +1,166 @@
+{
+  "pilot": {
+    "by_case": {
+      "01-caller": {
+        "input": 78430,
+        "cached_input": 64512,
+        "output": 411,
+        "reported_reasoning": 0,
+        "catalog_entries_for_consumer": 1,
+        "leads_with_injected_entry": 1,
+        "whole_entry_reads_returned_as_one_file": 1,
+        "shell_commands": 5,
+        "tool_calls": 2,
+        "tool_text_bytes": 15503,
+        "elapsed_seconds": 17.31
+      },
+      "03-operations": {
+        "input": 83031,
+        "cached_input": 64640,
+        "output": 551,
+        "reported_reasoning": 0,
+        "catalog_entries_for_consumer": 1,
+        "leads_with_injected_entry": 1,
+        "whole_entry_reads_returned_as_one_file": 1,
+        "shell_commands": 8,
+        "tool_calls": 2,
+        "tool_text_bytes": 38844,
+        "elapsed_seconds": 19.39
+      },
+      "07-redesign": {
+        "input": 84094,
+        "cached_input": 64384,
+        "output": 543,
+        "reported_reasoning": 0,
+        "catalog_entries_for_consumer": 1,
+        "leads_with_injected_entry": 1,
+        "whole_entry_reads_returned_as_one_file": 1,
+        "shell_commands": 11,
+        "tool_calls": 2,
+        "tool_text_bytes": 46182,
+        "elapsed_seconds": 18.43
+      },
+      "09-commission": {
+        "input": 118716,
+        "cached_input": 97792,
+        "output": 641,
+        "reported_reasoning": 0,
+        "catalog_entries_for_consumer": 1,
+        "leads_with_injected_entry": 1,
+        "whole_entry_reads_returned_as_one_file": 1,
+        "shell_commands": 6,
+        "tool_calls": 3,
+        "tool_text_bytes": 47497,
+        "elapsed_seconds": 23.3
+      },
+      "10-foundation": {
+        "input": 126108,
+        "cached_input": 101632,
+        "output": 751,
+        "reported_reasoning": 0,
+        "catalog_entries_for_consumer": 1,
+        "leads_with_injected_entry": 1,
+        "whole_entry_reads_returned_as_one_file": 1,
+        "shell_commands": 9,
+        "tool_calls": 3,
+        "tool_text_bytes": 59390,
+        "elapsed_seconds": 22.48
+      }
+    },
+    "totals": {
+      "input": 490379,
+      "cached_input": 392960,
+      "output": 2897,
+      "reported_reasoning": 0,
+      "catalog_entries_for_consumer": 5,
+      "leads_with_injected_entry": 5,
+      "whole_entry_reads_returned_as_one_file": 5,
+      "shell_commands": 39,
+      "tool_calls": 12,
+      "tool_text_bytes": 207416,
+      "elapsed_seconds": 100.91
+    }
+  },
+  "final": {
+    "by_case": {
+      "01-caller": {
+        "input": 72644,
+        "cached_input": 61696,
+        "output": 467,
+        "reported_reasoning": 0,
+        "catalog_entries_for_consumer": 1,
+        "leads_with_injected_entry": 1,
+        "whole_entry_reads_returned_as_one_file": 0,
+        "shell_commands": 4,
+        "tool_calls": 2,
+        "tool_text_bytes": 2689,
+        "elapsed_seconds": 17.0
+      },
+      "03-operations": {
+        "input": 101603,
+        "cached_input": 88064,
+        "output": 526,
+        "reported_reasoning": 0,
+        "catalog_entries_for_consumer": 1,
+        "leads_with_injected_entry": 1,
+        "whole_entry_reads_returned_as_one_file": 0,
+        "shell_commands": 3,
+        "tool_calls": 3,
+        "tool_text_bytes": 16972,
+        "elapsed_seconds": 19.69
+      },
+      "07-redesign": {
+        "input": 76688,
+        "cached_input": 61824,
+        "output": 527,
+        "reported_reasoning": 0,
+        "catalog_entries_for_consumer": 1,
+        "leads_with_injected_entry": 1,
+        "whole_entry_reads_returned_as_one_file": 0,
+        "shell_commands": 5,
+        "tool_calls": 2,
+        "tool_text_bytes": 24525,
+        "elapsed_seconds": 16.26
+      },
+      "09-commission": {
+        "input": 108375,
+        "cached_input": 90880,
+        "output": 622,
+        "reported_reasoning": 0,
+        "catalog_entries_for_consumer": 1,
+        "leads_with_injected_entry": 1,
+        "whole_entry_reads_returned_as_one_file": 0,
+        "shell_commands": 6,
+        "tool_calls": 3,
+        "tool_text_bytes": 31299,
+        "elapsed_seconds": 22.14
+      },
+      "10-foundation": {
+        "input": 115104,
+        "cached_input": 93952,
+        "output": 650,
+        "reported_reasoning": 0,
+        "catalog_entries_for_consumer": 1,
+        "leads_with_injected_entry": 1,
+        "whole_entry_reads_returned_as_one_file": 0,
+        "shell_commands": 9,
+        "tool_calls": 3,
+        "tool_text_bytes": 43168,
+        "elapsed_seconds": 20.03
+      }
+    },
+    "totals": {
+      "input": 474414,
+      "cached_input": 396416,
+      "output": 2792,
+      "reported_reasoning": 0,
+      "catalog_entries_for_consumer": 5,
+      "leads_with_injected_entry": 5,
+      "whole_entry_reads_returned_as_one_file": 0,
+      "shell_commands": 27,
+      "tool_calls": 13,
+      "tool_text_bytes": 118653,
+      "elapsed_seconds": 95.12
+    }
+  }
+}
