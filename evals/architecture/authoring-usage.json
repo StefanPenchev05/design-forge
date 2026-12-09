@@ -1,0 +1,56 @@
+{
+  "fixture author": {
+    "available": true,
+    "thread": "01a2584f-f3c4-7cf1-a649-4b6c8a85d6cb",
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "completed": true,
+    "elapsed_ms": 522086,
+    "reported_session_usage": {
+      "input_tokens": 5460138,
+      "cached_input_tokens": 5414272,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 20488,
+      "reasoning_output_tokens": 2176,
+      "total_tokens": 5480626
+    },
+    "own_turn_tool_calls": 25,
+    "own_turn_tool_output_text_bytes": 37363
+  },
+  "decision evaluation coordinator": {
+    "available": true,
+    "thread": "01a25850-0886-7942-a478-6b279a0ab2f1",
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "completed": true,
+    "elapsed_ms": 623411,
+    "reported_session_usage": {
+      "input_tokens": 7607865,
+      "cached_input_tokens": 7561728,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 17830,
+      "reasoning_output_tokens": 3153,
+      "total_tokens": 7625695
+    },
+    "own_turn_tool_calls": 37,
+    "own_turn_tool_output_text_bytes": 79601
+  },
+  "recruitment repeat coordinator": {
+    "available": true,
+    "thread": "01a25850-1f2a-7a91-a11a-583f221a67a0",
+    "model": "gpt-6.2-astra",
+    "effort": "xhigh",
+    "completed": true,
+    "elapsed_ms": 815588,
+    "reported_session_usage": {
+      "input_tokens": 10984252,
+      "cached_input_tokens": 10925952,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 21252,
+      "reasoning_output_tokens": 3620,
+      "total_tokens": 11005504
+    },
+    "own_turn_tool_calls": 53,
+    "own_turn_tool_output_text_bytes": 84737
+  }
+}

@@ -29,6 +29,12 @@ Open Codex in the target repository and invoke the skill. For a standing project
 
 **Use a recipe within the discovery mode.** Preserve, Default and Explore determine how much discovery the task needs. The recipe identifies the relevant design guidance, expected deliverable and exit checks. A developer can request a scoped field correction, an editorial reading experience, a reference-led redesign or a critique without running the full workflow. For substantial work, the lead carries the selected concept and capability requirements into technical selection, then records the foundation and verification targets in the same design contract. [Prompt recipes](skills/ui-architect/references/prompt-recipes.md) · [Shared handoff](skills/ui-architect/references/design-contract.md#shared-handoff-for-substantial-work)
 
+## Choose React architecture from the task
+
+For a new React app or a workflow crossing features, trace one user action through its route, state owner, service or storage boundary and resulting feedback. Follow the existing project's structure. For a new multi-feature app, start with features and add a domain rule or adapter when the workflow earns it. The lead records this choice in the shared design contract. The [architecture references](skills/ui-architect/references/architecture/README.md) cover module structure, DDD, client and server state, Redux Toolkit, forms, tests and runtime cost.
+
+The [East Yard dispatch fixture](skills/ui-architect/assets/fixtures/service-dispatch/README.md) assigns selected maintenance orders to a crew. The Redux slice owns the worklist IDs, RTK Query owns the board, and the same pure rule checks a proposed run in the screen and at the local service. Its README includes clean installation, lint, import boundaries, tests, production build and keyboard verification.
+
 ## Explore a direction with a designer team
 
 For a new product, an ambiguous brief or a requested creative redesign, the skill asks only questions whose answers would materially change the result. It explores two or three directions that differ in structure, hierarchy or interaction as well as visual character. Small, well-specified corrections stay proportionate. [Creative discovery and developer questions](skills/ui-architect/references/creative-discovery.md)
@@ -88,6 +94,8 @@ The 12 Chromium tests cover booking announcements, focus, dialogs, totals, loadi
 The [firing journal fixture](skills/ui-architect/assets/fixtures/firing-journal/README.md) combines sortable records with a signed temperature trace and exact readings. Its isolated npm project includes the installation, build and browser checks.
 
 ## Reproduce the evaluations
+
+The [Part 7 architecture evaluation](evals/architecture/README.md) records the frozen skill, independent decisions, matched recruitment repeat and route-loading measurements.
 
 The [integrated Part 6 pilot](evals/integrated/README.md) compares eight first deliveries against frozen recruitment and print-exhibition briefs. Open the [anonymous gallery](evals/integrated/gallery/index.html) before reading the results for a blind review.
 

@@ -1,0 +1,194 @@
+{
+  "case": "07-live",
+  "commit": "ff68355f2125ee103bd50fda424d78fdf0be5a6b",
+  "skill_tree": "d7c7fd0f1fbc83d5915d5a84ddb37a960bfef58a",
+  "skill_files": 124,
+  "skill_inventory_sha256": "76864aa0bfbf8014e23022ea619a4538f00d649bfd7d305d074c6319159e0c3e",
+  "package_unchanged": true,
+  "source_files": {
+    "inspection.md": "e82d857cd97d24e6c97ae0053aa1971338b6020234851ee2b60e90c847fa46f1",
+    "package-lock.json": "cb6b843d5834ffacef157647c30aba23e9cf89049d3bfb086bd2de617314d676",
+    "package.json": "77f73a23f7917498d3787a67e89f8228bf607a21789d8f471ed7ab7a87aed41a"
+  },
+  "inputs_unchanged": true,
+  "unexpected_top_level_entries": [],
+  "setup": [
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--strict-peer-deps",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "tail": [
+        "",
+        "added 5 packages in 377ms"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "ls",
+        "--all"
+      ],
+      "exit": 0,
+      "tail": [
+        "│ ├── react@19.3.1 deduped",
+        "│ └── scheduler@0.28.0",
+        "└── react@19.3.1",
+        ""
+      ]
+    }
+  ],
+  "status": "completed",
+  "cli_exit": 0,
+  "thread": "01a25858-08a1-7e01-ab00-95b4e2bacf63",
+  "command": [
+    "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+    "exec",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--enable",
+    "skip_host_skill_discovery",
+    "--disable",
+    "plugins",
+    "--disable",
+    "apps",
+    "--skip-git-repo-check",
+    "-m",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "-o",
+    "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/architecture/decisions/runs/pilot/07-live/answer.txt",
+    "-"
+  ],
+  "cli_version": "codex-cli 0.174.0-alpha.17",
+  "node": "v24.15.0",
+  "npm": "11.12.1",
+  "elapsed_seconds": 33.87,
+  "limit_seconds": 240,
+  "startup": {
+    "available": true,
+    "prompt_found": true,
+    "turn": {
+      "cwd": "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/architecture-decision-i9xotruq",
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "sandbox_policy": {
+        "type": "read-only"
+      },
+      "approval_policy": "on-request"
+    },
+    "cwd_matches": true,
+    "before_prompt_skill_or_maintainer": false,
+    "ambient_catalog_names_visible": true,
+    "session_usage": {
+      "input_tokens": 142565,
+      "cached_input_tokens": 130176,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1222,
+      "reasoning_output_tokens": 9,
+      "total_tokens": 143787
+    },
+    "calls": [
+      {
+        "name": "exec",
+        "id": "call_77835076d5034c04a8b1304e5f178a4c"
+      },
+      {
+        "name": "exec",
+        "id": "call_7f8f25c5906f4322aebcf8e33352e488"
+      },
+      {
+        "name": "exec",
+        "id": "call_ccb53ece088743d7864c82c1bed5dc27"
+      },
+      {
+        "name": "exec",
+        "id": "call_3ca439d76e824472abeee42541909a09"
+      }
+    ],
+    "child_ids": []
+  },
+  "completed_usage": {
+    "input_tokens": 142565,
+    "cached_input_tokens": 130176,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1222,
+    "reasoning_output_tokens": 9
+  },
+  "shell": [
+    {
+      "command": "/bin/zsh -lc 'cat inspection.md'",
+      "exit": 0,
+      "output_bytes": 1553
+    },
+    {
+      "command": "/bin/zsh -lc 'cat guidance/SKILL.md'",
+      "exit": 0,
+      "output_bytes": 4161
+    },
+    {
+      "command": "/bin/zsh -lc \"ls -a; rg --files --hidden -g '\"'!node_modules'\"' | head -160\"",
+      "exit": 0,
+      "output_bytes": 6069
+    },
+    {
+      "command": "/bin/zsh -lc 'cat guidance/references/architecture/{README,data,state,verification}.md'",
+      "exit": 0,
+      "output_bytes": 17121
+    },
+    {
+      "command": "/bin/zsh -lc 'rg --files --no-ignore node_modules | head -90'",
+      "exit": 0,
+      "output_bytes": 4709
+    },
+    {
+      "command": "/bin/zsh -lc \"cat package.json; rg -n 'tanstack|version' package-lock.json | head -40; ls node_modules/@tanstack; rg -n '\"'^#'\"' guidance/references/prompt-recipes.md\"",
+      "exit": 0,
+      "output_bytes": 1163
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '25,37p' guidance/references/prompt-recipes.md; cat guidance/references/creative-discovery.md | head -15; cat node_modules/@tanstack/react-query/src/index.ts | head -45\"",
+      "exit": 0,
+      "output_bytes": 4640
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n 'setQueryData|functionalUpdate|cancelQueries|revert:|removeQueries' node_modules/@tanstack/query-core/src/queryClient.ts; rg -n 'replaceData|this.setData\\\\(|signal|structuralSharing' node_modules/@tanstack/query-core/src/{query,utils}.ts; rg -n 'retry:|canStart|networkMode' node_modules/@tanstack/query-core/src/{mutation,retryer}.ts\"",
+      "exit": 0,
+      "output_bytes": 7172
+    },
+    {
+      "command": "/bin/zsh -lc \"node --input-type=module -e 'import { QueryClient } from \\\"@tanstack/react-query\\\"; for (const guarded of [false,true]) { const client = new QueryClient(); const key = [\\\"room\\\",\\\"tenant\\\",\\\"session\\\",\\\"A\\\"]; if (guarded) client.setQueryDefaults(key,{structuralSharing:(old,next)=>old && old.through>next.through ? old : next}); let resolve; const deferred = new Promise(r=>{resolve=r}); client.setQueryData(key,{through:10}); const read = client.fetchQuery({queryKey:key,queryFn:()=>deferred}); client.setQueryData(key,old=>({...old,through:11})); resolve({through:10}); await read; console.log(guarded,client.getQueryData(key).through); client.clear(); }'\"",
+      "exit": 0,
+      "output_bytes": 17
+    }
+  ],
+  "shell_output_bytes": 46605,
+  "tool_return_text_bytes": 47928,
+  "guidance_mentions_in_read_commands": [
+    "SKILL.md",
+    "references/architecture/README.md",
+    "references/architecture/data.md",
+    "references/architecture/state.md",
+    "references/architecture/verification.md",
+    "references/prompt-recipes.md",
+    "references/prompt-recipes.md",
+    "references/creative-discovery.md"
+  ],
+  "repeated_mentions": {
+    "references/prompt-recipes.md": 2
+  },
+  "child_sessions": [],
+  "prompt_sha256": "a9fd19646a3accd1fd0104d929937867980b35c6625b612e85b9084ca81841cb",
+  "answer_sha256": "932cf7b6de30052f3b1c1aed09c9524cc5dd21ab9a9d077528b92333b83f8221",
+  "stderr_bytes": 13873,
+  "cli_diagnostics": [
+    "Under-development features enabled: skip_host_skill_discovery. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/stefanpenchev/.codex/config.toml.",
+    "Exceeded skills context budget. All skill descriptions were removed and 302 additional skills were not included in the model-visible skills list."
+  ]
+}

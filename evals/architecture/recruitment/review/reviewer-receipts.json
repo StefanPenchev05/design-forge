@@ -1,0 +1,43 @@
+[
+  {
+    "command": [
+      "node",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/integrated/reviewer.mjs",
+      "recruitment",
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/part7-recruitment.GcBg1B9iLV/repeat-app",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/architecture/recruitment/review"
+    ],
+    "exit": 0,
+    "log": ""
+  },
+  {
+    "command": [
+      "node",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/integrated/supplement.mjs",
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/part7-recruitment.GcBg1B9iLV/repeat-app",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/architecture/recruitment/review"
+    ],
+    "exit": 0,
+    "log": ""
+  },
+  {
+    "command": [
+      "node",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/integrated/inspect_controls.mjs",
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/part7-recruitment.GcBg1B9iLV/repeat-app",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/architecture/recruitment/review"
+    ],
+    "exit": 0,
+    "log": ""
+  },
+  {
+    "command": [
+      "node",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/architecture/recruitment/records.mjs",
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/part7-recruitment.GcBg1B9iLV/repeat-app",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/architecture/recruitment/review/records.json"
+    ],
+    "exit": 0,
+    "log": ""
+  }
+]

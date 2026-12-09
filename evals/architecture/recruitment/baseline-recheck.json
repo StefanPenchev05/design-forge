@@ -1,0 +1,378 @@
+{
+  "historical_input": "evals/integrated/results/recruitment-D/answer.json",
+  "original_delivered_sha256": "09ad910cab3517001572748465bb6eb665b163ba81c883367d0c42d15e5f2c97",
+  "independent_replay_commands": [
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exit": 0
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0
+    }
+  ],
+  "lint": {
+    "exit": 1,
+    "summary": [
+      "Found 13 errors.",
+      "Found 5 warnings."
+    ],
+    "categories": [
+      "fs/cantRead",
+      "lint/a11y/noAutofocus",
+      "lint/a11y/useButtonType",
+      "lint/a11y/useKeyWithClickEvents",
+      "lint/style/noDescendingSpecificity",
+      "lint/style/noNonNullAssertion"
+    ],
+    "missing_tests_folder": "Common source-only starter has no tests directory. Other lint diagnostics also occur in the delivered code."
+  },
+  "npm_ls_all_exit": 0,
+  "browser": "159.0.8154.6",
+  "assets": [
+    {
+      "name": "index-TBaRHrNE.css",
+      "bytes": 11126,
+      "gzip": 3479
+    },
+    {
+      "name": "index-o_la8yJM.js",
+      "bytes": 234499,
+      "gzip": 73164
+    },
+    {
+      "name": "inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "bytes": 25960,
+      "gzip": 25988
+    },
+    {
+      "name": "inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "bytes": 18748,
+      "gzip": 18776
+    },
+    {
+      "name": "inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "bytes": 11232,
+      "gzip": 11236
+    },
+    {
+      "name": "inter-greek-wght-normal-CkhJZR-_.woff2",
+      "bytes": 18996,
+      "gzip": 19024
+    },
+    {
+      "name": "inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "bytes": 85068,
+      "gzip": 85116
+    },
+    {
+      "name": "inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "bytes": 48256,
+      "gzip": 48254
+    },
+    {
+      "name": "inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "bytes": 10252,
+      "gzip": 10275
+    }
+  ],
+  "records": [
+    {
+      "width": 320,
+      "name": "Mira Calder",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 320,
+      "name": "Jules Okafor",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 320,
+      "name": "Salma Idris",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 320,
+      "name": "Leon Park",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 320,
+      "name": "Ren Ito",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 320,
+      "name": "Alba Soria",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 768,
+      "name": "Mira Calder",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 768,
+      "name": "Jules Okafor",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 768,
+      "name": "Salma Idris",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 768,
+      "name": "Leon Park",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 768,
+      "name": "Ren Ito",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 768,
+      "name": "Alba Soria",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 1440,
+      "name": "Mira Calder",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 1440,
+      "name": "Jules Okafor",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 1440,
+      "name": "Salma Idris",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 1440,
+      "name": "Leon Park",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 1440,
+      "name": "Ren Ito",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    },
+    {
+      "width": 1440,
+      "name": "Alba Soria",
+      "explicitDetailActivated": true,
+      "missing": [],
+      "otherNames": []
+    }
+  ],
+  "functional": [
+    {
+      "width": 320,
+      "checks": [
+        {
+          "name": "search",
+          "status": "pass"
+        },
+        {
+          "name": "combined filters",
+          "status": "pass"
+        },
+        {
+          "name": "empty",
+          "status": "pass"
+        },
+        {
+          "name": "reset",
+          "status": "pass"
+        },
+        {
+          "name": "Mira evidence",
+          "status": "pass"
+        },
+        {
+          "name": "shortlist round trip",
+          "status": "unverified"
+        }
+      ],
+      "errors": [],
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "checks": [
+        {
+          "name": "search",
+          "status": "pass"
+        },
+        {
+          "name": "combined filters",
+          "status": "pass"
+        },
+        {
+          "name": "empty",
+          "status": "pass"
+        },
+        {
+          "name": "reset",
+          "status": "pass"
+        },
+        {
+          "name": "Mira evidence",
+          "status": "pass"
+        },
+        {
+          "name": "shortlist round trip",
+          "status": "unverified"
+        }
+      ],
+      "errors": [],
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "checks": [
+        {
+          "name": "search",
+          "status": "pass"
+        },
+        {
+          "name": "combined filters",
+          "status": "pass"
+        },
+        {
+          "name": "empty",
+          "status": "pass"
+        },
+        {
+          "name": "reset",
+          "status": "pass"
+        },
+        {
+          "name": "Mira evidence",
+          "status": "pass"
+        },
+        {
+          "name": "shortlist round trip",
+          "status": "unverified"
+        }
+      ],
+      "errors": [],
+      "overflow": 0
+    }
+  ],
+  "round_trip": [
+    {
+      "width": 320,
+      "profile": true,
+      "persisted": true,
+      "removed": true,
+      "returnFocus": true
+    },
+    {
+      "width": 768,
+      "profile": true,
+      "persisted": true,
+      "removed": true,
+      "returnFocus": true
+    },
+    {
+      "width": 1440,
+      "profile": true,
+      "persisted": true,
+      "removed": true,
+      "returnFocus": true
+    }
+  ],
+  "source_graph": {
+    "modules": {
+      "src/App.tsx": {
+        "localImports": [],
+        "packageImports": [
+          "@fontsource-variable/inter/index.css",
+          "lucide-react",
+          "react"
+        ],
+        "otherRelativeImports": [
+          "./styles.css"
+        ],
+        "browserIdentifierMentions": [
+          "localStorage",
+          "window"
+        ],
+        "declarationExports": [
+          "App"
+        ]
+      },
+      "src/main.tsx": {
+        "localImports": [
+          "src/App.tsx"
+        ],
+        "packageImports": [
+          "react-dom/client"
+        ],
+        "otherRelativeImports": [],
+        "browserIdentifierMentions": [
+          "document"
+        ],
+        "declarationExports": []
+      }
+    },
+    "staticCycles": []
+  }
+}

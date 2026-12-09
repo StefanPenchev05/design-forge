@@ -1,0 +1,13 @@
+{
+  "rtk": "2.16.0",
+  "bindings": "9.3.1",
+  "node": "v24.15.0",
+  "checks": [
+    "normalized entity lookup",
+    "listener middleware public API",
+    "typed hook factories exposed",
+    "independent store instances",
+    "RTK Query reset"
+  ],
+  "scope": "Node runtime. Fixture compilation and browser checks cover the typed React caller. No SSR framework used."
+}

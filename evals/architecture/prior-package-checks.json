@@ -1,0 +1,362 @@
+{
+  "starter": [
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "added 74 packages in 3s"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "> ui-architect-starter@0.1.0 lint",
+        "> biome lint src tests *.ts",
+        "",
+        "Checked 19 files in 13ms. No fixes applied."
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "> ui-architect-starter@0.1.0 typecheck",
+        "> tsc --noEmit"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "dist/assets/inter-greek-wght-normal-CkhJZR-_.woff2          18.99 kB",
+        "dist/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2   25.96 kB",
+        "dist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2          48.25 kB",
+        "dist/assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2      85.06 kB",
+        "dist/assets/mississippi-BjnmMTCK.webp                      382.66 kB",
+        "dist/assets/Preview-Eq7LyTsS.css                             7.66 kB \u2502 gzip:  2.38 kB",
+        "dist/assets/index-B3_85uUK.css                              16.53 kB \u2502 gzip:  4.77 kB",
+        "dist/assets/Button-CfnWn5L-.js                              12.25 kB \u2502 gzip:  4.87 kB",
+        "dist/assets/Preview-BXx8OWFJ.js                             12.43 kB \u2502 gzip:  4.48 kB",
+        "dist/assets/index-GJMZhP2J.js                              265.87 kB \u2502 gzip: 84.21 kB",
+        "",
+        "\u2713 built in 159ms"
+      ]
+    },
+    {
+      "command": [
+        "npx",
+        "playwright",
+        "install",
+        "chromium"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": []
+    },
+    {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exit": 0,
+      "summary": [
+        "\u2713   4 tests/arrivals.spec.ts:91:1 \u203a shows an in-flight load, recovers from a failed response, and handles an empty day (312ms)",
+        "12 passed (8.4s)"
+      ],
+      "tail": [
+        "  \u2713  11 tests/examples.spec.ts:73:1 \u203a shared field validates, recovers and announces the saved title (969ms)",
+        "  \u2713  12 tests/examples.spec.ts:93:1 \u203a preview destinations reflow at small widths and the account action stays reachable at short heights (1.7s)",
+        "",
+        "  12 passed (8.4s)",
+        "[WebServer] (node:9933) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)",
+        "[WebServer] (node:10102) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)",
+        "(node:10193) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "(Use `node --trace-warnings ...` to show where the warning was created)",
+        "(node:10194) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "(Use `node --trace-warnings ...` to show where the warning was created)"
+      ]
+    }
+  ],
+  "firing-journal": [
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "added 71 packages in 3s"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "> ui-architect-firing-journal@0.1.0 typecheck",
+        "> tsc --noEmit"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "   \u2502 Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives",
+        "\u2500\u2500\u2500\u256f",
+        "",
+        "[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive \"use client\" in \"node_modules/@tanstack/react-table/dist/createTableHook.js\" may not be preserved when bundling.",
+        "   \u256d\u2500[ node_modules/@tanstack/react-table/dist/createTableHook.js:1:1 ]",
+        "   \u2502",
+        " 1 \u2502 'use client';",
+        "   \u2502 \u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500  ",
+        "   \u2502       \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 module level directive may not be preserved",
+        "   \u2502 ",
+        "   \u2502 Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives",
+        "\u2500\u2500\u2500\u256f"
+      ]
+    },
+    {
+      "command": [
+        "npx",
+        "playwright",
+        "install",
+        "chromium"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": []
+    },
+    {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exit": 0,
+      "summary": [
+        "5 passed (3.4s)"
+      ],
+      "tail": [
+        "[WebServer]    \u2502 \u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500  ",
+        "[WebServer]    \u2502       \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 module level directive may not be preserved",
+        "[WebServer]    \u2502 ",
+        "[WebServer]    \u2502 Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives",
+        "[WebServer] \u2500\u2500\u2500\u256f",
+        "[WebServer] ",
+        "[WebServer] (node:9674) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)",
+        "[WebServer] (node:9751) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)",
+        "(node:9866) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "(Use `node --trace-warnings ...` to show where the warning was created)"
+      ]
+    }
+  ],
+  "mantine": [
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "added 49 packages in 2s"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "> ui-architect-press-service@0.1.0 typecheck",
+        "> tsc --noEmit"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "   \u2502 Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives",
+        "\u2500\u2500\u2500\u256f",
+        "",
+        "[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive \"use client\" in \"node_modules/@mantine/core/esm/components/AppShell/AppShellMediaStyles/get-padding-value/get-padding-value.mjs\" may not be preserved when bundling.",
+        "   \u256d\u2500[ node_modules/@mantine/core/esm/components/AppShell/AppShellMediaStyles/get-padding-value/get-padding-value.mjs:1:1 ]",
+        "   \u2502",
+        " 1 \u2502 \"use client\";",
+        "   \u2502 \u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500  ",
+        "   \u2502       \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 module level directive may not be preserved",
+        "   \u2502 ",
+        "   \u2502 Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives",
+        "\u2500\u2500\u2500\u256f"
+      ]
+    },
+    {
+      "command": [
+        "npx",
+        "playwright",
+        "install",
+        "chromium"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": []
+    },
+    {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exit": 0,
+      "summary": [
+        "6 passed (10.7s)"
+      ],
+      "tail": [
+        "[WebServer]    \u2502 \u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500  ",
+        "[WebServer]    \u2502       \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 module level directive may not be preserved",
+        "[WebServer]    \u2502 ",
+        "[WebServer]    \u2502 Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives",
+        "[WebServer] \u2500\u2500\u2500\u256f",
+        "[WebServer] ",
+        "[WebServer] (node:11062) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)",
+        "[WebServer] (node:11153) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)",
+        "(node:11274) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "(Use `node --trace-warnings ...` to show where the warning was created)"
+      ]
+    }
+  ],
+  "react-aria": [
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "added 42 packages in 3s"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "> ui-architect-print-pickup@0.1.0 typecheck",
+        "> tsc --noEmit"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": [
+        "rendering chunks...",
+        "computing gzip size...",
+        "dist/index.html                   0.40 kB \u2502 gzip:   0.27 kB",
+        "dist/assets/index-D4jDWIdj.css    1.52 kB \u2502 gzip:   0.73 kB",
+        "dist/assets/index-C5VOzO4I.js   504.82 kB \u2502 gzip: 157.43 kB",
+        "",
+        "\u2713 built in 493ms",
+        "[plugin builtin:vite-reporter] ",
+        "(!) Some chunks are larger than 500 kB after minification. Consider:",
+        "- Using dynamic import() to code-split the application",
+        "- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting",
+        "- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit."
+      ]
+    },
+    {
+      "command": [
+        "npx",
+        "playwright",
+        "install",
+        "chromium"
+      ],
+      "exit": 0,
+      "summary": [],
+      "tail": []
+    },
+    {
+      "command": [
+        "npm",
+        "test"
+      ],
+      "exit": 0,
+      "summary": [
+        "5 passed (2.9s)"
+      ],
+      "tail": [
+        "[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)",
+        "[WebServer] [plugin builtin:vite-reporter] ",
+        "[WebServer] (!) Some chunks are larger than 500 kB after minification. Consider:",
+        "[WebServer] - Using dynamic import() to code-split the application",
+        "[WebServer] - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting",
+        "[WebServer] - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.",
+        "[WebServer] (node:12038) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)",
+        "[WebServer] (node:12086) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)",
+        "(node:12149) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.",
+        "(Use `node --trace-warnings ...` to show where the warning was created)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "case": "06-date",
+  "commit": "ff68355f2125ee103bd50fda424d78fdf0be5a6b",
+  "skill_tree": "d7c7fd0f1fbc83d5915d5a84ddb37a960bfef58a",
+  "skill_files": 124,
+  "skill_inventory_sha256": "76864aa0bfbf8014e23022ea619a4538f00d649bfd7d305d074c6319159e0c3e",
+  "package_unchanged": true,
+  "source_files": {
+    "inspection.md": "b6c8d36a946ce28d3348648350df3b5ebaa25660e2ceb7a78595d009533f857e",
+    "package-lock.json": "a10407d20cc7e6891a898ec1933c26fdcf70de5784d232bdad632d8fb98c8726",
+    "package.json": "e9acdba2d1c8bdbe8a56af82de8b1358d95bd8c8500e500dd9f21f626e8f75ad"
+  },
+  "inputs_unchanged": true,
+  "unexpected_top_level_entries": [],
+  "setup": [
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--strict-peer-deps",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "tail": [
+        "",
+        "added 42 packages in 2s"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "ls",
+        "--all"
+      ],
+      "exit": 0,
+      "tail": [
+        "  │ └── picomatch@4.0.7 deduped",
+        "  ├── UNMET OPTIONAL DEPENDENCY tsx@^4.8.1",
+        "  └── UNMET OPTIONAL DEPENDENCY yaml@^2.4.2",
+        ""
+      ]
+    }
+  ],
+  "status": "completed",
+  "cli_exit": 0,
+  "thread": "01a25857-9ec1-7b01-81d9-c622caddd28c",
+  "command": [
+    "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+    "exec",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--enable",
+    "skip_host_skill_discovery",
+    "--disable",
+    "plugins",
+    "--disable",
+    "apps",
+    "--skip-git-repo-check",
+    "-m",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "-o",
+    "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/architecture/decisions/runs/pilot/06-date/answer.txt",
+    "-"
+  ],
+  "cli_version": "codex-cli 0.174.0-alpha.17",
+  "node": "v24.15.0",
+  "npm": "11.12.1",
+  "elapsed_seconds": 35.5,
+  "limit_seconds": 240,
+  "startup": {
+    "available": true,
+    "prompt_found": true,
+    "turn": {
+      "cwd": "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/architecture-decision-p2zzf967",
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "sandbox_policy": {
+        "type": "read-only"
+      },
+      "approval_policy": "on-request"
+    },
+    "cwd_matches": true,
+    "before_prompt_skill_or_maintainer": false,
+    "ambient_catalog_names_visible": true,
+    "session_usage": {
+      "input_tokens": 146472,
+      "cached_input_tokens": 125696,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1225,
+      "reasoning_output_tokens": 14,
+      "total_tokens": 147697
+    },
+    "calls": [
+      {
+        "name": "exec",
+        "id": "call_29b5bceb0b0647dd8167054729bf0a82"
+      },
+      {
+        "name": "exec",
+        "id": "call_41c4d44e928f417bbddcd4b9980fcdf8"
+      },
+      {
+        "name": "exec",
+        "id": "call_2e0e8d4e25d94ecda6d82bf9722decc6"
+      },
+      {
+        "name": "exec",
+        "id": "call_d2c87c1cc35b42f385c34235070c9f87"
+      }
+    ],
+    "child_ids": []
+  },
+  "completed_usage": {
+    "input_tokens": 146472,
+    "cached_input_tokens": 125696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1225,
+    "reasoning_output_tokens": 14
+  },
+  "shell": [
+    {
+      "command": "/bin/zsh -lc 'cat inspection.md'",
+      "exit": 0,
+      "output_bytes": 1461
+    },
+    {
+      "command": "/bin/zsh -lc 'ls -a'",
+      "exit": 0,
+      "output_bytes": 72
+    },
+    {
+      "command": "/bin/zsh -lc 'cat guidance/SKILL.md'",
+      "exit": 0,
+      "output_bytes": 4161
+    },
+    {
+      "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!node_modules'\"' | head -150\"",
+      "exit": 0,
+      "output_bytes": 5997
+    },
+    {
+      "command": "/bin/zsh -lc 'cat guidance/references/libraries/react-aria.md guidance/assets/fixtures/react-aria/pickup.tsx'",
+      "exit": 0,
+      "output_bytes": 11092
+    },
+    {
+      "command": "/bin/zsh -lc 'cat package.json guidance/references/architecture/{README,forms,verification}.md'",
+      "exit": 0,
+      "output_bytes": 13096
+    },
+    {
+      "command": "/bin/zsh -lc \"rg '\"'^#'\"' guidance/references/prompt-recipes.md && cat guidance/references/access-and-forms.md\"",
+      "exit": 0,
+      "output_bytes": 3241
+    },
+    {
+      "command": "/bin/zsh -lc \"ls node_modules && rg --files --no-ignore node_modules | rg '(useDateFieldState|DateField\\\\.(tsx|d.ts)|useDateField\\\\.ts|CalendarDate\\\\.ts)' | head -80\"",
+      "exit": 0,
+      "output_bytes": 1775
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n 'state:|segments|isPlaceholder|isEditable|value:' node_modules/{react-aria-components/dist/types/src/DateField,react-stately/dist/types/src/datepicker/useDateFieldState}.d.ts\"",
+      "exit": 0,
+      "output_bytes": 1593
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '/\"'^## Short user flow/,/''^## New application/p'\"' guidance/references/prompt-recipes.md && cat guidance/references/creative-discovery.md | head -20\"",
+      "exit": 0,
+      "output_bytes": 2413
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n -C 4 'clearSegment|setValue\\\\(null\\\\)|setValidSegments' node_modules/react-stately/dist/private/datepicker/useDateFieldState.mjs | head -150\"",
+      "exit": 0,
+      "output_bytes": 475
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n 'CalendarDate|compare\\\\(|toString\\\\(' node_modules/@internationalized/date/src/CalendarDate.ts | head -36 && rg -A2 '\\\"node_modules/(@internationalized/date|react-aria-components)\\\"' package-lock.json\"",
+      "exit": 0,
+      "output_bytes": 2633
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n -C 6 'function setValue|isComplete\\\\(|isEmpty\\\\(|toDate\\\\(' node_modules/react-stately/dist/private/datepicker/useDateFieldState.mjs | head -105 && sed -n '23,39p' node_modules/react-stately/dist/types/src/datepicker/useDateFieldState.d.ts\"",
+      "exit": 0,
+      "output_bytes": 3031
+    }
+  ],
+  "shell_output_bytes": 51040,
+  "tool_return_text_bytes": 52588,
+  "guidance_mentions_in_read_commands": [
+    "SKILL.md",
+    "references/libraries/react-aria.md",
+    "references/architecture/README.md",
+    "references/architecture/forms.md",
+    "references/architecture/verification.md",
+    "references/prompt-recipes.md",
+    "references/access-and-forms.md",
+    "references/prompt-recipes.md",
+    "references/creative-discovery.md"
+  ],
+  "repeated_mentions": {
+    "references/prompt-recipes.md": 2
+  },
+  "child_sessions": [],
+  "prompt_sha256": "a9fd19646a3accd1fd0104d929937867980b35c6625b612e85b9084ca81841cb",
+  "answer_sha256": "0da43929154d7a2614c31cedec516f807fa280d65eb2b91d6b44d16ce6a06aea",
+  "stderr_bytes": 13873,
+  "cli_diagnostics": [
+    "Under-development features enabled: skip_host_skill_discovery. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/stefanpenchev/.codex/config.toml.",
+    "Exceeded skills context budget. All skill descriptions were removed and 302 additional skills were not included in the model-visible skills list."
+  ]
+}

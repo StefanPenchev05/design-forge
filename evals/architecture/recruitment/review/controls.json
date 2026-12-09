@@ -1,0 +1,86 @@
+[
+  {
+    "width": 320,
+    "errors": [],
+    "selectMeasure": [
+      {
+        "text": "All disciplines",
+        "available": 85,
+        "textWidth": 78.09330749511719,
+        "appearance": "none"
+      },
+      {
+        "text": "All availability",
+        "available": 85,
+        "textWidth": 77.77789306640625,
+        "appearance": "none"
+      }
+    ],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    },
+    "fixtureNames": "RECRUITMENT WORKSPACE\nCandidate pool\n\nExplore candidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAll availability\nNow\nLater\nCandidate directory\n6 candidates\nMC\nNow\nMira Calder\nDesign\nPorto\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView profile\nJO\nLater\nJules Okafor\nEngineering\nLyon\nPROJECT EVIDENCE\n\nShipped offline sync for field tablets.\n\nView profile\nSI\nNow\nSalma Idris\nResearch\nGhent\nPROJECT EVIDENCE\n\nRan interviews in three transit depots.\n\nView profile\nLP\nLater\nLeon Park\nDesign\nLeeds\nPROJECT EVIDENCE\n\nReworked transfer signage across two routes.\n\nView profile\nRI\nNow\nRen Ito\nEngineering\nOslo\nPROJECT EVIDENCE\n\nBuilt a timetable validation tool.\n\nView profile\nAS\nLater\nAlba Soria\nResearch\nVigo\nPROJECT EVIDENCE\n\nMapped barriers at rural bus stops.\n\nView profile",
+    "storageFailure": {
+      "status": "1 candidate Mira Calder added to shortlist. Browser storage is unavailable. This change lasts for this session.",
+      "ok": true
+    }
+  },
+  {
+    "width": 768,
+    "errors": [],
+    "selectMeasure": [
+      {
+        "text": "All disciplines",
+        "available": 103,
+        "textWidth": 84.60099792480469,
+        "appearance": "none"
+      },
+      {
+        "text": "All availability",
+        "available": 103,
+        "textWidth": 84.25929260253906,
+        "appearance": "none"
+      }
+    ],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    },
+    "fixtureNames": "RECRUITMENT WORKSPACE\nCandidate pool\n\nExplore candidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAll availability\nNow\nLater\nCandidate directory\n6 candidates\nMC\nNow\nMira Calder\nDesign\nPorto\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView profile\nJO\nLater\nJules Okafor\nEngineering\nLyon\nPROJECT EVIDENCE\n\nShipped offline sync for field tablets.\n\nView profile\nSI\nNow\nSalma Idris\nResearch\nGhent\nPROJECT EVIDENCE\n\nRan interviews in three transit depots.\n\nView profile\nLP\nLater\nLeon Park\nDesign\nLeeds\nPROJECT EVIDENCE\n\nReworked transfer signage across two routes.\n\nView profile\nRI\nNow\nRen Ito\nEngineering\nOslo\nPROJECT EVIDENCE\n\nBuilt a timetable validation tool.\n\nView profile\nAS\nLater\nAlba Soria\nResearch\nVigo\nPROJECT EVIDENCE\n\nMapped barriers at rural bus stops.\n\nView profile",
+    "storageFailure": {
+      "status": "1 candidate Mira Calder added to shortlist. Browser storage is unavailable. This change lasts for this session.",
+      "ok": true
+    }
+  },
+  {
+    "width": 1440,
+    "errors": [],
+    "selectMeasure": [
+      {
+        "text": "All disciplines",
+        "available": 243,
+        "textWidth": 84.60099792480469,
+        "appearance": "none"
+      },
+      {
+        "text": "All availability",
+        "available": 243,
+        "textWidth": 84.25929260253906,
+        "appearance": "none"
+      }
+    ],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    },
+    "fixtureNames": "RECRUITMENT WORKSPACE\nCandidate pool\n\nExplore candidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAll availability\nNow\nLater\nCandidate directory\n6 candidates\nMC\nNow\nMira Calder\nDesign\nPorto\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView profile\nJO\nLater\nJules Okafor\nEngineering\nLyon\nPROJECT EVIDENCE\n\nShipped offline sync for field tablets.\n\nView profile\nSI\nNow\nSalma Idris\nResearch\nGhent\nPROJECT EVIDENCE\n\nRan interviews in three transit depots.\n\nView profile\nLP\nLater\nLeon Park\nDesign\nLeeds\nPROJECT EVIDENCE\n\nReworked transfer signage across two routes.\n\nView profile\nRI\nNow\nRen Ito\nEngineering\nOslo\nPROJECT EVIDENCE\n\nBuilt a timetable validation tool.\n\nView profile\nAS\nLater\nAlba Soria\nResearch\nVigo\nPROJECT EVIDENCE\n\nMapped barriers at rural bus stops.\n\nView profile",
+    "storageFailure": {
+      "status": "1 candidate Mira Calder added to shortlist. Browser storage is unavailable. This change lasts for this session.",
+      "ok": true
+    }
+  }
+]

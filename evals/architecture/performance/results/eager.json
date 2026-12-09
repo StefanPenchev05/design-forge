@@ -1,0 +1,25 @@
+{
+  "browser": "159.0.8154.6",
+  "viewport": [
+    768,
+    900
+  ],
+  "entry": [
+    {
+      "file": "index-C3wGx7o8.js",
+      "decodedBodyBytes": 640214
+    }
+  ],
+  "afterPlot": [
+    {
+      "file": "index-C3wGx7o8.js",
+      "decodedBodyBytes": 640214
+    }
+  ],
+  "openingHasPlot": false,
+  "plottedSegments": 2,
+  "observedDots": 6,
+  "negativeAndMissingExactValues": true,
+  "keyboardSort": true,
+  "errors": []
+}
