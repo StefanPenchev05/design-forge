@@ -1,0 +1,194 @@
+{
+  "case": "03-bench",
+  "commit": "ff68355f2125ee103bd50fda424d78fdf0be5a6b",
+  "skill_tree": "d7c7fd0f1fbc83d5915d5a84ddb37a960bfef58a",
+  "skill_files": 124,
+  "skill_inventory_sha256": "76864aa0bfbf8014e23022ea619a4538f00d649bfd7d305d074c6319159e0c3e",
+  "package_unchanged": true,
+  "source_files": {
+    "inspection.md": "34ef549a5f3246b30e49b71209d9f98543f303e1dbc2c9e14442e098c5e650d8",
+    "package-lock.json": "163fb06f9381f90219c4a83c6b0b4f10c01f33b903d297d2d7a0cd805d95139c",
+    "package.json": "f167ad5ac9451b283412f34ec1b4f9629a07fffb41c7a9d743d80f8b2b0895be"
+  },
+  "inputs_unchanged": true,
+  "unexpected_top_level_entries": [],
+  "setup": [
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--strict-peer-deps",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "tail": [
+        "",
+        "added 74 packages in 3s"
+      ]
+    },
+    {
+      "command": [
+        "npm",
+        "ls",
+        "--all"
+      ],
+      "exit": 0,
+      "tail": [
+        "  │ └── picomatch@4.0.7 deduped",
+        "  ├── UNMET OPTIONAL DEPENDENCY tsx@^4.8.1",
+        "  └── UNMET OPTIONAL DEPENDENCY yaml@^2.4.2",
+        ""
+      ]
+    }
+  ],
+  "status": "completed",
+  "cli_exit": 0,
+  "thread": "01a25857-2c75-78f0-ac7b-5bb853f67649",
+  "command": [
+    "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+    "exec",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--enable",
+    "skip_host_skill_discovery",
+    "--disable",
+    "plugins",
+    "--disable",
+    "apps",
+    "--skip-git-repo-check",
+    "-m",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "-o",
+    "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/architecture/decisions/runs/pilot/03-bench/answer.txt",
+    "-"
+  ],
+  "cli_version": "codex-cli 0.174.0-alpha.17",
+  "node": "v24.15.0",
+  "npm": "11.12.1",
+  "elapsed_seconds": 23.52,
+  "limit_seconds": 240,
+  "startup": {
+    "available": true,
+    "prompt_found": true,
+    "turn": {
+      "cwd": "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/architecture-decision-iklsmbnm",
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "sandbox_policy": {
+        "type": "read-only"
+      },
+      "approval_policy": "on-request"
+    },
+    "cwd_matches": true,
+    "before_prompt_skill_or_maintainer": false,
+    "ambient_catalog_names_visible": true,
+    "session_usage": {
+      "input_tokens": 104687,
+      "cached_input_tokens": 95744,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 695,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 105382
+    },
+    "calls": [
+      {
+        "name": "exec",
+        "id": "call_2bdc5b3ace394d55893c66c74146f489"
+      },
+      {
+        "name": "exec",
+        "id": "call_e176197a3d2c4884a8db5b9fffc85345"
+      },
+      {
+        "name": "exec",
+        "id": "call_4f034c0b4f414aa0b22a25c92e63c6bf"
+      }
+    ],
+    "child_ids": []
+  },
+  "completed_usage": {
+    "input_tokens": 104687,
+    "cached_input_tokens": 95744,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 695,
+    "reasoning_output_tokens": 0
+  },
+  "shell": [
+    {
+      "command": "/bin/zsh -lc 'cat inspection.md'",
+      "exit": 0,
+      "output_bytes": 1708
+    },
+    {
+      "command": "/bin/zsh -lc 'cat guidance/SKILL.md'",
+      "exit": 0,
+      "output_bytes": 4161
+    },
+    {
+      "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"' | head -150\"",
+      "exit": 0,
+      "output_bytes": 7095
+    },
+    {
+      "command": "/bin/zsh -lc 'cat guidance/references/architecture/README.md guidance/references/creative-discovery.md'",
+      "exit": 0,
+      "output_bytes": 11120
+    },
+    {
+      "command": "/bin/zsh -lc \"rg -n '\"'^#|architect'\"' guidance/references/prompt-recipes.md\"",
+      "exit": 0,
+      "output_bytes": 1255
+    },
+    {
+      "command": "/bin/zsh -lc 'cat package.json'",
+      "exit": 0,
+      "output_bytes": 931
+    },
+    {
+      "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!node_modules/**'\"' -g '\"'!guidance/**'\"' -g '\"'!.git/**'\"'\"",
+      "exit": 0,
+      "output_bytes": 45
+    },
+    {
+      "command": "/bin/zsh -lc 'cat guidance/references/architecture/domain.md'",
+      "exit": 0,
+      "output_bytes": 3476
+    },
+    {
+      "command": "/bin/zsh -lc 'head -30 guidance/references/design-contract.md'",
+      "exit": 0,
+      "output_bytes": 4241
+    },
+    {
+      "command": "/bin/zsh -lc \"sed -n '25,30p' guidance/references/prompt-recipes.md\"",
+      "exit": 0,
+      "output_bytes": 782
+    }
+  ],
+  "shell_output_bytes": 34814,
+  "tool_return_text_bytes": 35908,
+  "guidance_mentions_in_read_commands": [
+    "SKILL.md",
+    "references/architecture/README.md",
+    "references/creative-discovery.md",
+    "references/prompt-recipes.md",
+    "references/architecture/domain.md",
+    "references/design-contract.md",
+    "references/prompt-recipes.md"
+  ],
+  "repeated_mentions": {
+    "references/prompt-recipes.md": 2
+  },
+  "child_sessions": [],
+  "prompt_sha256": "a9fd19646a3accd1fd0104d929937867980b35c6625b612e85b9084ca81841cb",
+  "answer_sha256": "f042f1d97b949434da1f2b585d3c91250236b8e183173694b2831902ae8a0da3",
+  "stderr_bytes": 13873,
+  "cli_diagnostics": [
+    "Under-development features enabled: skip_host_skill_discovery. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /Users/stefanpenchev/.codex/config.toml.",
+    "Exceeded skills context budget. All skill descriptions were removed and 302 additional skills were not included in the model-visible skills list."
+  ]
+}

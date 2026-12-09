@@ -1,0 +1,71 @@
+[
+  {
+    "width": 320,
+    "proofs": [
+      {
+        "src": "/plates/proof-a.svg",
+        "alt": "Two arches on a sheet with four corner crosses. The smaller orange arch sits centrally on the blue one, leaving an even blue edge along both outer sides.",
+        "x": 54.734375,
+        "y": 180.71875,
+        "width": 210.53125,
+        "height": 168.421875,
+        "caption": "A\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch."
+      },
+      {
+        "src": "/plates/proof-b.svg",
+        "alt": "The same blue arch and four corner crosses. A broad strip of blue is exposed at the left foot, while the orange foot projects beyond the blue at the right.",
+        "x": 54.734375,
+        "y": 589.34375,
+        "width": 210.53125,
+        "height": 168.421875,
+        "caption": "B\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge."
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "proofs": [
+      {
+        "src": "/plates/proof-a.svg",
+        "alt": "Two arches on a sheet with four corner crosses. The smaller orange arch sits centrally on the blue one, leaving an even blue edge along both outer sides.",
+        "x": 73.6875,
+        "y": 156.453125,
+        "width": 275.03125,
+        "height": 220.015625,
+        "caption": "A\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch."
+      },
+      {
+        "src": "/plates/proof-b.svg",
+        "alt": "The same blue arch and four corner crosses. A broad strip of blue is exposed at the left foot, while the orange foot projects beyond the blue at the right.",
+        "x": 420.234375,
+        "y": 156.453125,
+        "width": 274.125,
+        "height": 219.296875,
+        "caption": "B\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge."
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "proofs": [
+      {
+        "src": "/plates/proof-a.svg",
+        "alt": "Two arches on a sheet with four corner crosses. The smaller orange arch sits centrally on the blue one, leaving an even blue edge along both outer sides.",
+        "x": 192.390625,
+        "y": 140.859375,
+        "width": 400,
+        "height": 320,
+        "caption": "A\nPROOF A\nThe aligned pull\n\nThe impressions meet on their intended vertical centreline. A narrow blue band shows around the orange arch."
+      },
+      {
+        "src": "/plates/proof-b.svg",
+        "alt": "The same blue arch and four corner crosses. A broad strip of blue is exposed at the left foot, while the orange foot projects beyond the blue at the right.",
+        "x": 848.078125,
+        "y": 140.859375,
+        "width": 400,
+        "height": 320,
+        "caption": "B\nPROOF B\nThe shifted pull\n\nMore blue shows along the left side. At the opposite foot, orange reaches past the blue edge."
+      }
+    ]
+  }
+]

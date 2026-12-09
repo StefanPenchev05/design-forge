@@ -1,0 +1,210 @@
+{
+  "fixture": "service-dispatch",
+  "node": "v24.15.0",
+  "chromium": "159.0.8154.6",
+  "playwright": "1.65.2",
+  "assets": [
+    {
+      "file": "assets/index-DDo1NaXz.js",
+      "bytes": 318619,
+      "gzip": 99573,
+      "sha256": "e3f99ecd3617ffa334ff9251eab508dedfdfb2f8a5ebe6a9ed9354f182363c0b"
+    },
+    {
+      "file": "assets/index-D1Dq5V0u.css",
+      "bytes": 4618,
+      "gzip": 1616,
+      "sha256": "ec42cd944525cd7158d83b7e511fb16ee7c4e956f8645ded40fd93721fa16cce"
+    },
+    {
+      "file": "index.html",
+      "bytes": 429,
+      "gzip": 301,
+      "sha256": "981d67315f4f13cfa606b96a58bb036cdf9a6176aba744c33ce8f5547ad753e3"
+    }
+  ],
+  "groups": {
+    "application / runtime": {
+      "modules": 14,
+      "renderedUtf16Units": 22164
+    },
+    "scheduler": {
+      "modules": 2,
+      "renderedUtf16Units": 9318
+    },
+    "react": {
+      "modules": 4,
+      "renderedUtf16Units": 17370
+    },
+    "react-dom": {
+      "modules": 4,
+      "renderedUtf16Units": 536713
+    },
+    "use-sync-external-store": {
+      "modules": 2,
+      "renderedUtf16Units": 2651
+    },
+    "react-redux": {
+      "modules": 1,
+      "renderedUtf16Units": 7549
+    },
+    "redux": {
+      "modules": 1,
+      "renderedUtf16Units": 6698
+    },
+    "immer": {
+      "modules": 1,
+      "renderedUtf16Units": 31010
+    },
+    "reselect": {
+      "modules": 1,
+      "renderedUtf16Units": 6987
+    },
+    "redux-thunk": {
+      "modules": 1,
+      "renderedUtf16Units": 441
+    },
+    "@reduxjs/toolkit": {
+      "modules": 3,
+      "renderedUtf16Units": 147746
+    },
+    "@standard-schema/utils": {
+      "modules": 1,
+      "renderedUtf16Units": 265
+    }
+  },
+  "widths": [
+    {
+      "width": 320,
+      "errors": [],
+      "states": {
+        "queue": {
+          "documentOverflow": 0,
+          "overflow": [],
+          "visibleFocus": false,
+          "mainHeading": "Field dispatch"
+        },
+        "capacity": {
+          "documentOverflow": 0,
+          "overflow": [],
+          "visibleFocus": true,
+          "mainHeading": "Field dispatch"
+        },
+        "confirmed": {
+          "documentOverflow": 0,
+          "overflow": [],
+          "visibleFocus": false,
+          "mainHeading": "Field dispatch"
+        }
+      },
+      "timing": {
+        "domContentLoadedMs": 59.09999996423721,
+        "buffers": [
+          {
+            "name": "/assets/index-DDo1NaXz.js",
+            "encodedBytes": 99573,
+            "durationMs": 13
+          },
+          {
+            "name": "/assets/index-D1Dq5V0u.css",
+            "encodedBytes": 1616,
+            "durationMs": 6.700000047683716
+          },
+          {
+            "name": "/demo/board",
+            "encodedBytes": 554,
+            "durationMs": 2.199999988079071
+          }
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "errors": [],
+      "states": {
+        "queue": {
+          "documentOverflow": 0,
+          "overflow": [],
+          "visibleFocus": false,
+          "mainHeading": "Field dispatch"
+        },
+        "capacity": {
+          "documentOverflow": 0,
+          "overflow": [],
+          "visibleFocus": true,
+          "mainHeading": "Field dispatch"
+        },
+        "confirmed": {
+          "documentOverflow": 0,
+          "overflow": [],
+          "visibleFocus": false,
+          "mainHeading": "Field dispatch"
+        }
+      },
+      "timing": {
+        "domContentLoadedMs": 31.299999952316284,
+        "buffers": [
+          {
+            "name": "/assets/index-DDo1NaXz.js",
+            "encodedBytes": 99573,
+            "durationMs": 10.799999952316284
+          },
+          {
+            "name": "/assets/index-D1Dq5V0u.css",
+            "encodedBytes": 1616,
+            "durationMs": 4.100000023841858
+          },
+          {
+            "name": "/demo/board",
+            "encodedBytes": 554,
+            "durationMs": 1
+          }
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "errors": [],
+      "states": {
+        "queue": {
+          "documentOverflow": 0,
+          "overflow": [],
+          "visibleFocus": false,
+          "mainHeading": "Field dispatch"
+        },
+        "capacity": {
+          "documentOverflow": 0,
+          "overflow": [],
+          "visibleFocus": true,
+          "mainHeading": "Field dispatch"
+        },
+        "confirmed": {
+          "documentOverflow": 0,
+          "overflow": [],
+          "visibleFocus": false,
+          "mainHeading": "Field dispatch"
+        }
+      },
+      "timing": {
+        "domContentLoadedMs": 31.900000035762787,
+        "buffers": [
+          {
+            "name": "/assets/index-DDo1NaXz.js",
+            "encodedBytes": 99573,
+            "durationMs": 10.699999988079071
+          },
+          {
+            "name": "/assets/index-D1Dq5V0u.css",
+            "encodedBytes": 1616,
+            "durationMs": 4.100000023841858
+          },
+          {
+            "name": "/demo/board",
+            "encodedBytes": 554,
+            "durationMs": 1
+          }
+        ]
+      }
+    }
+  ]
+}

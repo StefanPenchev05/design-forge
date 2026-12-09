@@ -1,0 +1,298 @@
+{
+  "editorial-A": {
+    "thread": "01a25842-541f-7731-84a9-47c7c1cef194",
+    "lead_elapsed_s": 90.18,
+    "lead_tokens": {
+      "input_tokens": 70097,
+      "cached_input_tokens": 45568,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4163,
+      "reasoning_output_tokens": 108
+    },
+    "lead_model_tool_calls": 2,
+    "lead_shell_commands": 3,
+    "lead_shell_output_bytes": 3620,
+    "lead_tool_return_text_bytes": 4246,
+    "reference_read_mentions": [],
+    "repeat_mentions": {},
+    "completed_render_repair_cycles": 0,
+    "child_sessions": []
+  },
+  "editorial-B": {
+    "thread": "01a25842-9ff3-7390-a739-992b6f82bf01",
+    "lead_elapsed_s": 99.39,
+    "lead_tokens": {
+      "input_tokens": 111117,
+      "cached_input_tokens": 99584,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4535,
+      "reasoning_output_tokens": 209
+    },
+    "lead_model_tool_calls": 3,
+    "lead_shell_commands": 6,
+    "lead_shell_output_bytes": 40016,
+    "lead_tool_return_text_bytes": 41477,
+    "reference_read_mentions": [
+      "SKILL.md",
+      "references/design-contract.md",
+      "references/direction-and-assets.md",
+      "references/reading-and-introduction.md",
+      "references/interaction-and-reflow.md",
+      "references/visual-review.md",
+      "references/access-and-forms.md"
+    ],
+    "repeat_mentions": {},
+    "completed_render_repair_cycles": 0,
+    "child_sessions": []
+  },
+  "editorial-C": {
+    "thread": "01a25843-161b-73b3-b9c7-1c22119c8202",
+    "lead_elapsed_s": 121.15,
+    "lead_tokens": {
+      "input_tokens": 114980,
+      "cached_input_tokens": 81536,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5672,
+      "reasoning_output_tokens": 394
+    },
+    "lead_model_tool_calls": 3,
+    "lead_shell_commands": 7,
+    "lead_shell_output_bytes": 57226,
+    "lead_tool_return_text_bytes": 47705,
+    "reference_read_mentions": [
+      "SKILL.md",
+      "references/prompt-recipes.md",
+      "references/reading-and-introduction.md",
+      "references/design-contract.md",
+      "references/library-selection.md",
+      "references/direction-and-assets.md",
+      "references/visual-review.md"
+    ],
+    "repeat_mentions": {},
+    "completed_render_repair_cycles": 0,
+    "child_sessions": []
+  },
+  "editorial-D": {
+    "thread": "01a25843-2d27-78c3-a358-d212368d1bbd",
+    "lead_elapsed_s": 152.04,
+    "lead_tokens": {
+      "input_tokens": 338169,
+      "cached_input_tokens": 320512,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 6843,
+      "reasoning_output_tokens": 1036
+    },
+    "lead_model_tool_calls": 6,
+    "lead_shell_commands": 7,
+    "lead_shell_output_bytes": 98755,
+    "lead_tool_return_text_bytes": 62223,
+    "reference_read_mentions": [
+      "SKILL.md",
+      "references/design-contract.md",
+      "references/library-selection.md",
+      "references/direction-and-assets.md",
+      "references/visual-review.md",
+      "references/design-team.md",
+      "references/designer-prompts.md",
+      "references/design-research.md",
+      "references/creative-discovery.md",
+      "references/prompt-recipes.md",
+      "references/reading-and-introduction.md",
+      "references/design-team.md",
+      "references/designer-prompts.md"
+    ],
+    "repeat_mentions": {
+      "references/design-team.md": 2,
+      "references/designer-prompts.md": 2
+    },
+    "completed_render_repair_cycles": 0,
+    "child_sessions": [
+      {
+        "role": "/root/research",
+        "thread": "01a25843-56d3-7f81-b6d7-6c694db0fcab",
+        "usage": {
+          "input_tokens": 110498,
+          "cached_input_tokens": 85632,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 503,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 111001
+        },
+        "calls": [
+          "exec",
+          "send_message"
+        ],
+        "returned_text_bytes": 20130,
+        "reference_read_mentions": [
+          "references/design-research.md",
+          "references/design-team.md",
+          "references/designer-prompts.md"
+        ],
+        "turn": {
+          "cwd": "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/pilot-input-qj86uk58",
+          "model": "gpt-6.2-astra",
+          "effort": "medium",
+          "sandbox_policy": {
+            "type": "read-only"
+          },
+          "approval_policy": "on-request"
+        },
+        "duration_ms": 14903,
+        "last_agent_message": "The paired SVGs support a direct comparison. Both sheets share the same dimensions, blue arch and registration marks. The orange impression moves right in Proof B. The ledger supplies the physical distance of 3 mm.\n\nAn object-led opening gives Proof B more space. A paired opening lets visitors compare the feet of both arches immediately. Both directions can preserve the full sheets, adjacent captions and a direct link to the fictional ledger record. Source inspection is complete. Rendered review remains external.",
+        "started_at": 1796777137,
+        "completed_at": 1796777152
+      },
+      {
+        "role": "/root/director",
+        "thread": "01a25843-9c31-72f1-ab0e-a841cd9e4265",
+        "usage": {
+          "input_tokens": 119707,
+          "cached_input_tokens": 99200,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 422,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 120129
+        },
+        "calls": [
+          "exec",
+          "send_message"
+        ],
+        "returned_text_bytes": 18947,
+        "reference_read_mentions": [
+          "references/design-team.md",
+          "references/creative-discovery.md",
+          "references/reading-and-introduction.md"
+        ],
+        "turn": {
+          "cwd": "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/pilot-input-qj86uk58",
+          "model": "gpt-6.2-astra",
+          "effort": "medium",
+          "sandbox_policy": {
+            "type": "read-only"
+          },
+          "approval_policy": "on-request"
+        },
+        "duration_ms": 12631,
+        "last_agent_message": "Use the paired spread. Matching scale and aligned feet let visitors compare the blue band on the left with the orange overhang on the right. Keep the 3 mm measurement tied to the ledger. I checked the SVG geometry and assigned guidance. Rendered comparison and keyboard navigation remain for external review.",
+        "started_at": 1796777155,
+        "completed_at": 1796777168
+      }
+    ]
+  },
+  "recruitment-A": {
+    "thread": "01a25840-42b1-7cf2-9bea-73891c7e4741",
+    "lead_elapsed_s": 133.49,
+    "lead_tokens": {
+      "input_tokens": 69035,
+      "cached_input_tokens": 45312,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 6315,
+      "reasoning_output_tokens": 182
+    },
+    "lead_model_tool_calls": 2,
+    "lead_shell_commands": 2,
+    "lead_shell_output_bytes": 2515,
+    "lead_tool_return_text_bytes": 2724,
+    "reference_read_mentions": [],
+    "repeat_mentions": {},
+    "completed_render_repair_cycles": 0,
+    "child_sessions": []
+  },
+  "recruitment-B": {
+    "thread": "01a25840-4311-72a3-814f-f6303ed75ca1",
+    "lead_elapsed_s": 188.21,
+    "lead_tokens": {
+      "input_tokens": 183293,
+      "cached_input_tokens": 147712,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 8850,
+      "reasoning_output_tokens": 707
+    },
+    "lead_model_tool_calls": 5,
+    "lead_shell_commands": 8,
+    "lead_shell_output_bytes": 59410,
+    "lead_tool_return_text_bytes": 52559,
+    "reference_read_mentions": [
+      "SKILL.md",
+      "references/design-contract.md",
+      "references/direction-and-assets.md",
+      "references/minimal-saas.md",
+      "references/components.md",
+      "references/data-and-discovery.md",
+      "references/interaction-and-reflow.md",
+      "references/access-and-forms.md",
+      "references/visual-review.md",
+      "references/components.md"
+    ],
+    "repeat_mentions": {
+      "references/components.md": 2
+    },
+    "completed_render_repair_cycles": 0,
+    "child_sessions": []
+  },
+  "recruitment-C": {
+    "thread": "01a25840-4311-73c3-bac8-9f2beb43a77f",
+    "lead_elapsed_s": 182.97,
+    "lead_tokens": {
+      "input_tokens": 114627,
+      "cached_input_tokens": 80128,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 8760,
+      "reasoning_output_tokens": 534
+    },
+    "lead_model_tool_calls": 3,
+    "lead_shell_commands": 8,
+    "lead_shell_output_bytes": 78942,
+    "lead_tool_return_text_bytes": 50759,
+    "reference_read_mentions": [
+      "SKILL.md",
+      "references/direction-and-assets.md",
+      "references/minimal-saas.md",
+      "references/access-and-forms.md",
+      "references/interaction-and-reflow.md",
+      "references/visual-review.md",
+      "references/components.md",
+      "references/prompt-recipes.md",
+      "references/data-and-discovery.md",
+      "references/design-contract.md",
+      "references/library-selection.md",
+      "references/minimal-saas.md"
+    ],
+    "repeat_mentions": {
+      "references/minimal-saas.md": 2
+    },
+    "completed_render_repair_cycles": 0,
+    "child_sessions": []
+  },
+  "recruitment-D": {
+    "thread": "01a25840-4311-73b2-bc54-c0f60f496fce",
+    "lead_elapsed_s": 152.89,
+    "lead_tokens": {
+      "input_tokens": 148764,
+      "cached_input_tokens": 114432,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 7188,
+      "reasoning_output_tokens": 121
+    },
+    "lead_model_tool_calls": 4,
+    "lead_shell_commands": 9,
+    "lead_shell_output_bytes": 78945,
+    "lead_tool_return_text_bytes": 49555,
+    "reference_read_mentions": [
+      "SKILL.md",
+      "references/creative-discovery.md",
+      "references/prompt-recipes.md",
+      "references/data-and-discovery.md",
+      "references/access-and-forms.md",
+      "references/interaction-and-reflow.md",
+      "references/visual-review.md",
+      "references/design-contract.md",
+      "references/library-selection.md",
+      "references/direction-and-assets.md",
+      "references/minimal-saas.md"
+    ],
+    "repeat_mentions": {},
+    "completed_render_repair_cycles": 0,
+    "child_sessions": []
+  }
+}

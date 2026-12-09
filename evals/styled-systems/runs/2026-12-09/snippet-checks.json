@@ -1,0 +1,190 @@
+[
+  {
+    "profile": "mantine",
+    "snippet_sha256": "f52d8185324c6e1a08faf34d0ca6741479994843cd70410582994ab470f513c9",
+    "tsconfig": {
+      "target": "ES2022",
+      "module": "ESNext",
+      "moduleResolution": "Bundler",
+      "jsx": "react-jsx",
+      "lib": [
+        "ES2022",
+        "DOM",
+        "DOM.Iterable"
+      ],
+      "types": [
+        "react",
+        "vite/client"
+      ],
+      "strict": true,
+      "skipLibCheck": true,
+      "noEmit": true
+    },
+    "typecheck_command": "tsc --noEmit",
+    "typecheck_exit": 0,
+    "export_package": "@mantine/core",
+    "export_paths": [
+      "MantineProvider",
+      "TextInput",
+      "Modal",
+      "Modal.Root",
+      "NativeSelect",
+      "Menu",
+      "Popover",
+      "Drawer",
+      "createTheme",
+      "Button.extend"
+    ],
+    "export_exit": 0,
+    "export_output": "Pass"
+  },
+  {
+    "profile": "material-ui",
+    "snippet_sha256": "e0d478ab769a5e82d3bd1aadb9a336811fe2257b60c9198e2bd60a1c40774a87",
+    "tsconfig": {
+      "target": "ES2022",
+      "module": "ESNext",
+      "moduleResolution": "Bundler",
+      "jsx": "react-jsx",
+      "lib": [
+        "ES2022",
+        "DOM",
+        "DOM.Iterable"
+      ],
+      "types": [
+        "react"
+      ],
+      "strict": true,
+      "skipLibCheck": true,
+      "noEmit": true
+    },
+    "typecheck_command": "tsc --noEmit",
+    "typecheck_exit": 0,
+    "export_package": "@mui/material",
+    "export_paths": [
+      "Button",
+      "TextField",
+      "Dialog",
+      "Menu",
+      "Snackbar",
+      "ThemeProvider",
+      "createTheme"
+    ],
+    "export_exit": 0,
+    "export_output": "Pass"
+  },
+  {
+    "profile": "ant-design",
+    "snippet_sha256": "35ec1fe216c186acce4fe578df95f2a5fb2bd2b80229f62aa38b2be756e61554",
+    "tsconfig": {
+      "target": "ES2022",
+      "module": "ESNext",
+      "moduleResolution": "Bundler",
+      "jsx": "react-jsx",
+      "lib": [
+        "ES2022",
+        "DOM",
+        "DOM.Iterable"
+      ],
+      "types": [
+        "react"
+      ],
+      "strict": true,
+      "skipLibCheck": true,
+      "noEmit": true
+    },
+    "typecheck_command": "tsc --noEmit",
+    "typecheck_exit": 0,
+    "export_package": "antd",
+    "export_paths": [
+      "App.useApp",
+      "ConfigProvider",
+      "Form.Item",
+      "Form.useForm",
+      "Input",
+      "Table",
+      "Modal",
+      "Drawer",
+      "Button"
+    ],
+    "export_exit": 0,
+    "export_output": "Pass"
+  },
+  {
+    "profile": "chakra-ui",
+    "snippet_sha256": "d39f148f275e69bc0e9d6d5b9a7264aba25d1aa61d0ee535330789d43e6e2a4f",
+    "tsconfig": {
+      "target": "ES2022",
+      "module": "ESNext",
+      "moduleResolution": "Bundler",
+      "jsx": "react-jsx",
+      "lib": [
+        "ES2022",
+        "DOM",
+        "DOM.Iterable"
+      ],
+      "types": [
+        "react"
+      ],
+      "strict": true,
+      "skipLibCheck": true,
+      "noEmit": true
+    },
+    "typecheck_command": "tsc --noEmit",
+    "typecheck_exit": 0,
+    "export_package": "@chakra-ui/react",
+    "export_paths": [
+      "ChakraProvider",
+      "Field.Root",
+      "Field.ErrorText",
+      "Input",
+      "Dialog.Root",
+      "Dialog.Positioner",
+      "Menu.Item",
+      "Collapsible.Content",
+      "LocaleProvider",
+      "createSystem",
+      "defineConfig"
+    ],
+    "export_exit": 0,
+    "export_output": "Pass"
+  },
+  {
+    "profile": "heroui",
+    "snippet_sha256": "6ada13dacbc67a3543d29da5315f7ac298f54429470a3e5184f0642ff928ccb2",
+    "tsconfig": {
+      "target": "ES2022",
+      "module": "ESNext",
+      "moduleResolution": "Bundler",
+      "jsx": "react-jsx",
+      "lib": [
+        "ES2022",
+        "DOM",
+        "DOM.Iterable"
+      ],
+      "types": [
+        "react"
+      ],
+      "strict": true,
+      "skipLibCheck": true,
+      "noEmit": true
+    },
+    "typecheck_command": "tsc --noEmit",
+    "typecheck_exit": 0,
+    "export_package": "@heroui/react",
+    "export_paths": [
+      "TextField",
+      "Label",
+      "Input",
+      "FieldError",
+      "Modal.Dialog",
+      "Modal.Heading",
+      "Select.Trigger",
+      "Select.Value",
+      "Select.Popover",
+      "ListBox.Item"
+    ],
+    "export_exit": 0,
+    "export_output": "Pass"
+  }
+]

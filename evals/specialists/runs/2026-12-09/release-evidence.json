@@ -1,0 +1,252 @@
+[
+  {
+    "name": "@tanstack/react-table",
+    "version": "9.3.1",
+    "source": "https://registry.npmjs.org/@tanstack%2Freact-table/9.3.1",
+    "peers": {
+      "react": ">=18"
+    },
+    "peer_metadata": {},
+    "engines": {
+      "node": ">=20"
+    },
+    "license": "MIT",
+    "integrity": "sha512-E6Ya5TnY6EaGyZYIUqig/29Lr/gJSAubQkLJFqiWkUl5nRCr0Xr9hvJot+NiRTtG+TzGxHTiqUW3bnLtQxlHug==",
+    "evidence": "installed manifest"
+  },
+  {
+    "name": "@tanstack/table-core",
+    "version": "9.3.1",
+    "source": "https://registry.npmjs.org/@tanstack%2Ftable-core/9.3.1",
+    "peers": {},
+    "peer_metadata": {},
+    "engines": {
+      "node": ">=20"
+    },
+    "license": "MIT",
+    "integrity": "sha512-zQvlxSNi2qGM3L4jh85Z6hqMfdIR5qOfD9KHOU32nuKFJGN0RlJ7UvV1lsPb1fPVhpFYI0VP3jJGxLdLDpTKjQ==",
+    "evidence": "installed manifest"
+  },
+  {
+    "name": "ag-grid-react",
+    "version": "36.3.0",
+    "source": "https://registry.npmjs.org/ag-grid-react/36.3.0",
+    "peers": {
+      "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "peer_metadata": {},
+    "engines": {},
+    "license": "MIT",
+    "integrity": "sha512-Ttpb5J7b3oun8AdzTrLnXd5iMyh/G3R1esdG3nXnrfPC4kzFsM3sD0/h/wATE3dw7MH1oEKERa7xvQ+8QLuk1A==",
+    "evidence": "installed manifest"
+  },
+  {
+    "name": "ag-grid-community",
+    "version": "36.3.0",
+    "source": "https://registry.npmjs.org/ag-grid-community/36.3.0",
+    "peers": {},
+    "peer_metadata": {},
+    "engines": {},
+    "license": "MIT",
+    "integrity": "sha512-0JRaIwE82TuOcx+upA3OnTyhDAIUDqrMxLoBib6yVON0SyfICdpOnwD4QdiT0A1lgrC8SkzLBFRst73bTREF6Q==",
+    "evidence": "installed manifest"
+  },
+  {
+    "name": "ag-grid-enterprise",
+    "version": "36.3.0",
+    "source": "https://registry.npmjs.org/ag-grid-enterprise/36.3.0",
+    "peers": {},
+    "peer_metadata": {},
+    "engines": {},
+    "license": "Commercial",
+    "integrity": "sha512-VZ1t+3MeoSFDlwMvacJbNu+A6b2gSceiaKh44c//DB4mZAMvKxsZAFCw4/51TAw/MkW5FKeVIwpUreHEemkf4g==",
+    "evidence": "published manifest"
+  },
+  {
+    "name": "@mui/x-data-grid",
+    "version": "9.19.0",
+    "source": "https://registry.npmjs.org/@mui%2Fx-data-grid/9.19.0",
+    "peers": {
+      "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@mui/system": "^7.3.0 || ^9.0.0",
+      "@mui/material": "^7.3.0 || ^9.0.0",
+      "@emotion/react": "^11.9.0",
+      "@emotion/styled": "^11.8.1"
+    },
+    "peer_metadata": {
+      "@emotion/react": {
+        "optional": true
+      },
+      "@emotion/styled": {
+        "optional": true
+      }
+    },
+    "engines": {},
+    "license": "MIT",
+    "integrity": "sha512-nko0LlvOPYJ2zPNya5se2L07t8pO0Ur9CI4U/KNbfmo1tl7YH+PYceKp1DR65C58NQIxNe0g7yMz9580EOxXqA==",
+    "evidence": "published manifest and tarball declaration package/DataGrid/DataGrid.d.ts"
+  },
+  {
+    "name": "@mui/x-date-pickers",
+    "version": "9.19.0",
+    "source": "https://registry.npmjs.org/@mui%2Fx-date-pickers/9.19.0",
+    "peers": {
+      "dayjs": "^1.10.7",
+      "luxon": "^3.0.2",
+      "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "moment": "^2.29.4",
+      "date-fns": "^2.25.0 || ^3.2.0 || ^4.0.0",
+      "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@mui/system": "^7.3.0 || ^9.0.0",
+      "moment-hijri": "^2.1.2 || ^3.0.0",
+      "@mui/material": "^7.3.0 || ^9.0.0",
+      "@emotion/react": "^11.9.0",
+      "moment-jalaali": "^0.7.4 || ^0.8.0 || ^0.9.0 || ^0.10.0",
+      "@emotion/styled": "^11.8.1",
+      "date-fns-jalali": "^2.13.0-0 || ^3.2.0-0 || ^4.0.0-0"
+    },
+    "peer_metadata": {
+      "dayjs": {
+        "optional": true
+      },
+      "luxon": {
+        "optional": true
+      },
+      "moment": {
+        "optional": true
+      },
+      "date-fns": {
+        "optional": true
+      },
+      "moment-hijri": {
+        "optional": true
+      },
+      "@emotion/react": {
+        "optional": true
+      },
+      "moment-jalaali": {
+        "optional": true
+      },
+      "@emotion/styled": {
+        "optional": true
+      },
+      "date-fns-jalali": {
+        "optional": true
+      }
+    },
+    "engines": {},
+    "license": "MIT",
+    "integrity": "sha512-lWYm4nzKpFe2Q1UPQxcTKGOo4ycqoHsak/h/sqnOMqAFxuM+e9IbwW/OBX7hyEqqFnjhTlqCtLFYjZs+d+AkFg==",
+    "evidence": "installed manifest"
+  },
+  {
+    "name": "@mui/x-charts",
+    "version": "9.19.0",
+    "source": "https://registry.npmjs.org/@mui%2Fx-charts/9.19.0",
+    "peers": {
+      "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@mui/system": "^7.3.0 || ^9.0.0",
+      "@mui/material": "^7.3.0 || ^9.0.0",
+      "@emotion/react": "^11.9.0",
+      "@emotion/styled": "^11.8.1"
+    },
+    "peer_metadata": {
+      "@emotion/react": {
+        "optional": true
+      },
+      "@emotion/styled": {
+        "optional": true
+      }
+    },
+    "engines": {},
+    "license": "MIT",
+    "integrity": "sha512-G9taGH+jt1quk/+Mvq3o4jfDBgpv5e6yFPgJEu+Uque60uTwD3D29yRJJ3DetaLM17ySB7GwmxJR2F11mM4RbQ==",
+    "evidence": "published manifest and tarball declaration package/LineChart/LineChart.d.ts"
+  },
+  {
+    "name": "@mui/x-tree-view",
+    "version": "9.19.0",
+    "source": "https://registry.npmjs.org/@mui%2Fx-tree-view/9.19.0",
+    "peers": {
+      "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@mui/system": "^7.3.0 || ^9.0.0",
+      "@mui/material": "^7.3.0 || ^9.0.0",
+      "@emotion/react": "^11.9.0",
+      "@emotion/styled": "^11.8.1"
+    },
+    "peer_metadata": {
+      "@emotion/react": {
+        "optional": true
+      },
+      "@emotion/styled": {
+        "optional": true
+      }
+    },
+    "engines": {},
+    "license": "MIT",
+    "integrity": "sha512-Lzwx21M/BA0r7YJEzQJqJZNgJtb/aDMDzUnhBoifZ/GUOb81Qx4+xhLmkFdjMpphwd+KNuTV2mZnmwYFao8iSQ==",
+    "evidence": "published manifest and tarball declaration package/RichTreeView/RichTreeView.d.ts"
+  },
+  {
+    "name": "recharts",
+    "version": "3.11.3",
+    "source": "https://registry.npmjs.org/recharts/3.11.3",
+    "peers": {
+      "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-is": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@types/react": "*"
+    },
+    "peer_metadata": {
+      "@types/react": {
+        "optional": true
+      }
+    },
+    "engines": {
+      "node": ">=18"
+    },
+    "license": "MIT",
+    "integrity": "sha512-W/ofl60Bw7Catpq1RkAHqHTbYCddYj4zDno/ay4HOy4vYd3rvD+RmwFifNbs3XaU5s8Exbv2w5iLERBeCCrLeQ==",
+    "evidence": "installed manifest"
+  },
+  {
+    "name": "react-is",
+    "version": "19.3.1",
+    "source": "https://registry.npmjs.org/react-is/19.3.1",
+    "peers": {},
+    "peer_metadata": {},
+    "engines": {},
+    "license": "MIT",
+    "integrity": "sha512-RRieF6IyxQBkcK6pP8xOHprLTPW6QjRkbGdImtqNme+/hYVwCZkLQLdlZGOhUqXwkS9IEynaGvPJtv6XB/cz0Q==",
+    "evidence": "installed manifest"
+  },
+  {
+    "name": "motion",
+    "version": "15.0.2",
+    "source": "https://registry.npmjs.org/motion/15.0.2",
+    "peers": {
+      "react": "^18.0.0 || ^19.0.0",
+      "remix": "^3.1.0",
+      "react-dom": "^18.0.0 || ^19.0.0"
+    },
+    "peer_metadata": {
+      "react": {
+        "optional": true
+      },
+      "remix": {
+        "optional": true
+      },
+      "react-dom": {
+        "optional": true
+      }
+    },
+    "engines": {},
+    "license": "MIT",
+    "integrity": "sha512-rMvRwalAK0f36b/6QJKeGQIPTJrkqt54+Nf2bXsxouavWMt7T+bRvWe7k43do1S+GXYWINNHkOuAUGRNXF5fhg==",
+    "evidence": "installed manifest"
+  }
+]

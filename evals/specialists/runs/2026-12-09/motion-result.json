@@ -1,0 +1,23 @@
+{
+  "chromium": "159.0.8154.6",
+  "results": [
+    {
+      "reducedMotion": "no-preference",
+      "sawDisplacedFrame": true,
+      "finalRows": [
+        "Chalk",
+        "Ochre"
+      ],
+      "focus": "Restore Slate"
+    },
+    {
+      "reducedMotion": "reduce",
+      "sawDisplacedFrame": false,
+      "finalRows": [
+        "Chalk",
+        "Ochre"
+      ],
+      "focus": "Restore Slate"
+    }
+  ]
+}

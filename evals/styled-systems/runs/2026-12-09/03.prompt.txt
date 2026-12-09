@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The inspection notes below are the project input. Give the maintainer the requested decision and concrete checks. Work with this workspace and the supplied facts. Do not edit files or install packages.
+
+## 03 · Ant Design dispatch board
+
+Our dispatch board uses antd 6.7.3 on React and DOM 19.3.1 under ConfigProvider and App. Operators edit a route code on a paginated, server-filtered table. Rows use stable shipment IDs. A rejected edit must preserve the draft and row selection. Successful saves currently show a message outside our compact dark theme. Specify the form, table, feedback and portal integration and checks. Keep our server queries and translated labels.

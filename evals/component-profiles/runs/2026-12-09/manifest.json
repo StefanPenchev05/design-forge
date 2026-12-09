@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Europe/Luxembourg",
+  "base_commit": "b82237865499a674a1dab2c83b0d72ba9a9ebf5f",
+  "codex_version": "0.174.0-alpha.17",
+  "model": "gpt-6.2-astra",
+  "reasoning_effort": "medium",
+  "sandbox": "read-only",
+  "approval_policy": "on-request",
+  "timeout_seconds_per_case": 180,
+  "concurrent_sessions_max": 2,
+  "runs": [
+    {
+      "case": "02",
+      "skill_tree": "1f75ecbc8d6452637bc918b5ec9e504a1732d492",
+      "input_tree": "50d6a172ca452fb9c69e7f418e0c9dd712554c24",
+      "brief_sha256": "2eb71d4d18b4f2b510a64a68407efe18f1f04f478ee33f6c40050bc4558d2d7e",
+      "prompt_sha256": "2f32290f8dbf734f8e309c6f44bf155cf67bb12356bd687c20e77f258e83db23",
+      "exit": 0,
+      "elapsed_seconds": 19.9,
+      "unchanged": true,
+      "prompt": "02-base.prompt.txt",
+      "answer": "02-base.answer.txt",
+      "answer_sha256": "0fb7c68e7e154d93ae76b9f2a2ff59d883d7c0eb1fa35de543c54ca7866844bc",
+      "thread_id": "01a2580f-ae95-7b22-83b7-158c98e687d2",
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/components.md .agents/skills/ui-architect/references/libraries/README.md'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"' | rg 'AGENTS.md|base-ui|IconAction|package.json|receipt'\"",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/libraries/base-ui.md'",
+          "exit": 0
+        }
+      ],
+      "cli_diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ]
+    },
+    {
+      "case": "03",
+      "skill_tree": "1f75ecbc8d6452637bc918b5ec9e504a1732d492",
+      "input_tree": "50d6a172ca452fb9c69e7f418e0c9dd712554c24",
+      "brief_sha256": "c10dae33c326bc3803d6262e1a79c7c481ab1ac1a85fbc91adb515acb0f3c83b",
+      "prompt_sha256": "dfd1d590ec31234f217658fb9b05117a12238f620cde0283d59ce6e35340b4c4",
+      "exit": 0,
+      "elapsed_seconds": 23.7,
+      "unchanged": true,
+      "prompt": "03-date.prompt.txt",
+      "answer": "03-date.answer.txt",
+      "answer_sha256": "9296b2f1b86c13344e410a8c328a718c0dd031fa8bfc2fe99ec1e3a341bb46bf",
+      "thread_id": "01a2580f-ae95-73f1-b038-3c4b7751cc14",
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"' | head -180\"",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/libraries/{README,react-aria}.md'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/assets/fixtures/react-aria/{pickup.tsx,pickup.spec.ts,README.md}'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/{creative-discovery,prompt-recipes,access-and-forms,design-contract}.md'",
+          "exit": 0
+        }
+      ],
+      "cli_diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ]
+    },
+    {
+      "case": "04",
+      "skill_tree": "1f75ecbc8d6452637bc918b5ec9e504a1732d492",
+      "input_tree": "50d6a172ca452fb9c69e7f418e0c9dd712554c24",
+      "brief_sha256": "38607c1502385d5c78ecbc748ba30a86c528c3c8eae366df6e6845e01d1d9fe6",
+      "prompt_sha256": "95aaf21687b72916bb8faebe80d6dcb316a73179e477ad9651ec25c7ccdd8736",
+      "exit": 0,
+      "elapsed_seconds": 21.8,
+      "unchanged": true,
+      "prompt": "04-update.prompt.txt",
+      "answer": "04-update.answer.txt",
+      "answer_sha256": "5bf913ebe9d542f4bfb15490bedf7a830bbbc5ee707fdd061d7dc38f442bb31d",
+      "thread_id": "01a2580f-fc59-72c1-8253-ba88c6000a7e",
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"'\"",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/libraries/shadcn.md'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/prompt-recipes.md'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/libraries/README.md'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/components.md'",
+          "exit": 0
+        }
+      ],
+      "cli_diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ]
+    },
+    {
+      "case": "05",
+      "skill_tree": "1f75ecbc8d6452637bc918b5ec9e504a1732d492",
+      "input_tree": "50d6a172ca452fb9c69e7f418e0c9dd712554c24",
+      "brief_sha256": "1faccffb14eefd5ca692d7b324b8b9c00940c9c2218d7edeb092f9d36b5e5acd",
+      "prompt_sha256": "e24f486e564cd6f0cb5cfcc313c7b3a13a9657cc335b266b0c34d2d168d0ad52",
+      "exit": 0,
+      "elapsed_seconds": 11.9,
+      "unchanged": true,
+      "prompt": "05-native.prompt.txt",
+      "answer": "05-native.answer.txt",
+      "answer_sha256": "1e7c63655bed94447696275e67bcc0c268741741087587dce75acd5794f7a402",
+      "thread_id": "01a25810-0b24-70d3-87d6-7a7a181acf06",
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/components.md'",
+          "exit": 0
+        },
+        {
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.agents/**'\"' -g '\"'!.git/**'\"'\"",
+          "exit": 1
+        }
+      ],
+      "cli_diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ]
+    }
+  ]
+}

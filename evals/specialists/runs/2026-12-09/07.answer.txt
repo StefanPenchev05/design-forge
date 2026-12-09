@@ -1,0 +1,18 @@
+Use the locked `motion` 15.0.2 through `motion/react`. Keep the tray’s existing order, controls and theme. The caller should commit each command immediately. Motion’s job is to help the user follow a sample from its old position to its new one.
+
+| Contract | Maintainer guidance |
+|---|---|
+| Identity and layout | Render samples in domain order. Give each row `key={sample.id}` and reuse that ID on restore. An index key would attach row state to a slot as samples move. Use `layout="position"` on the row to animate surviving samples to their new positions. |
+| Presence | Keep one `AnimatePresence initial={false}` mounted around the directly keyed rows, including when the tray becomes empty. Allow exits and new layout changes to overlap. A removed row may fade briefly after it leaves the domain list. |
+| Interruption | Accept reorder, remove and restore while motion is running. On restore, render the same key with an explicit present target such as `animate={{ opacity: 1 }}` so a partial fade can reverse. Derive membership exclusively from the caller’s current state. An old exit callback must never delete a restored sample or move focus. |
+| Focus | Keep persistent reorder controls outside the exiting subtree and preserve their DOM identity. If the focused control survives, leave focus there. If its row is removed, transfer focus before making that row inert. Use the equivalent control on the next surviving row, then the previous row, then a persistent tray control when empty. Use `useIsPresent()` to make an exiting row `inert` and hidden from assistive technology immediately. Opacity alone leaves controls interactive. Restoring a sample should leave focus with the user’s current control. |
+| Reduced motion | Use `useReducedMotion()` to disable layout movement and skip the entry/exit fade. The same command should produce the same order, available controls and focus destination immediately. Preserve the existing theme’s visible focus indicator in both modes. |
+
+**Acceptance checks**
+
+1. **Ordinary motion.** Start with three distinct samples. Focus a reorder control and activate it by keyboard. Check that the live rows immediately match the caller’s new order and `document.activeElement` is still the same control. Sample a frame during the transition and another after settling. A moved row should be displaced in the first and aligned with its final slot in the second.
+2. **Interrupted exit.** Remove the middle sample, restore it before its fade finishes, then reorder again. Verify the controls accept every command during motion. After the original exit would have finished, assert the exact expected ID sequence, one row per ID, full opacity on the restored row and focus still on the surviving control.
+3. **Focus during removal.** Remove a row containing focus. Check the fallback immediately, then Tab and Shift+Tab while the old row is still visible. Its controls must be absent from keyboard navigation and the accessibility tree, and clicking its fading content must not activate it. Repeat with the last row, then restore it and verify focus stays on the persistent control.
+4. **Reduced motion.** Emulate `prefers-reduced-motion: reduce` and repeat all three sequences. On the first painted frame after each command, check final row positions and full opacity for live samples, with no visible exit remnant. Apply the same order, uniqueness and focus assertions.
+
+The workspace’s Motion profile reports a passing isolated Chromium example with these exact React/DOM and Motion versions. The tray itself was unavailable, so its focus regression and the checks above remain unverified.

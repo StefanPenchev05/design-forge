@@ -1,0 +1,9 @@
+Change only the returns caller. Remove the error ID from the wrapper’s description prop. If it is the prop’s only value, omit the prop and use the default, as the exchange caller does. Preserve any help-text IDs. The shared field already associates the visible error with the input.
+
+Verify with the same screen reader and browser throughout:
+
+1. Before the change, submit returns with the field empty and focus the invalid input. Confirm the reported double announcement of “Required.”
+2. After the change, repeat those steps. Confirm “Required” is announced once and the error ID appears once in the input’s `aria-describedby`. Check that the label and any help text are still associated. Enter a valid value and revalidate to confirm the error reference clears.
+3. Repeat the empty-field check on exchange. Expect one announcement there as well.
+
+The diagnosis comes from the supplied inspection notes. These runtime checks are pending.

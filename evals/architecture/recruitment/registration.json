@@ -1,0 +1,21 @@
+{
+  "comparator": "00b964f9d8a3cb844ff9fbc0bef5417df41410c7",
+  "condition": "one full-skill recruitment source delivery",
+  "artifacts_sha256": {
+    "evals/architecture/recruitment/protocol.md": "14432402e1f1d8d4da0ab6a8b2a3b8fc43767f2b8403c2543744ff8b50018eb3",
+    "evals/architecture/recruitment/repeat.py": "cbe75a6f2e9c706e2a11619a2116ce24bcdc647d8ddc1e1448c8516b1ea2dd29",
+    "evals/architecture/recruitment/records.mjs": "fa06dec16c064e690a636e10a5014312b2df469ff3b4b542adc37feea3eb4e1e",
+    "evals/integrated/run.py": "8b6df0b76e80ae1853e8924debaaf4db118d2e5989d4dd27dc45acb14cd42a54",
+    "evals/integrated/inputs.py": "1c3897091890b3b2d9b264b7700c6f134c7aa4d51e46f27677cdc9b6175ed7e9",
+    "evals/integrated/preflight.py": "9fd67bad82b63c9ebea885afb6103a7a81b538d1946a9355070ad5aee1b30522",
+    "evals/integrated/telemetry.py": "ff2a865f43a8b33d3fdec3e0b33aded9661349282d270ffd331acff1d2d28ddf",
+    "evals/integrated/cli.py": "2efca2a5478ae7603400366094a266221371f93240951373e1d4880b9954ea88",
+    "evals/integrated/reviewer.mjs": "6b381115c9cc4a0c00379b5d09bd8b5ed55a8936c367a886940d527b0ea7b773",
+    "evals/integrated/supplement.mjs": "9efee19a825add95ec2660c5ef2ab96c2b333f653c2518e656a64a4280a74364",
+    "evals/integrated/inspect_controls.mjs": "23d4b3f6f659dacca48bfde006f50d84fdfb747efb4f6187938a76331e5bc04e",
+    "evals/integrated/criteria.md": "f0e6b0c5c630bb991bffcc000e3b7bdaa51fb9ef2fe3b4c9fca18cfcf2855a1b",
+    "evals/integrated/results/recruitment-D/prompt.txt": "ab2c3ad7a379dbfd827021b7c8095d818ab4fa0cb9a8c87b380049332280eb20",
+    "evals/integrated/results/recruitment-D/answer.json": "09ad910cab3517001572748465bb6eb665b163ba81c883367d0c42d15e5f2c97",
+    "evals/architecture/recruitment/source-graph.mjs": "f353a7b2a0ee42698f3d2fced72351823a9c6d1a148bd491cb688084e503ce53"
+  }
+}

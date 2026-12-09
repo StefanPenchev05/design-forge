@@ -1,0 +1,60 @@
+{
+  "storage": [
+    {
+      "payload": [
+        "Mira Calder"
+      ],
+      "mira": false,
+      "unrelated": false,
+      "visibleResult": [
+        "0 candidates"
+      ]
+    },
+    {
+      "payload": [
+        "mira-calder"
+      ],
+      "mira": true,
+      "unrelated": false,
+      "visibleResult": [
+        "1 candidate"
+      ]
+    },
+    {
+      "payload": [
+        "mira-calder",
+        "Mira Calder",
+        "unknown",
+        "mira-calder"
+      ],
+      "mira": true,
+      "unrelated": false,
+      "visibleResult": [
+        "1 candidate"
+      ]
+    }
+  ],
+  "focus": [
+    {
+      "width": 320,
+      "immediate": true,
+      "afterTwoFrames": true,
+      "query": "Mira",
+      "open": false
+    },
+    {
+      "width": 768,
+      "immediate": true,
+      "afterTwoFrames": true,
+      "query": "Mira",
+      "open": false
+    },
+    {
+      "width": 1440,
+      "immediate": true,
+      "afterTwoFrames": true,
+      "query": "Mira",
+      "open": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "reason": "Omit shell output containing third-party package source or metadata.",
+  "original_events_sha256": "9ade7d3a6c787229cc831fa3cea3996ca6058fb447f2945b49ff10fa523f3ad9",
+  "published_events_sha256": "57f151276f37b202850106b0fda77ceef1cb02956761dccea1c2a6aa0803977d",
+  "omitted_stdout": {
+    "item_7": {
+      "bytes": 969,
+      "sha256": "674bfc6b835efce3413434940a8ebf320356f12968b27918bbf122ad1c1bf2d4",
+      "command": "/bin/zsh -lc 'cat node_modules/@fontsource-variable/inter/wght.css | tail -14; cat index.html'"
+    }
+  }
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "name": "@mantine/core",
+    "version": "9.9.0",
+    "source": "https://registry.npmjs.org/@mantine%2fcore/9.9.0",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-QRuoRhZRNeR60hzvaIKSz09b6+Js0YpXqt8kWP0jkPqLpDTWjoV1BHjZ83Ve5MvuDu6xDarogp+tzO1UQWPjtw==",
+    "engines": {},
+    "peers": {
+      "react": "^19.2.0",
+      "react-dom": "^19.2.0",
+      "@mantine/hooks": "9.9.0"
+    },
+    "peer_metadata": {}
+  },
+  {
+    "name": "@mantine/hooks",
+    "version": "9.9.0",
+    "source": "https://registry.npmjs.org/@mantine%2fhooks/9.9.0",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-GQ5muAl/8SWRuh1muuV7r2Nb90m1BKs+41Q/7ggRZTu+/x5+YR/sJYb4EyfShZwCpcVtNENA0qTyRED/d2lG4w==",
+    "engines": {},
+    "peers": {
+      "react": "^19.2.0"
+    },
+    "peer_metadata": {}
+  },
+  {
+    "name": "@mui/material",
+    "version": "9.6.0",
+    "source": "https://registry.npmjs.org/@mui%2fmaterial/9.6.0",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-9nWGE9z2fqHBbf66jrC++VyoK74Hpts7g1k95yCOTHhY6mib4YnYYX74vILoJEapCpfZ6gNNa8EE5jLF9Xhefg==",
+    "engines": {},
+    "peers": {
+      "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@types/react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@emotion/react": "^11.5.0",
+      "@emotion/styled": "^11.3.0",
+      "@mui/material-pigment-css": "^9.6.0"
+    },
+    "peer_metadata": {
+      "@types/react": {
+        "optional": true
+      },
+      "@emotion/react": {
+        "optional": true
+      },
+      "@emotion/styled": {
+        "optional": true
+      },
+      "@mui/material-pigment-css": {
+        "optional": true
+      }
+    }
+  },
+  {
+    "name": "@emotion/react",
+    "version": "11.14.0",
+    "source": "https://registry.npmjs.org/@emotion%2freact/11.14.0",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-O000MLDBDdk/EohJPFUqvnp4qnHeYkVP5B0xEG0D/L7cOKP9kefu2DXn8dj74cQfsEzUqh+sr1RzFqiL1o+PpA==",
+    "engines": {},
+    "peers": {
+      "react": ">=16.8.0"
+    },
+    "peer_metadata": {
+      "@types/react": {
+        "optional": true
+      }
+    }
+  },
+  {
+    "name": "@emotion/styled",
+    "version": "11.14.1",
+    "source": "https://registry.npmjs.org/@emotion%2fstyled/11.14.1",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-qEEJt42DuToa3gurlH4Qqc1kVpNq8wO8cJtDzU46TjlzWjDlsVyevtYCRijVq3SrHsROS+gVQ8Fnea108GnKzw==",
+    "engines": {},
+    "peers": {
+      "react": ">=16.8.0",
+      "@emotion/react": "^11.0.0-rc.0"
+    },
+    "peer_metadata": {
+      "@types/react": {
+        "optional": true
+      }
+    }
+  },
+  {
+    "name": "antd",
+    "version": "6.7.3",
+    "source": "https://registry.npmjs.org/antd/6.7.3",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-jNrCWpwsnRCVqZIgMpL/sVrk+ceXzTZ7/x3MetuqAVjWFsiPbc9QWn16jCGZz2U/Xgq+Lyq+kWzO60+B2Jlf5w==",
+    "engines": {},
+    "peers": {
+      "react": ">=18.0.0",
+      "react-dom": ">=18.0.0"
+    },
+    "peer_metadata": {}
+  },
+  {
+    "name": "@chakra-ui/react",
+    "version": "3.38.0",
+    "source": "https://registry.npmjs.org/@chakra-ui%2freact/3.38.0",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-efRtfYR7jntc/UF0Xzh4v2vsoMKIXP8s+AdLgZa5uFhYYAGaWIQJL4QbrfRFaotbtJuLKOuxB5VUl5aMb7Lp0A==",
+    "engines": {},
+    "peers": {
+      "react": ">=18",
+      "react-dom": ">=18",
+      "@emotion/react": ">=11"
+    },
+    "peer_metadata": {}
+  },
+  {
+    "name": "@heroui/react",
+    "version": "3.2.9",
+    "source": "https://registry.npmjs.org/@heroui%2freact/3.2.9",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-VNsZQaLj8k8hF14hjiwU6+n5VD97wYOV09Z4VohVRR8RAPGSVu6wy1Ux/vjvB08si4J44BC0olkox4FPbCw1hA==",
+    "engines": {},
+    "peers": {
+      "react": ">=19.0.0",
+      "react-dom": ">=19.0.0",
+      "react-aria": "^3.54.0",
+      "tailwindcss": ">=4.0.0",
+      "react-aria-components": "^1.23.0",
+      "@internationalized/date": "^3.12.4"
+    },
+    "peer_metadata": {}
+  },
+  {
+    "name": "@heroui/styles",
+    "version": "3.2.9",
+    "source": "https://registry.npmjs.org/@heroui%2fstyles/3.2.9",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-I7ZCsPuKj/8YansEWbssP2h6ta9YKUSXOiP5CIXjwcYTvcmMMXdI6cprwzyxquV6VdzgQR92+4NI5GMEo4v3Rg==",
+    "engines": {},
+    "peers": {
+      "tailwindcss": ">=4.0.0"
+    },
+    "peer_metadata": {}
+  },
+  {
+    "name": "react-aria",
+    "version": "3.54.0",
+    "source": "https://registry.npmjs.org/react-aria/3.54.0",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-i87UGNJbmto2Zz2ZNxWqnU1ajuR33K4FixxaYGl/BbkluBlllj0xRhz4S6F0+N5846NTbONquF0OytIaBeGQJA==",
+    "engines": {},
+    "peers": {
+      "react": "^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1",
+      "react-dom": "^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1",
+      "@types/react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "peer_metadata": {
+      "@types/react": {
+        "optional": true
+      }
+    }
+  },
+  {
+    "name": "react-aria-components",
+    "version": "1.23.0",
+    "source": "https://registry.npmjs.org/react-aria-components/1.23.0",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-l/GI0pZalvQd2c6CwiTHU0JeTg+3LWAOUmj76cU+AsuX0su1ACts9N8JDhMNoK9Jigo5ShK2pradxNwoTnTWVg==",
+    "engines": {},
+    "peers": {
+      "react": "^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1",
+      "react-dom": "^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1",
+      "@types/react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "peer_metadata": {
+      "@types/react": {
+        "optional": true
+      }
+    }
+  },
+  {
+    "name": "@internationalized/date",
+    "version": "3.12.4",
+    "source": "https://registry.npmjs.org/@internationalized%2fdate/3.12.4",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-M1dEn4c1U1HsSlaVR8upZtSqvXrTkHDfv18H01uCSJyjVLDxnBR38v/fMxecmlwXKR4i9HeZcmgQAPE6A+aGJQ==",
+    "engines": {},
+    "peers": {},
+    "peer_metadata": {}
+  },
+  {
+    "name": "tailwindcss",
+    "version": "4.3.5",
+    "source": "https://registry.npmjs.org/tailwindcss/4.3.5",
+    "checked_against_installed_manifest": true,
+    "integrity": "sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==",
+    "engines": {},
+    "peers": {},
+    "peer_metadata": {}
+  },
+  {
+    "name": "@mantine/form",
+    "version": "9.9.0",
+    "source": "https://registry.npmjs.org/@mantine%2fform/9.9.0",
+    "checked_against_installed_manifest": false,
+    "integrity": "sha512-O5kTUjYLfqgDNrORwp8oQYP5jb5RQNOQLi6nC9tn+1ZqD2n4G9x80B9Z7W1/kcJqBajRF3KMyHIa3UHcwwmhug==",
+    "engines": {},
+    "peers": {
+      "react": "^19.2.0"
+    },
+    "peer_metadata": {}
+  },
+  {
+    "name": "@mantine/dates",
+    "version": "9.9.0",
+    "source": "https://registry.npmjs.org/@mantine%2fdates/9.9.0",
+    "checked_against_installed_manifest": false,
+    "integrity": "sha512-ycf5FY/J+f8KIhNFjFXIIQqeaYnFaAEnRuj/c1aE9QqA9QFdFH4NIb6qgqqxxNbTaBLU4TIK9ld25CF5owfgxw==",
+    "engines": {},
+    "peers": {
+      "dayjs": ">=1.0.0",
+      "react": "^19.2.0",
+      "react-dom": "^19.2.0",
+      "@mantine/core": "9.9.0",
+      "@mantine/hooks": "9.9.0"
+    },
+    "peer_metadata": {}
+  },
+  {
+    "name": "@chakra-ui/react",
+    "version": "2.10.9",
+    "source": "https://registry.npmjs.org/@chakra-ui%2freact/2.10.9",
+    "checked_against_installed_manifest": false,
+    "integrity": "sha512-lhdcgoocOiURwBNR3L8OioCNIaGCZqRfuKioLyaQLjOanl4jr0PQclsGb+w0cmito252vEWpsz2xRqF7y+Flrw==",
+    "engines": {},
+    "peers": {
+      "react": ">=18",
+      "react-dom": ">=18",
+      "framer-motion": ">=4.0.0",
+      "@emotion/react": ">=11",
+      "@emotion/styled": ">=11"
+    },
+    "peer_metadata": {}
+  },
+  {
+    "name": "@heroui/react",
+    "version": "3.0.0",
+    "source": "https://registry.npmjs.org/@heroui%2freact/3.0.0",
+    "checked_against_installed_manifest": false,
+    "integrity": "sha512-06+/ND66C7QgTfa/Y2UvSaGdB42/dN3KE0vJmVF6IQs30MoBl48emodtDtX0W3g8WgQEeujWxJF0CHRz1+37kw==",
+    "engines": {},
+    "peers": {
+      "react": ">=19.0.0",
+      "react-dom": ">=19.0.0",
+      "tailwindcss": ">=4.0.0"
+    },
+    "peer_metadata": {}
+  }
+]

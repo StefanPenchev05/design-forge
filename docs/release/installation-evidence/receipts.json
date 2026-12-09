@@ -1,0 +1,172 @@
+{
+  "screen": {
+    "package_commit": "3c7cc8400b2a4eeb1cf0ab2aa34df640010f9a4b",
+    "prompt": "Use $design-forge to implement one bounded new screen for our Parcel room. The existing homepage links to stock.html. On that screen let a clerk filter the three local paper records by case-insensitive partial name, read each weight in gsm, clear an empty search and return to the homepage. Preserve the existing style and use the existing papers.json as the data source. Use relevant screen and data guidance. Deliver only the complete new stock.html source as the html property. The reviewer will save that source and exercise the real page in Chromium. Do not edit the installed skill, install dependencies, or access external services.",
+    "catalog": [
+      {
+        "name": "design-forge",
+        "locator": "<consumer>/.agents/skills/design-forge/SKILL.md",
+        "before_request": true
+      }
+    ],
+    "injection": [
+      {
+        "locator": "package/SKILL.md",
+        "sha256": "dec514d70ed5b8830f9bde2ecbca56c31e0dfa7c3a79fec1d4b0105e24a3fe58"
+      }
+    ],
+    "environment": {
+      "cwd_matches": true,
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "sandbox": "read-only",
+      "approval": "on-request"
+    },
+    "lead_usage": {
+      "input_tokens": 100212,
+      "cached_input_tokens": 72832,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1478,
+      "reasoning_output_tokens": 0
+    },
+    "answer_sha256": "93c66e9c207fcf9a5c8c42cd5cfe7a0c42232d24baafb816693fe3d66c64f219",
+    "child_usage": [],
+    "lead_shell_commands": 7
+  },
+  "direction": {
+    "package_commit": "3c7cc8400b2a4eeb1cf0ab2aa34df640010f9a4b",
+    "prompt": "Use $design-forge for a substantial creative direction exercise. Design a first-time volunteer exhibit about Dockline tide markers from materials.txt. Our aim is for a visitor to identify the Pier Four marker without mistaking the second shadow for another marker. Use the actual design researcher and a separate design director if this host supplies delegation. Use only our local materials as research evidence. Compare two genuinely different directions, select one, and give the implementation lead a concise design contract including one phone task that could disprove the choice. This exercise ends with the direction. No code changes, new assets or internet research.",
+    "catalog": [
+      {
+        "name": "design-forge",
+        "locator": "<consumer>/.agents/skills/design-forge/SKILL.md",
+        "before_request": true
+      }
+    ],
+    "injection": [
+      {
+        "locator": "package/SKILL.md",
+        "sha256": "dec514d70ed5b8830f9bde2ecbca56c31e0dfa7c3a79fec1d4b0105e24a3fe58"
+      }
+    ],
+    "environment": {
+      "cwd_matches": true,
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "sandbox": "read-only",
+      "approval": "on-request"
+    },
+    "lead_usage": {
+      "input_tokens": 228215,
+      "cached_input_tokens": 211200,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1247,
+      "reasoning_output_tokens": 43
+    },
+    "answer_sha256": "17c37f76e595f154fc90ccaf75f3a43b5ba2e96aed028474deb72fafd60a6280",
+    "child_usage": [
+      {
+        "role": "/root/design_researcher",
+        "usage": {
+          "input_tokens": 47820,
+          "cached_input_tokens": 22656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 433,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 48253
+        },
+        "duration_ms": 12881
+      },
+      {
+        "role": "/root/design_director",
+        "usage": {
+          "input_tokens": 68941,
+          "cached_input_tokens": 67328,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 525,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 69466
+        },
+        "duration_ms": 15542
+      }
+    ],
+    "lead_shell_commands": 4
+  },
+  "final": {
+    "package_commit": "9ec5f6b535da2fcd52ecbf405f4b42c665227cfd",
+    "prompt": "Use $design-forge. I have an existing working application and need a single new destination to find papers by stock name. From the installed package, give the exact relative path and matching recipe heading to use, plus the filename of the local distribution notice. Stop at that routing decision.",
+    "catalog": [
+      {
+        "name": "design-forge",
+        "locator": "<consumer>/.agents/skills/design-forge/SKILL.md",
+        "before_request": true
+      }
+    ],
+    "injection": [
+      {
+        "locator": "package/SKILL.md",
+        "sha256": "dec514d70ed5b8830f9bde2ecbca56c31e0dfa7c3a79fec1d4b0105e24a3fe58"
+      }
+    ],
+    "environment": {
+      "cwd_matches": true,
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "sandbox": "read-only",
+      "approval": "on-request"
+    },
+    "lead_usage": {
+      "input_tokens": 72084,
+      "cached_input_tokens": 61440,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 175,
+      "reasoning_output_tokens": 0
+    },
+    "answer_sha256": "76bf44f4a4226b820cfc0a6eb88f5c9f910161b427fcfd8192f8e88d17e82d72",
+    "child_usage": [],
+    "lead_shell_commands": 3
+  },
+  "browser": {
+    "engine": "159.0.8154.6",
+    "states": [
+      {
+        "width": 320,
+        "retryAfter503": true,
+        "clearRestoresFocus": true,
+        "threeNamesAndWeights": true,
+        "partialCaseInsensitive": true,
+        "emptyAndClear": true,
+        "keyboardReturn": true,
+        "overflow": 0,
+        "pageErrors": []
+      },
+      {
+        "width": 768,
+        "retryAfter503": true,
+        "clearRestoresFocus": true,
+        "threeNamesAndWeights": true,
+        "partialCaseInsensitive": true,
+        "emptyAndClear": true,
+        "keyboardReturn": true,
+        "overflow": 0,
+        "pageErrors": []
+      },
+      {
+        "width": 1440,
+        "retryAfter503": true,
+        "clearRestoresFocus": true,
+        "threeNamesAndWeights": true,
+        "partialCaseInsensitive": true,
+        "emptyAndClear": true,
+        "keyboardReturn": true,
+        "overflow": 0,
+        "pageErrors": []
+      }
+    ]
+  },
+  "cli_version": "codex-cli 0.174.0-alpha.17",
+  "evidence_sha256": {
+    "consumer.zip": "2d56d215c870bd2d577b57a2d39cf8a67698a2f1bb9a4d9f69448c169dd3fbab",
+    "stock-320.png": "1b1bb2b4ee0ee351da39b171eb762ec37a47a3bdf69a0945e8315aba7fba8327"
+  }
+}

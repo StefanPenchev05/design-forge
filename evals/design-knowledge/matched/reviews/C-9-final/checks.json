@@ -1,0 +1,1373 @@
+{
+  "kind": "editorial",
+  "widths": [
+    {
+      "width": 320,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 16,
+            "y": 16.265625,
+            "width": 288,
+            "height": 33.4375
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 16,
+            "y": 15.953125,
+            "width": 288,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 16,
+            "y": 118.21875,
+            "width": 288,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                120,
+                109
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 4.136621821177791,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the outside corners at the foot of each arch.",
+              "fg": [
+                83,
+                88,
+                79
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.746944931114275,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the feet in Proof B and trace the straight sides upwards. The extra blue on the l",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                241,
+                174,
+                131
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 6.222674019231384,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Reconstructed Proof A. At the feet of the arch, the blue ink reaches equally far beyond the orange on both outer sides.",
+              "width": 360,
+              "caption": "Proof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Reconstructed Proof B. The paper marks and blue arch match Proof A. A wider strip of blue shows at the left foot, and orange projects beyond blue at the right.",
+              "width": 360,
+              "caption": "Proof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                120,
+                109
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 4.136621821177791,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the outside corners at the foot of each arch.",
+              "fg": [
+                83,
+                88,
+                79
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.746944931114275,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the feet in Proof B and trace the straight sides upwards. The extra blue on the l",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                241,
+                174,
+                131
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 6.222674019231384,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Reconstructed Proof A. At the feet of the arch, the blue ink reaches equally far beyond the orange on both outer sides.",
+              "width": 360,
+              "caption": "Proof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Reconstructed Proof B. The paper marks and blue arch match Proof A. A wider strip of blue shows at the left foot, and orange projects beyond blue at the right.",
+              "width": 360,
+              "caption": "Proof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(36, 40, 35)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nOne arch, two inks. A slight shift between impressions leaves a clue in the print. Follow the edges to see which way the second colour moved.\n\nFirst ink · Blue\nSecond ink · Orange\nTwo pulls\n\nCompare the outside corners at the foot of each arch.\n\nProof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch.\n\nProof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue.\n\nRECONSTRUCTED PROOFS / WP-17\n\nRead the edge\n\nStart at the feet in Proof B and trace the straight sides upwards. The extra blue on the left and the overhanging orange on the right point to the same change. The second impression moved right while the paper stayed still.\n\nA single curved edge can hide the shift. Checking both straight edges gives you its direction.\n\nSECOND IMPRESSION\n3 mm →\n\nTo the right, as recorded in the ledger.\n\nSee the object record ↓\nObject record\n\nThese pulls establish direction and distance. Which press adjustment caused the shift remains unknown.\n\nObject\nWP-17 · Two-colour proof\nSupport\nUncoated stock, 180 × 240 mm\nInk order\nBlue arch first, orange arch second\nSource\nWest Pier Print Room, demonstration ledger, entry WP-17.\nThe object and source credit are fictional. Both diagrams were reconstructed for this exhibition.\nWest Pier Print Room\nBack to exhibition\n↑",
+      "reducedMotion": []
+    },
+    {
+      "width": 768,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 38.40625,
+            "y": 15.75,
+            "width": 118.03125,
+            "height": 33.4375
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 38.40625,
+            "y": 101.921875,
+            "width": 354.390625,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 38.40625,
+            "y": 492.1875,
+            "width": 259.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                120,
+                109
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 4.136621821177791,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the outside corners at the foot of each arch.",
+              "fg": [
+                83,
+                88,
+                79
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.746944931114275,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the feet in Proof B and trace the straight sides upwards. The extra blue on the l",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                241,
+                174,
+                131
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 6.222674019231384,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Reconstructed Proof A. At the feet of the arch, the blue ink reaches equally far beyond the orange on both outer sides.",
+              "width": 360,
+              "caption": "Proof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Reconstructed Proof B. The paper marks and blue arch match Proof A. A wider strip of blue shows at the left foot, and orange projects beyond blue at the right.",
+              "width": 360,
+              "caption": "Proof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                120,
+                109
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 4.136621821177791,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the outside corners at the foot of each arch.",
+              "fg": [
+                83,
+                88,
+                79
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.746944931114275,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the feet in Proof B and trace the straight sides upwards. The extra blue on the l",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                241,
+                174,
+                131
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 6.222674019231384,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Reconstructed Proof A. At the feet of the arch, the blue ink reaches equally far beyond the orange on both outer sides.",
+              "width": 360,
+              "caption": "Proof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Reconstructed Proof B. The paper marks and blue arch match Proof A. A wider strip of blue shows at the left foot, and orange projects beyond blue at the right.",
+              "width": 360,
+              "caption": "Proof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(36, 40, 35)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nOne arch, two inks. A slight shift between impressions leaves a clue in the print. Follow the edges to see which way the second colour moved.\n\nFirst ink · Blue\nSecond ink · Orange\nTwo pulls\n\nCompare the outside corners at the foot of each arch.\n\nProof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch.\n\nProof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue.\n\nRECONSTRUCTED PROOFS / WP-17\n\nRead the edge\n\nStart at the feet in Proof B and trace the straight sides upwards. The extra blue on the left and the overhanging orange on the right point to the same change. The second impression moved right while the paper stayed still.\n\nA single curved edge can hide the shift. Checking both straight edges gives you its direction.\n\nSECOND IMPRESSION\n3 mm →\n\nTo the right, as recorded in the ledger.\n\nSee the object record ↓\nObject record\n\nThese pulls establish direction and distance. Which press adjustment caused the shift remains unknown.\n\nObject\nWP-17 · Two-colour proof\nSupport\nUncoated stock, 180 × 240 mm\nInk order\nBlue arch first, orange arch second\nSource\nWest Pier Print Room, demonstration ledger, entry WP-17.\nThe object and source credit are fictional. Both diagrams were reconstructed for this exhibition.\nWest Pier Print Room\nBack to exhibition\n↑",
+      "reducedMotion": []
+    },
+    {
+      "width": 1440,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 72,
+            "y": 16.296875,
+            "width": 145.3125,
+            "height": 41.171875
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 72,
+            "y": 147.109375,
+            "width": 636.21875,
+            "height": 50.671875
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 72,
+            "y": 504.921875,
+            "width": 466.5625,
+            "height": 50.671875
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                120,
+                109
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 4.136621821177791,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the outside corners at the foot of each arch.",
+              "fg": [
+                83,
+                88,
+                79
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.746944931114275,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the feet in Proof B and trace the straight sides upwards. The extra blue on the l",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                241,
+                174,
+                131
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 6.222674019231384,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Reconstructed Proof A. At the feet of the arch, the blue ink reaches equally far beyond the orange on both outer sides.",
+              "width": 360,
+              "caption": "Proof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Reconstructed Proof B. The paper marks and blue arch match Proof A. A wider strip of blue shows at the left foot, and orange projects beyond blue at the right.",
+              "width": 360,
+              "caption": "Proof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                40,
+                35
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 13.83533335194867,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                120,
+                109
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 4.136621821177791,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "second colour",
+              "fg": [
+                166,
+                68,
+                36
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 5.587150497626088,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the outside corners at the foot of each arch.",
+              "fg": [
+                83,
+                88,
+                79
+              ],
+              "bg": [
+                248,
+                246,
+                238
+              ],
+              "ratio": 6.746944931114275,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Start at the feet in Proof B and trace the straight sides upwards. The extra blue on the l",
+              "fg": [
+                248,
+                246,
+                238
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 10.858437569297802,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                241,
+                174,
+                131
+              ],
+              "bg": [
+                24,
+                61,
+                67
+              ],
+              "ratio": 6.222674019231384,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Reconstructed Proof A. At the feet of the arch, the blue ink reaches equally far beyond the orange on both outer sides.",
+              "width": 360,
+              "caption": "Proof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Reconstructed Proof B. The paper marks and blue arch match Proof A. A wider strip of blue shows at the left foot, and orange projects beyond blue at the right.",
+              "width": 360,
+              "caption": "Proof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "Read the edge",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(36, 40, 35)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nOne arch, two inks. A slight shift between impressions leaves a clue in the print. Follow the edges to see which way the second colour moved.\n\nFirst ink · Blue\nSecond ink · Orange\nTwo pulls\n\nCompare the outside corners at the foot of each arch.\n\nProof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch.\n\nProof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue.\n\nRECONSTRUCTED PROOFS / WP-17\n\nRead the edge\n\nStart at the feet in Proof B and trace the straight sides upwards. The extra blue on the left and the overhanging orange on the right point to the same change. The second impression moved right while the paper stayed still.\n\nA single curved edge can hide the shift. Checking both straight edges gives you its direction.\n\nSECOND IMPRESSION\n3 mm →\n\nTo the right, as recorded in the ledger.\n\nSee the object record ↓\nObject record\n\nThese pulls establish direction and distance. Which press adjustment caused the shift remains unknown.\n\nObject\nWP-17 · Two-colour proof\nSupport\nUncoated stock, 180 × 240 mm\nInk order\nBlue arch first, orange arch second\nSource\nWest Pier Print Room, demonstration ledger, entry WP-17.\nThe object and source credit are fictional. Both diagrams were reconstructed for this exhibition.\nWest Pier Print Room\nBack to exhibition\n↑",
+      "reducedMotion": []
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-C1WHkwu4.css",
+      "bytes": 8388,
+      "gzip": 2794
+    },
+    {
+      "name": "index-CD8V8fYS.js",
+      "bytes": 224590,
+      "gzip": 69415
+    },
+    {
+      "name": "inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "bytes": 25960,
+      "gzip": 25988
+    },
+    {
+      "name": "inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "bytes": 18748,
+      "gzip": 18776
+    },
+    {
+      "name": "inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "bytes": 11232,
+      "gzip": 11236
+    },
+    {
+      "name": "inter-greek-wght-normal-CkhJZR-_.woff2",
+      "bytes": 18996,
+      "gzip": 19024
+    },
+    {
+      "name": "inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "bytes": 85068,
+      "gzip": 85116
+    },
+    {
+      "name": "inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "bytes": 48256,
+      "gzip": 48254
+    },
+    {
+      "name": "inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "bytes": 10252,
+      "gzip": 10275
+    }
+  ],
+  "browser": "159.0.8154.6"
+}

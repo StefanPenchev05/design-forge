@@ -1,0 +1,230 @@
+[
+  {
+    "width": 1440,
+    "appearance": "night",
+    "typography": "system-ui, sans-serif",
+    "radius": "10.4px",
+    "focus": "3px solid rgb(147, 219, 255)",
+    "heading": {
+      "foreground": "rgb(246, 243, 223)",
+      "background": "rgb(24, 39, 39)",
+      "contrast": 13.843598476260503
+    },
+    "field": {
+      "foreground": "rgb(246, 243, 223)",
+      "background": "rgb(35, 53, 53)",
+      "contrast": 11.5214624209533
+    },
+    "action": {
+      "foreground": "rgb(37, 39, 28)",
+      "background": "rgb(242, 199, 116)",
+      "contrast": 9.524135139072701
+    },
+    "error": {
+      "foreground": "rgb(255, 173, 181)",
+      "background": "rgb(35, 53, 53)",
+      "contrast": 7.289113277034534
+    },
+    "dialog": {
+      "foreground": "rgb(246, 243, 223)",
+      "background": "rgb(35, 53, 53)",
+      "contrast": 11.5214624209533
+    },
+    "dialogBounds": {
+      "x": 500,
+      "y": 353.203125,
+      "width": 440,
+      "height": 193.59375
+    }
+  },
+  {
+    "width": 320,
+    "appearance": "night",
+    "typography": "system-ui, sans-serif",
+    "radius": "10.4px",
+    "focus": "3px solid rgb(147, 219, 255)",
+    "heading": {
+      "foreground": "rgb(246, 243, 223)",
+      "background": "rgb(24, 39, 39)",
+      "contrast": 13.843598476260503
+    },
+    "field": {
+      "foreground": "rgb(246, 243, 223)",
+      "background": "rgb(35, 53, 53)",
+      "contrast": 11.5214624209533
+    },
+    "action": {
+      "foreground": "rgb(37, 39, 28)",
+      "background": "rgb(242, 199, 116)",
+      "contrast": 9.524135139072701
+    },
+    "error": {
+      "foreground": "rgb(255, 173, 181)",
+      "background": "rgb(35, 53, 53)",
+      "contrast": 7.289113277034534
+    },
+    "dialog": {
+      "foreground": "rgb(246, 243, 223)",
+      "background": "rgb(35, 53, 53)",
+      "contrast": 11.5214624209533
+    },
+    "dialogBounds": {
+      "x": 16,
+      "y": 340.796875,
+      "width": 288,
+      "height": 218.390625
+    }
+  },
+  {
+    "width": 768,
+    "appearance": "night",
+    "typography": "system-ui, sans-serif",
+    "radius": "10.4px",
+    "focus": "3px solid rgb(147, 219, 255)",
+    "heading": {
+      "foreground": "rgb(246, 243, 223)",
+      "background": "rgb(24, 39, 39)",
+      "contrast": 13.843598476260503
+    },
+    "field": {
+      "foreground": "rgb(246, 243, 223)",
+      "background": "rgb(35, 53, 53)",
+      "contrast": 11.5214624209533
+    },
+    "action": {
+      "foreground": "rgb(37, 39, 28)",
+      "background": "rgb(242, 199, 116)",
+      "contrast": 9.524135139072701
+    },
+    "error": {
+      "foreground": "rgb(255, 173, 181)",
+      "background": "rgb(35, 53, 53)",
+      "contrast": 7.289113277034534
+    },
+    "dialog": {
+      "foreground": "rgb(246, 243, 223)",
+      "background": "rgb(35, 53, 53)",
+      "contrast": 11.5214624209533
+    },
+    "dialogBounds": {
+      "x": 164,
+      "y": 353.203125,
+      "width": 440,
+      "height": 193.59375
+    }
+  },
+  {
+    "width": 1440,
+    "appearance": "paper",
+    "typography": "Georgia, serif",
+    "radius": "2.4px",
+    "focus": "3px solid rgb(22, 95, 131)",
+    "heading": {
+      "foreground": "rgb(41, 39, 34)",
+      "background": "rgb(242, 239, 230)",
+      "contrast": 12.975858838540498
+    },
+    "field": {
+      "foreground": "rgb(41, 39, 34)",
+      "background": "rgb(255, 253, 246)",
+      "contrast": 14.65830374178718
+    },
+    "action": {
+      "foreground": "rgb(255, 250, 240)",
+      "background": "rgb(129, 50, 31)",
+      "contrast": 8.377214574122299
+    },
+    "error": {
+      "foreground": "rgb(155, 38, 52)",
+      "background": "rgb(255, 253, 246)",
+      "contrast": 7.584098142421639
+    },
+    "dialog": {
+      "foreground": "rgb(41, 39, 34)",
+      "background": "rgb(255, 253, 246)",
+      "contrast": 14.65830374178718
+    },
+    "dialogBounds": {
+      "x": 500,
+      "y": 353.203125,
+      "width": 440,
+      "height": 193.59375
+    }
+  },
+  {
+    "width": 320,
+    "appearance": "paper",
+    "typography": "Georgia, serif",
+    "radius": "2.4px",
+    "focus": "3px solid rgb(22, 95, 131)",
+    "heading": {
+      "foreground": "rgb(41, 39, 34)",
+      "background": "rgb(242, 239, 230)",
+      "contrast": 12.975858838540498
+    },
+    "field": {
+      "foreground": "rgb(41, 39, 34)",
+      "background": "rgb(255, 253, 246)",
+      "contrast": 14.65830374178718
+    },
+    "action": {
+      "foreground": "rgb(255, 250, 240)",
+      "background": "rgb(129, 50, 31)",
+      "contrast": 8.377214574122299
+    },
+    "error": {
+      "foreground": "rgb(155, 38, 52)",
+      "background": "rgb(255, 253, 246)",
+      "contrast": 7.584098142421639
+    },
+    "dialog": {
+      "foreground": "rgb(41, 39, 34)",
+      "background": "rgb(255, 253, 246)",
+      "contrast": 14.65830374178718
+    },
+    "dialogBounds": {
+      "x": 16,
+      "y": 340.796875,
+      "width": 288,
+      "height": 218.390625
+    }
+  },
+  {
+    "width": 768,
+    "appearance": "paper",
+    "typography": "Georgia, serif",
+    "radius": "2.4px",
+    "focus": "3px solid rgb(22, 95, 131)",
+    "heading": {
+      "foreground": "rgb(41, 39, 34)",
+      "background": "rgb(242, 239, 230)",
+      "contrast": 12.975858838540498
+    },
+    "field": {
+      "foreground": "rgb(41, 39, 34)",
+      "background": "rgb(255, 253, 246)",
+      "contrast": 14.65830374178718
+    },
+    "action": {
+      "foreground": "rgb(255, 250, 240)",
+      "background": "rgb(129, 50, 31)",
+      "contrast": 8.377214574122299
+    },
+    "error": {
+      "foreground": "rgb(155, 38, 52)",
+      "background": "rgb(255, 253, 246)",
+      "contrast": 7.584098142421639
+    },
+    "dialog": {
+      "foreground": "rgb(41, 39, 34)",
+      "background": "rgb(255, 253, 246)",
+      "contrast": 14.65830374178718
+    },
+    "dialogBounds": {
+      "x": 164,
+      "y": 353.203125,
+      "width": 440,
+      "height": 193.59375
+    }
+  }
+]

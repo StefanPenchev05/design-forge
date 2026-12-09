@@ -1,0 +1,4 @@
+Synthetic reference excerpt. A dispatch sheet for one local library, completed on paper by drivers who carry two-way radios.
+First block: Next stop | Access note | Exceptions telephone.
+Remainder: Today's other stops in route order.
+The dispatcher makes schedule changes. The driver does not record an outcome for individual visits.

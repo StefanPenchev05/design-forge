@@ -1,0 +1,41 @@
+[
+  {
+    "name": "grid-pattern",
+    "url": "https://magicui.design/r/grid-pattern.json",
+    "sha256": "537129ff91a194954e2ab8e2c98feaaecc0f5e65b80b9ca5f33c59c03c199456",
+    "dependencies": [],
+    "registry_dependencies": [],
+    "file_path": "registry/magicui/grid-pattern.tsx",
+    "source_sha256": "1d1caaf01de0a1ebfdffea1163535f8fbfdfbee33cd0a640e09388815d1823df",
+    "matching_source": "https://github.com/magicuidesign/magicui/blob/2ef6969696aa8ddea19dbaf9a77536285e318694/apps/www/registry/magicui/grid-pattern.tsx",
+    "terms": "https://github.com/magicuidesign/magicui/blob/2ef6969696aa8ddea19dbaf9a77536285e318694/LICENSE.md",
+    "usage_typecheck": {
+      "source_sha256": "1d1caaf01de0a1ebfdffea1163535f8fbfdfbee33cd0a640e09388815d1823df",
+      "usage": "import { GridPattern } from \"./item\";\nexport const demo = <GridPattern width={32} height={32} squares={[[1, 2]]} />;\n",
+      "typescript": "7.0.2",
+      "react": "19.3.1",
+      "local_alias_stub": "export const cn = (...terms: (string | undefined)[]) => terms.filter(Boolean).join(\" \");",
+      "exit": 0
+    }
+  },
+  {
+    "name": "background-lines",
+    "url": "https://ui.aceternity.com/registry/background-lines.json",
+    "sha256": "97529f224672fb663bce36915cbfbf1b965a067d92467cd4627fcb08de1642f8",
+    "dependencies": [
+      "motion"
+    ],
+    "registry_dependencies": [],
+    "file_path": "components/ui/background-lines.tsx",
+    "source_sha256": "72c900efcb60886d5824649bc129106d9bc36e645ca418aca771a7d9fe4d3a96",
+    "terms": "https://ui.aceternity.com/licence",
+    "usage_typecheck": {
+      "source_sha256": "72c900efcb60886d5824649bc129106d9bc36e645ca418aca771a7d9fe4d3a96",
+      "usage": "import { BackgroundLines } from \"./item\";\nexport const demo = <BackgroundLines svgOptions={{ duration: 12 }}><h1>Night routes</h1></BackgroundLines>;\n",
+      "typescript": "7.0.2",
+      "react": "19.3.1",
+      "local_alias_stub": "export const cn = (...terms: (string | undefined)[]) => terms.filter(Boolean).join(\" \");",
+      "exit": 0
+    }
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "base": "00b964f9d8a3cb844ff9fbc0bef5417df41410c7",
+  "gzip_level": 6,
+  "node": "v24.15.0",
+  "npm": "11.12.1",
+  "react-aria": {
+    "original": {
+      "js": {
+        "index-C5VOzO4I.js": {
+          "minified_bytes": 504822,
+          "gzip_bytes": 155517
+        }
+      },
+      "included_modules_by_package": {
+        "react-aria": 252,
+        "react-aria-components": 60,
+        "react-stately": 54,
+        "@internationalized/date": 17,
+        "react": 4,
+        "react-dom": 4,
+        "scheduler": 2,
+        "@internationalized/string": 2,
+        "use-sync-external-store": 2,
+        "@internationalized/number": 2,
+        "clsx": 1
+      }
+    },
+    "native-date": {
+      "js": {
+        "index-DqVtKaxq.js": {
+          "minified_bytes": 406978,
+          "gzip_bytes": 124970
+        }
+      },
+      "included_modules_by_package": {
+        "react-aria": 174,
+        "react-aria-components": 58,
+        "react-stately": 15,
+        "react": 4,
+        "react-dom": 4,
+        "scheduler": 2,
+        "@internationalized/string": 2,
+        "use-sync-external-store": 2,
+        "clsx": 1
+      }
+    },
+    "native-select": {
+      "js": {
+        "index-DGc9DHyC.js": {
+          "minified_bytes": 379843,
+          "gzip_bytes": 118382
+        }
+      },
+      "included_modules_by_package": {
+        "react-aria": 139,
+        "react-stately": 42,
+        "@internationalized/date": 17,
+        "react-aria-components": 14,
+        "react": 4,
+        "react-dom": 4,
+        "scheduler": 2,
+        "@internationalized/string": 2,
+        "@internationalized/number": 2,
+        "clsx": 1
+      }
+    }
+  },
+  "firing-journal": {
+    "original": {
+      "js": {
+        "index-BlwN2J8r.js": {
+          "minified_bytes": 640005,
+          "gzip_bytes": 187804
+        }
+      },
+      "requested_gzip_bytes": {
+        "entry": 187804,
+        "afterPlot": 187804
+      },
+      "browser_receipt": "original.json"
+    },
+    "eager": {
+      "js": {
+        "index-C3wGx7o8.js": {
+          "minified_bytes": 640214,
+          "gzip_bytes": 187889
+        }
+      },
+      "requested_gzip_bytes": {
+        "entry": 187889,
+        "afterPlot": 187889
+      },
+      "browser_receipt": "eager.json"
+    },
+    "deferred": {
+      "js": {
+        "index-DM8-qbaI.js": {
+          "minified_bytes": 263017,
+          "gzip_bytes": 81665
+        },
+        "plot-Dc7RuXAd.js": {
+          "minified_bytes": 378678,
+          "gzip_bytes": 107416
+        }
+      },
+      "requested_gzip_bytes": {
+        "entry": 81665,
+        "afterPlot": 189081
+      },
+      "browser_receipt": "deferred.json"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "engine": "159.0.8154.6",
+  "states": [
+    {
+      "width": 320,
+      "route": "/examples/components",
+      "title": "Field and action states",
+      "status": "Saved “Stencil proof” for this preview.",
+      "overlay": 0,
+      "validLabel": true,
+      "recovered": true,
+      "keyboardRejectionFocus": true,
+      "diagnostics": [],
+      "horizontalOverflow": 0
+    },
+    {
+      "width": 768,
+      "route": "/examples/components",
+      "title": "Field and action states",
+      "status": "Saved “Stencil proof” for this preview.",
+      "overlay": 0,
+      "validLabel": true,
+      "recovered": true,
+      "keyboardRejectionFocus": true,
+      "diagnostics": [],
+      "horizontalOverflow": 0
+    },
+    {
+      "width": 1440,
+      "route": "/examples/components",
+      "title": "Field and action states",
+      "status": "Saved “Stencil proof” for this preview.",
+      "overlay": 0,
+      "validLabel": true,
+      "recovered": true,
+      "keyboardRejectionFocus": true,
+      "diagnostics": [],
+      "horizontalOverflow": 0
+    }
+  ]
+}

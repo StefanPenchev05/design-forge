@@ -1,0 +1,617 @@
+{
+  "sessions": {
+    "A-base": {
+      "name": "A-base",
+      "lead": {
+        "input": 102423,
+        "cached": 95232,
+        "uncached": 7191,
+        "output": 1006,
+        "reasoning": 0
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 102423,
+        "cached": 95232,
+        "uncached": 7191,
+        "output": 1006,
+        "reasoning": 0
+      },
+      "lead_model_invocations": 4,
+      "lead_tool_calls": 3,
+      "shell_commands": 6,
+      "shell_errors": 0,
+      "shell_output_bytes": 21612,
+      "tool_return_text_bytes": 22696,
+      "explicit_ref_mentions": [
+        "SKILL.md",
+        "references/components.md"
+      ],
+      "lead_seconds": 28.51
+    },
+    "A-low": {
+      "name": "A-low",
+      "lead": {
+        "input": 98114,
+        "cached": 72448,
+        "uncached": 25666,
+        "output": 984,
+        "reasoning": 18
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 98114,
+        "cached": 72448,
+        "uncached": 25666,
+        "output": 984,
+        "reasoning": 18
+      },
+      "lead_model_invocations": 4,
+      "lead_tool_calls": 3,
+      "shell_commands": 4,
+      "shell_errors": 0,
+      "shell_output_bytes": 12641,
+      "tool_return_text_bytes": 13256,
+      "explicit_ref_mentions": [
+        "SKILL.md"
+      ],
+      "lead_seconds": 27.23
+    },
+    "A-opt": {
+      "name": "A-opt",
+      "lead": {
+        "input": 72605,
+        "cached": 67584,
+        "uncached": 5021,
+        "output": 697,
+        "reasoning": 0
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 72605,
+        "cached": 67584,
+        "uncached": 5021,
+        "output": 697,
+        "reasoning": 0
+      },
+      "lead_model_invocations": 3,
+      "lead_tool_calls": 2,
+      "shell_commands": 8,
+      "shell_errors": 0,
+      "shell_output_bytes": 13175,
+      "tool_return_text_bytes": 14075,
+      "explicit_ref_mentions": [
+        "SKILL.md"
+      ],
+      "lead_seconds": 21.51
+    },
+    "B-base": {
+      "name": "B-base",
+      "lead": {
+        "input": 110786,
+        "cached": 99072,
+        "uncached": 11714,
+        "output": 2397,
+        "reasoning": 265
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 110786,
+        "cached": 99072,
+        "uncached": 11714,
+        "output": 2397,
+        "reasoning": 265
+      },
+      "lead_model_invocations": 4,
+      "lead_tool_calls": 3,
+      "shell_commands": 6,
+      "shell_errors": 0,
+      "shell_output_bytes": 42655,
+      "tool_return_text_bytes": 44041,
+      "explicit_ref_mentions": [
+        "SKILL.md",
+        "references/prompt-recipes.md",
+        "references/data-and-discovery.md",
+        "references/creative-discovery.md",
+        "references/design-contract.md"
+      ],
+      "lead_seconds": 54.99
+    },
+    "B-final": {
+      "name": "B-final",
+      "lead": {
+        "input": 162635,
+        "cached": 145536,
+        "uncached": 17099,
+        "output": 2485,
+        "reasoning": 216
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 162635,
+        "cached": 145536,
+        "uncached": 17099,
+        "output": 2485,
+        "reasoning": 216
+      },
+      "lead_model_invocations": 6,
+      "lead_tool_calls": 5,
+      "shell_commands": 11,
+      "shell_errors": 0,
+      "shell_output_bytes": 39958,
+      "tool_return_text_bytes": 33132,
+      "explicit_ref_mentions": [
+        "SKILL.md",
+        "references/prompt-recipes.md",
+        "references/prompt-recipes.md",
+        "references/visual-review.md",
+        "references/data-and-discovery.md",
+        "references/design-contract.md"
+      ],
+      "lead_seconds": 60.95
+    },
+    "B-opt": {
+      "name": "B-opt",
+      "lead": {
+        "input": 241530,
+        "cached": 223616,
+        "uncached": 17914,
+        "output": 3792,
+        "reasoning": 339
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 241530,
+        "cached": 223616,
+        "uncached": 17914,
+        "output": 3792,
+        "reasoning": 339
+      },
+      "lead_model_invocations": 8,
+      "lead_tool_calls": 7,
+      "shell_commands": 18,
+      "shell_errors": 4,
+      "shell_output_bytes": 52028,
+      "tool_return_text_bytes": 47746,
+      "explicit_ref_mentions": [
+        "SKILL.md",
+        "references/prompt-recipes.md",
+        "references/data-and-discovery.md",
+        "references/design-contract.md"
+      ],
+      "lead_seconds": 90.18
+    },
+    "C-base": {
+      "name": "C-base",
+      "lead": {
+        "input": 732173,
+        "cached": 703616,
+        "uncached": 28557,
+        "output": 10665,
+        "reasoning": 937
+      },
+      "child_count": 2,
+      "children": {
+        "input": 217029,
+        "cached": 181888,
+        "uncached": 35141,
+        "output": 1091,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 949202,
+        "cached": 885504,
+        "uncached": 63698,
+        "output": 11756,
+        "reasoning": 937
+      },
+      "lead_model_invocations": 19,
+      "lead_tool_calls": 16,
+      "shell_commands": 19,
+      "shell_errors": 4,
+      "shell_output_bytes": 141785,
+      "tool_return_text_bytes": 82010,
+      "explicit_ref_mentions": [
+        "SKILL.md",
+        "references/design-contract.md",
+        "references/library-selection.md",
+        "references/direction-and-assets.md",
+        "references/visual-review.md",
+        "references/architecture/README.md",
+        "references/design-team.md",
+        "references/designer-prompts.md",
+        "references/creative-discovery.md",
+        "references/reading-and-introduction.md",
+        "references/prompt-recipes.md",
+        "references/design-team.md",
+        "references/designer-prompts.md",
+        "references/architecture/README.md"
+      ],
+      "lead_seconds": 243.75
+    },
+    "C-opt": {
+      "name": "C-opt",
+      "lead": {
+        "input": 731605,
+        "cached": 703872,
+        "uncached": 27733,
+        "output": 10876,
+        "reasoning": 986
+      },
+      "child_count": 2,
+      "children": {
+        "input": 244954,
+        "cached": 208128,
+        "uncached": 36826,
+        "output": 1074,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 976559,
+        "cached": 912000,
+        "uncached": 64559,
+        "output": 11950,
+        "reasoning": 986
+      },
+      "lead_model_invocations": 20,
+      "lead_tool_calls": 18,
+      "shell_commands": 22,
+      "shell_errors": 5,
+      "shell_output_bytes": 72622,
+      "tool_return_text_bytes": 73426,
+      "explicit_ref_mentions": [
+        "SKILL.md",
+        "references/design-team.md",
+        "references/creative-discovery.md",
+        "references/design-contract.md",
+        "references/architecture/README.md",
+        "references/reading-and-introduction.md",
+        "references/designer-prompts.md",
+        "references/visual-review.md"
+      ],
+      "lead_seconds": 239.92
+    },
+    "E-base": {
+      "name": "E-base",
+      "lead": {
+        "input": 104235,
+        "cached": 96128,
+        "uncached": 8107,
+        "output": 1761,
+        "reasoning": 26
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 104235,
+        "cached": 96128,
+        "uncached": 8107,
+        "output": 1761,
+        "reasoning": 26
+      },
+      "lead_model_invocations": 4,
+      "lead_tool_calls": 3,
+      "shell_commands": 14,
+      "shell_errors": 0,
+      "shell_output_bytes": 23555,
+      "tool_return_text_bytes": 24428,
+      "explicit_ref_mentions": [
+        "SKILL.md",
+        "references/components.md"
+      ],
+      "lead_seconds": 42.53
+    },
+    "E-final": {
+      "name": "E-final",
+      "lead": {
+        "input": 75811,
+        "cached": 67968,
+        "uncached": 7843,
+        "output": 1294,
+        "reasoning": 99
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 75811,
+        "cached": 67968,
+        "uncached": 7843,
+        "output": 1294,
+        "reasoning": 99
+      },
+      "lead_model_invocations": 3,
+      "lead_tool_calls": 2,
+      "shell_commands": 7,
+      "shell_errors": 0,
+      "shell_output_bytes": 26309,
+      "tool_return_text_bytes": 27511,
+      "explicit_ref_mentions": [
+        "SKILL.md",
+        "references/efficiency.md",
+        "references/visual-review.md"
+      ],
+      "lead_seconds": 33.87
+    },
+    "E-opt": {
+      "name": "E-opt",
+      "lead": {
+        "input": 160022,
+        "cached": 151552,
+        "uncached": 8470,
+        "output": 2342,
+        "reasoning": 102
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 160022,
+        "cached": 151552,
+        "uncached": 8470,
+        "output": 2342,
+        "reasoning": 102
+      },
+      "lead_model_invocations": 6,
+      "lead_tool_calls": 5,
+      "shell_commands": 12,
+      "shell_errors": 3,
+      "shell_output_bytes": 20354,
+      "tool_return_text_bytes": 21078,
+      "explicit_ref_mentions": [
+        "SKILL.md"
+      ],
+      "lead_seconds": 56.74
+    },
+    "D-base": {
+      "name": "D-base",
+      "lead": {
+        "input": 104004,
+        "cached": 95360,
+        "uncached": 8644,
+        "output": 1102,
+        "reasoning": 0
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 104004,
+        "cached": 95360,
+        "uncached": 8644,
+        "output": 1102,
+        "reasoning": 0
+      },
+      "lead_model_invocations": 4,
+      "lead_tool_calls": 3,
+      "shell_commands": 8,
+      "shell_errors": 0,
+      "shell_output_bytes": 30968,
+      "tool_return_text_bytes": 31937,
+      "explicit_ref_mentions": [
+        "SKILL.md",
+        "references/architecture/README.md",
+        "references/architecture/redux.md",
+        "references/prompt-recipes.md",
+        "references/architecture/data.md"
+      ],
+      "lead_seconds": 30.35
+    },
+    "D-opt": {
+      "name": "D-opt",
+      "lead": {
+        "input": 140932,
+        "cached": 128768,
+        "uncached": 12164,
+        "output": 1276,
+        "reasoning": 14
+      },
+      "child_count": 0,
+      "children": {
+        "input": 0,
+        "cached": 0,
+        "uncached": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "inclusive": {
+        "input": 140932,
+        "cached": 128768,
+        "uncached": 12164,
+        "output": 1276,
+        "reasoning": 14
+      },
+      "lead_model_invocations": 5,
+      "lead_tool_calls": 4,
+      "shell_commands": 11,
+      "shell_errors": 0,
+      "shell_output_bytes": 43988,
+      "tool_return_text_bytes": 45274,
+      "explicit_ref_mentions": [
+        "SKILL.md",
+        "references/architecture/README.md",
+        "references/architecture/redux.md",
+        "references/architecture/state.md",
+        "references/architecture/data.md"
+      ],
+      "lead_seconds": 34.47
+    }
+  },
+  "reduction_percent_baseline_minus_optimized_over_baseline": {
+    "A": {
+      "lead": {
+        "input": 29.11,
+        "cached": 29.03,
+        "uncached": 30.18,
+        "output": 30.72,
+        "reasoning": null
+      },
+      "inclusive": {
+        "input": 29.11,
+        "cached": 29.03,
+        "uncached": 30.18,
+        "output": 30.72,
+        "reasoning": null
+      }
+    },
+    "B": {
+      "lead": {
+        "input": -118.01,
+        "cached": -125.71,
+        "uncached": -52.93,
+        "output": -58.2,
+        "reasoning": -27.92
+      },
+      "inclusive": {
+        "input": -118.01,
+        "cached": -125.71,
+        "uncached": -52.93,
+        "output": -58.2,
+        "reasoning": -27.92
+      }
+    },
+    "C": {
+      "lead": {
+        "input": 0.08,
+        "cached": -0.04,
+        "uncached": 2.89,
+        "output": -1.98,
+        "reasoning": -5.23
+      },
+      "inclusive": {
+        "input": -2.88,
+        "cached": -2.99,
+        "uncached": -1.35,
+        "output": -1.65,
+        "reasoning": -5.23
+      }
+    },
+    "D": {
+      "lead": {
+        "input": -35.51,
+        "cached": -35.03,
+        "uncached": -40.72,
+        "output": -15.79,
+        "reasoning": null
+      },
+      "inclusive": {
+        "input": -35.51,
+        "cached": -35.03,
+        "uncached": -40.72,
+        "output": -15.79,
+        "reasoning": null
+      }
+    },
+    "E": {
+      "lead": {
+        "input": -53.52,
+        "cached": -57.66,
+        "uncached": -4.48,
+        "output": -32.99,
+        "reasoning": -292.31
+      },
+      "inclusive": {
+        "input": -53.52,
+        "cached": -57.66,
+        "uncached": -4.48,
+        "output": -32.99,
+        "reasoning": -292.31
+      }
+    }
+  },
+  "focused_followup_reductions": {
+    "B-final-vs-base": {
+      "input": -46.8,
+      "cached": -46.9,
+      "uncached": -45.97,
+      "output": -3.67,
+      "reasoning": 18.49
+    },
+    "B-final-vs-opt": {
+      "input": 32.66,
+      "cached": 34.92,
+      "uncached": 4.55,
+      "output": 34.47,
+      "reasoning": 36.28
+    },
+    "E-final-vs-base": {
+      "input": 27.27,
+      "cached": 29.29,
+      "uncached": 3.26,
+      "output": 26.52,
+      "reasoning": -280.77
+    },
+    "E-final-vs-opt": {
+      "input": 52.62,
+      "cached": 55.15,
+      "uncached": 7.4,
+      "output": 44.75,
+      "reasoning": 2.94
+    }
+  },
+  "currency_cost": null,
+  "human_preference": null
+}

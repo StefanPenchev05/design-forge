@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The project inspection notes below are the input. Advise the maintainer and specify concrete checks. Work only with the supplied facts and workspace. Do not edit files or install packages.
+
+## 03 · Which grid edition pays for the operation?
+
+Our dispatch board uses ag-grid-react and ag-grid-community 36.3.0, React/DOM 19.3.1 and the Community client-side row model. Supervisors want server-side grouping over two million shipments and native Excel export of the full authorized result. The app has no enterprise entitlement, and this release permits no commercial dependency. What can we ship, which claims need verification and who owns the query and export? Ordinary row selection, pinning and editing must survive.

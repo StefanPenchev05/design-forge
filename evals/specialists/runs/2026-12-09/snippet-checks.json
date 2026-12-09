@@ -1,0 +1,191 @@
+[
+  {
+    "profile": "tanstack-table",
+    "snippet_sha256": "536c820d946769fe830e707793040496ece443d9f38d50e124cd5a5f9e203700",
+    "tsconfig": {
+      "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "jsx": "react-jsx",
+        "lib": [
+          "ES2022",
+          "DOM",
+          "DOM.Iterable"
+        ],
+        "types": [
+          "react"
+        ],
+        "strict": true,
+        "skipLibCheck": true,
+        "noEmit": true
+      },
+      "include": [
+        "example.tsx"
+      ]
+    },
+    "typecheck_exit": 0,
+    "typecheck_output": "",
+    "module": "@tanstack/react-table",
+    "exports": [
+      "createColumnHelper",
+      "createSortedRowModel",
+      "rowSortingFeature",
+      "sortFns",
+      "tableFeatures",
+      "useTable"
+    ],
+    "export_exit": 0,
+    "export_output": ""
+  },
+  {
+    "profile": "recharts",
+    "snippet_sha256": "345616139567befebb167da21cf4199dd5d5258ce37b559d34839753fcae55f9",
+    "tsconfig": {
+      "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "jsx": "react-jsx",
+        "lib": [
+          "ES2022",
+          "DOM",
+          "DOM.Iterable"
+        ],
+        "types": [
+          "react"
+        ],
+        "strict": true,
+        "skipLibCheck": true,
+        "noEmit": true
+      },
+      "include": [
+        "example.tsx"
+      ]
+    },
+    "typecheck_exit": 0,
+    "typecheck_output": "",
+    "module": "recharts",
+    "exports": [
+      "LineChart",
+      "Line",
+      "XAxis",
+      "YAxis",
+      "ReferenceLine",
+      "CartesianGrid",
+      "ResponsiveContainer"
+    ],
+    "export_exit": 0,
+    "export_output": ""
+  },
+  {
+    "profile": "motion",
+    "snippet_sha256": "3dfee22eea545e2b3e387e19ccf1e3d8fc1191d340f65604601496f5832a68f7",
+    "tsconfig": {
+      "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "jsx": "react-jsx",
+        "lib": [
+          "ES2022",
+          "DOM",
+          "DOM.Iterable"
+        ],
+        "types": [
+          "react"
+        ],
+        "strict": true,
+        "skipLibCheck": true,
+        "noEmit": true
+      },
+      "include": [
+        "example.tsx"
+      ]
+    },
+    "typecheck_exit": 0,
+    "typecheck_output": "",
+    "module": "motion/react",
+    "exports": [
+      "AnimatePresence",
+      "motion",
+      "useIsPresent",
+      "useReducedMotion",
+      "MotionConfig"
+    ],
+    "export_exit": 0,
+    "export_output": ""
+  },
+  {
+    "profile": "ag-grid",
+    "snippet_sha256": "52141095ebca93fec576056ce43852d0be6307463f0a3ff9d21b8f0224acab47",
+    "tsconfig": {
+      "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "jsx": "react-jsx",
+        "lib": [
+          "ES2022",
+          "DOM",
+          "DOM.Iterable"
+        ],
+        "types": [
+          "react"
+        ],
+        "strict": true,
+        "skipLibCheck": true,
+        "noEmit": true
+      },
+      "include": [
+        "example.tsx"
+      ]
+    },
+    "typecheck_exit": 0,
+    "typecheck_output": "",
+    "module": "ag-grid-community",
+    "exports": [
+      "AllCommunityModule",
+      "ModuleRegistry",
+      "themeQuartz",
+      "ClientSideRowModelModule",
+      "InfiniteRowModelModule"
+    ],
+    "export_exit": 0,
+    "export_output": ""
+  },
+  {
+    "profile": "mui-x",
+    "snippet_sha256": "159d53dc0a366f089a7c15ad1a8548d34e3d4126f7b789dde84a39d608a7333d",
+    "tsconfig": {
+      "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "jsx": "react-jsx",
+        "lib": [
+          "ES2022",
+          "DOM",
+          "DOM.Iterable"
+        ],
+        "types": [
+          "react"
+        ],
+        "strict": true,
+        "skipLibCheck": true,
+        "noEmit": true
+      },
+      "include": [
+        "example.tsx"
+      ]
+    },
+    "typecheck_exit": 0,
+    "typecheck_output": "",
+    "module": "@mui/x-date-pickers/DatePicker",
+    "exports": [
+      "DatePicker"
+    ],
+    "export_exit": 0,
+    "export_output": ""
+  }
+]

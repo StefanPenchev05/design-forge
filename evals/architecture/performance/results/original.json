@@ -1,0 +1,25 @@
+{
+  "browser": "159.0.8154.6",
+  "viewport": [
+    768,
+    900
+  ],
+  "entry": [
+    {
+      "file": "index-BlwN2J8r.js",
+      "decodedBodyBytes": 640005
+    }
+  ],
+  "afterPlot": [
+    {
+      "file": "index-BlwN2J8r.js",
+      "decodedBodyBytes": 640005
+    }
+  ],
+  "openingHasPlot": true,
+  "plottedSegments": 2,
+  "observedDots": 6,
+  "negativeAndMissingExactValues": true,
+  "keyboardSort": true,
+  "errors": []
+}

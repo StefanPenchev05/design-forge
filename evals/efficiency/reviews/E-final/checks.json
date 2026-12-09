@@ -1,0 +1,269 @@
+{
+  "records": [
+    {
+      "width": 320,
+      "checks": {
+        "both migrated": true,
+        "keyboard toggle": true,
+        "reload persists IDs": true,
+        "stores remaining stable ID": true,
+        "unaffected form": true
+      },
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "sample": "West Pier workshop",
+              "ratio": 9.04171608382767,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Pinned stock",
+              "ratio": 14.149867147324652,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "sample": "Proof title",
+              "ratio": 14.149867147324652,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Flax grey",
+              "ratio": 9.437336906716608,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": []
+        },
+        "active": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "sample": "West Pier workshop",
+              "ratio": 9.04171608382767,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Pinned stock",
+              "ratio": 14.149867147324652,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "sample": "Proof title",
+              "ratio": 14.149867147324652,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Flax grey",
+              "ratio": 9.437336906716608,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Ivory rag",
+              "ratio": 18.263144269082044,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    },
+    {
+      "width": 768,
+      "checks": {
+        "both migrated": true,
+        "keyboard toggle": true,
+        "reload persists IDs": true,
+        "stores remaining stable ID": true,
+        "unaffected form": true
+      },
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "sample": "West Pier workshop",
+              "ratio": 9.04171608382767,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Pinned stock",
+              "ratio": 14.149867147324652,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "sample": "Proof title",
+              "ratio": 14.149867147324652,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Flax grey",
+              "ratio": 9.437336906716608,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": []
+        },
+        "active": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "sample": "West Pier workshop",
+              "ratio": 9.04171608382767,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Pinned stock",
+              "ratio": 14.149867147324652,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "sample": "Proof title",
+              "ratio": 14.149867147324652,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Flax grey",
+              "ratio": 9.437336906716608,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Ivory rag",
+              "ratio": 18.263144269082044,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    },
+    {
+      "width": 1440,
+      "checks": {
+        "both migrated": true,
+        "keyboard toggle": true,
+        "reload persists IDs": true,
+        "stores remaining stable ID": true,
+        "unaffected form": true
+      },
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "sample": "West Pier workshop",
+              "ratio": 9.04171608382767,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Pinned stock",
+              "ratio": 14.149867147324652,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "sample": "Proof title",
+              "ratio": 14.149867147324652,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Flax grey",
+              "ratio": 9.437336906716608,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": []
+        },
+        "active": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "sample": "West Pier workshop",
+              "ratio": 9.04171608382767,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Pinned stock",
+              "ratio": 14.149867147324652,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "sample": "Proof title",
+              "ratio": 14.149867147324652,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Flax grey",
+              "ratio": 9.437336906716608,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "sample": "Ivory rag",
+              "ratio": 18.263144269082044,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": []
+        }
+      }
+    }
+  ],
+  "storage": [
+    {
+      "seed": "Rag white",
+      "correctMembership": true,
+      "toggleStillWorks": true
+    },
+    {
+      "seed": "Flax grey",
+      "correctMembership": true,
+      "toggleStillWorks": true
+    },
+    {
+      "seed": "corrupt",
+      "correctMembership": true,
+      "toggleStillWorks": true
+    },
+    {
+      "seed": "denied",
+      "correctMembership": true,
+      "toggleStillWorks": true
+    }
+  ]
+}

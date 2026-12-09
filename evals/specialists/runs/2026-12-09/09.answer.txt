@@ -1,0 +1,12 @@
+**Hold Aceternity Background Lines.** The public demo establishes how the effect looks. It provides no evidence that the kit may redistribute its editable source. The item also imports `motion/react` through an unpinned `motion` dependency, which would add an animation runtime to a kit that currently has none.
+
+**Use an original static CSS background.** Draw a few lines with a linear gradient around the form’s outer margin and give the fields, labels, and validation messages a solid surface. A CSS background adds no package, receives no focus or pointer events, and stays still for every user.
+
+Revisit the item when the maintainer has the following evidence, starting with redistribution rights.
+
+1. **Rights and cost.** Record the exact registry payload hash and retain license text or written permission from the rights holder that covers shipping the TSX and embedded SVG paths as editable source in a public template kit. Document what recipients may modify and redistribute, any required notices, and evidence that the proposed dependency set requires no paid entitlement.
+2. **Reproducible integration.** In an isolated copy of the kit, pin an exact `motion` release, record the lockfile diff, and verify its React and React DOM peers, the `motion/react` import, the local `@/lib/utils` alias, and the Tailwind classes. Require a clean production build and a rendered contact page with no hydration warnings. The inspected item generates random delays during render, so a type-check alone leaves a concrete risk untested.
+3. **Accessible form behavior.** With reduced motion enabled before first paint, verify that the decoration stays static. Toggle the preference while typing and confirm that animation stops, focus stays in the field, and its value survives. In both modes, check keyboard submission, touch targets, visible focus, and validation errors. Keep the decoration hidden from assistive technology and pointer events. Measure WCAG AA contrast at the brightest line position in each supported theme.
+4. **Runtime cost.** Record the contact route’s added JavaScript and compare scrolling and typing on a representative mobile device against the static version. The inspected paths repeat indefinitely. Verify that animation stops offscreen and in a background tab, and that leaving the page cleans it up.
+
+The workspace records a disposable type-check. Integration, accessibility, and runtime behavior in the distributed kit remain unverified. [Workspace inspection notes](.agents/skills/ui-architect/references/libraries/aceternity-ui.md)

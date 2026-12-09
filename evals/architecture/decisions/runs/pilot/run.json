@@ -1,0 +1,13 @@
+{
+  "commit": "ff68355f2125ee103bd50fda424d78fdf0be5a6b",
+  "skill_tree": "d7c7fd0f1fbc83d5915d5a84ddb37a960bfef58a",
+  "registration_sha256": "cb55f81df1a22829aa5e9926ffb9d35ca3c3b727205329d96dd6c6f05d6693c4",
+  "case_order": [
+    "01-reading",
+    "03-bench",
+    "04-desk",
+    "06-date",
+    "07-live"
+  ],
+  "max_concurrent": 2
+}

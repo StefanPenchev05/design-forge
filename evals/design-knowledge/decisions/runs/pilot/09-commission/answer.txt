@@ -1,0 +1,9 @@
+**Recommendation.** Center the point where steel meets copper. The brief says the renderer keeps the headline, caption and credit outside the photograph, so the frame needs no space for copy. The centered 4:5 crop retains only 53⅓% of the 3:2 frame’s width. That determines where the plate and the working end of the tool belong.
+
+**Picture-desk prompt**
+
+> Create a photorealistic editorial illustration for a fictional essay on printmaking. On a used wooden workbench, show a hand holding a smooth steel burnisher nearly parallel to a copper etching plate. From a low oblique angle, show the rounded flank of the steel pressing against a broad, brightened patch. Let soft side light reveal fine score marks in the surrounding copper and the smoother reflection where the tool has passed. Keep the contact point sharp and clear of the fingers. Compose one landscape 3:2 frame with the entire plate, contact point and enough of the shaft to read its angle inside the middle half of the width. Let worn bench grain fill the sides. Exclude cutting blades, fresh grooves, metal shavings, lettering, logos and watermarks.
+
+**Proposed page caption.** “AI-generated illustration of a printmaker burnishing a copper etching plate for this fictional essay.”
+
+**Crop acceptance.** Once the desk generates the image, preview the full 3:2 frame and its centered, full-height 4:5 crop at their intended display sizes. Cover the caption. Approve only if a reviewer can trace the plate’s outline in both views, point to where the rounded steel touches copper, and identify the polished patch beside the scored surface. Reject a frame if the tool appears to hover or dig a fresh line.

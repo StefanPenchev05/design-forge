@@ -1,0 +1,17 @@
+{
+  "cases": ["01-caller", "02-recovery", "03-operations", "04-service", "05-target", "06-editorial", "07-redesign", "08-consent", "09-commission", "10-foundation"],
+  "selected": ["01-caller", "03-operations", "07-redesign", "09-commission", "10-foundation"],
+  "limit_seconds": 240,
+  "max_concurrent": 2,
+  "model": "gpt-6.2-astra",
+  "effort": "medium",
+  "consumer_base": "485da9b93ad7858991a338674b11dc9890b20364",
+  "consumer_fixture": "skills/ui-architect/assets/fixtures/mantine",
+  "consumer_sources": {"01-caller": "consumer", "07-redesign": "materials/07-redesign", "10-foundation": "consumer_fixture"},
+  "other_cases": "inspection packet only",
+  "install_destination": ".agents/skills/ui-architect",
+  "skill_method": "git archive frozen package tree into a new temporary Git repository; no project trust, sandbox or permission overrides",
+  "first_attempt": "retain completed, timed out and failed attempts; no automatic retry",
+  "host": "ordinary local CLI skill discovery; no hidden explicit path in prompt or project instructions",
+  "external": "case 09 may consult installed imagegen for the requested preproduction handoff; report observed discovery, read and contribution separately from generation"
+}

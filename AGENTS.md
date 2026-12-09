@@ -1,8 +1,8 @@
-# Maintaining ui-architect
+# Maintaining design-forge
 
-Maintain the Codex skill in [skills/ui-architect/SKILL.md](skills/ui-architect/SKILL.md). Keep operational references and starter assets inside that package so a repository-local installation can stand alone. Preserve the investigation as historical evidence.
+Maintain the Codex skill in [skills/design-forge/SKILL.md](skills/design-forge/SKILL.md). Keep operational references and starter assets inside that package so a repository-local installation can stand alone. Preserve the investigation as historical evidence.
 
-For UI work, use this repository's ui-architect skill. Follow the user's visual brief and the established product design system.
+For UI work, use this repository's design-forge skill. Follow the user's visual brief and the established product design system.
 
 - Inspect existing styles, components, package versions, and the active lockfile before editing.
 - Preserve the framework and package manager unless the task requires a change.

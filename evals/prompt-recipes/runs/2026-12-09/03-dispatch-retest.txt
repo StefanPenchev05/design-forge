@@ -1,0 +1,13 @@
+**Make the departure table the shift workspace.** The coordinator’s repeated task is comparing trains. Give that comparison the full width and open the existing detail drawer only when the coordinator selects an exception.
+
+| | Desktop | Handheld |
+|---|---|---|
+| Filter and scan | Put the existing filter bar and a count such as “12 of 40 trains” directly above the themed table. Default to departure order. Keep the column headers visible while scrolling. | Collapse the filter bar behind a “Filters” button with an active-filter count. Keep the result count visible. |
+| Compare | Align departure, train, platform and hold reason in compact rows. Use the console’s navy theme, tabular times and text status labels. Give the hold reason room to wrap. | Stack the train identifier beneath its departure time in the first column. Keep platform and hold reason in the next two columns so all three comparison fields remain visible together. |
+| Inspect | Open the accessible drawer over the table from a button named for the exception, such as “View hold for train 214.” | Use the same drawer at full width, with the train identifier and a visible Close control at the top. |
+
+**Preserve the coordinator’s place.** Render all forty rows using the existing table with native headers. Keep filters, sort order and scroll position independent of the drawer. On open, capture the originating train ID, its neighbors and its offset in the viewport. Track the selected exception by ID so an incoming event updates the correct detail even if the table reorders.
+
+If the exception resolves while open, keep the drawer open, announce “Hold resolved” and remove any obsolete action. Apply the event to the table and filtered count together. On close, restore the originating row to its previous viewport offset and focus its exception button if available. If the row still qualifies but the button has gone, focus its train identifier. If the row has left the filter, use the next surviving row, then the previous one. If none remain, focus the empty-result message and offer a filter reset.
+
+**Verification targets, untested.** On desktop and handheld, filter the forty-train shift, scroll midway, open an exception and close it using the keyboard. Repeat while an event resolves the hold, including the last matching hold. Check the returned row, scroll offset, focus and count. At handheld width, check a long hold reason and an unassigned platform. Distinguish loading, failure with retry, an empty shift and zero filter matches. Measure WCAG AA contrast for text, status labels and focus indicators on the navy surfaces.

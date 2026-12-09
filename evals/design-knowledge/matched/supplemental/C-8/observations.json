@@ -1,0 +1,71 @@
+[
+  {
+    "width": 320,
+    "proofs": [
+      {
+        "src": "/plates/proof-a.svg",
+        "alt": "An orange arch centred over a larger blue arch. At both feet, a thin blue rim of equal width shows along the outer sides.",
+        "x": 32,
+        "y": 132.953125,
+        "width": 256,
+        "height": 204.796875,
+        "caption": "Proof A\nThe arches share a centreline. A narrow band of blue runs around the orange."
+      },
+      {
+        "src": "/plates/proof-b.svg",
+        "alt": "The orange arch sits farther right against the same blue arch and fixed paper marks. The left foot exposes more blue. At the right foot, orange sticks out beyond blue.",
+        "x": 32,
+        "y": 492.46875,
+        "width": 256,
+        "height": 204.796875,
+        "caption": "Proof B\nMore blue shows on the left. On the right, the orange edge reaches past the blue."
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "proofs": [
+      {
+        "src": "/plates/proof-a.svg",
+        "alt": "An orange arch centred over a larger blue arch. At both feet, a thin blue rim of equal width shows along the outer sides.",
+        "x": 65.28125,
+        "y": 114.734375,
+        "width": 288,
+        "height": 230.390625,
+        "caption": "Proof A\nThe arches share a centreline. A narrow band of blue runs around the orange."
+      },
+      {
+        "src": "/plates/proof-b.svg",
+        "alt": "The orange arch sits farther right against the same blue arch and fixed paper marks. The left foot exposes more blue. At the right foot, orange sticks out beyond blue.",
+        "x": 415.71875,
+        "y": 114.734375,
+        "width": 287,
+        "height": 229.59375,
+        "caption": "Proof B\nMore blue shows on the left. On the right, the orange edge reaches past the blue."
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "proofs": [
+      {
+        "src": "/plates/proof-a.svg",
+        "alt": "An orange arch centred over a larger blue arch. At both feet, a thin blue rim of equal width shows along the outer sides.",
+        "x": 176,
+        "y": 150.4375,
+        "width": 448,
+        "height": 358.390625,
+        "caption": "Proof A\nThe arches share a centreline. A narrow band of blue runs around the orange."
+      },
+      {
+        "src": "/plates/proof-b.svg",
+        "alt": "The orange arch sits farther right against the same blue arch and fixed paper marks. The left foot exposes more blue. At the right foot, orange sticks out beyond blue.",
+        "x": 816.5,
+        "y": 150.4375,
+        "width": 448,
+        "height": 358.390625,
+        "caption": "Proof B\nMore blue shows on the left. On the right, the orange edge reaches past the blue."
+      }
+    ]
+  }
+]

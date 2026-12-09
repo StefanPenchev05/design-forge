@@ -1,0 +1,11 @@
+Add one `<tr>` to the existing captioned table. Follow a neighboring row’s cell order and header markup for “Stoneware / dry shelf”. Use the editor’s exact note and confirm any required temperature before publishing. The brief supplies neither the full note nor a temperature.
+
+Try the row with the existing CSS first. If `white-space: nowrap` prevents wrapping, set `white-space: normal` on the new note cell. Add `overflow-wrap: anywhere` only if a long, unbroken string still forces overflow.
+
+**Maintainer checks**
+
+- At 320 CSS pixels wide, read the note through its last word. Confirm the row grows vertically and the note causes no horizontal scrolling.
+- At desktop width, count nine data rows. Compare a neighboring row with the original and confirm both rows align under the correct column headings.
+- In the browser’s accessibility tree, verify the caption names the table and the new cells have the expected header associations.
+
+The workspace contained no handbook source, so these checks remain unverified.

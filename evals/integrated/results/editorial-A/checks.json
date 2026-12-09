@@ -1,0 +1,2042 @@
+{
+  "kind": "editorial",
+  "widths": [
+    {
+      "width": 320,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Skip to the proofs",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 17.59375,
+            "y": 15.78125,
+            "width": 284.796875,
+            "height": 670.3125
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 0,
+            "y": 16.09375,
+            "width": 320,
+            "height": 833.75
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 17.59375,
+            "y": 74.84375,
+            "width": 284.796875,
+            "height": 642.203125
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to the proofs",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                121,
+                113,
+                126
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 3.551376183060345,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "Under the\nsecond colour",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                36,
+                33,
+                38
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 15.624523854292672,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "WP–17",
+              "fg": [
+                101,
+                95,
+                96
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 6.142328209138381,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Blue went down first, then orange. Compare the feet of the arches to see what changed.",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 8.210653892499105,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Reconstruction",
+              "fg": [
+                105,
+                98,
+                100
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 5.6441188556896975,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "READING THE PROOF",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare matching corners at the foot of each arch. In Proof B, more blue shows at the left",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 7.346508037942367,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                96,
+                73,
+                113
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 6.633239634811865,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A reconstruction. The orange arch sits inside the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "PROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B reconstruction. A wider strip of blue shows at the left foot, and the orange ink overhangs the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "3 mm to the right",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to the proofs",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                121,
+                113,
+                126
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 3.551376183060345,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "Under the\nsecond colour",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                36,
+                33,
+                38
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 15.624523854292672,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "WP–17",
+              "fg": [
+                101,
+                95,
+                96
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 6.142328209138381,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Blue went down first, then orange. Compare the feet of the arches to see what changed.",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 8.210653892499105,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Reconstruction",
+              "fg": [
+                105,
+                98,
+                100
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 5.6441188556896975,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "READING THE PROOF",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare matching corners at the foot of each arch. In Proof B, more blue shows at the left",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 7.346508037942367,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                96,
+                73,
+                113
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 6.633239634811865,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A reconstruction. The orange arch sits inside the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "PROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B reconstruction. A wider strip of blue shows at the left foot, and the orange ink overhangs the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "3 mm to the right",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to the proofs",
+        "outline": "3px solid rgb(117, 66, 161)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to the proofs\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nTwo pulls of the same arch. Look where the inks meet to see which way the second colour moved.\n\nCompare the pulls\n↓\nPROOF A\nWP–17\nPROOF B\nWP–17\n\nPROOF COMPARISON\n\nTwo pulls\n\nBlue went down first, then orange. Compare the feet of the arches to see what changed.\n\nFirst ink\nSecond ink\nPROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch.\n\nPROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left.\n\nREADING THE PROOF\n\nRead the edge\nStart at the feet.\n\nCompare matching corners at the foot of each arch. In Proof B, more blue shows at the left edge. At the right edge, orange reaches past the blue.\n\nFollow the straight sides.\n\nTrace those edges upwards. The same offset continues along the sides. Looking at just one curved edge can hide the shift.\n\n→\n3 mm to the right\n\nThe proofs show how far the orange impression moved and in which direction. Which press adjustment caused it remains unknown.\n\nView the source record\n↓\n\nCOLLECTION ENTRY\n\nObject record\nOBJECT\nWP-17\nMATERIAL\nTwo-colour proof on uncoated stock\nDIMENSIONS\n180 × 240 mm\nINK ORDER\nBlue arch, followed by orange arch\nSOURCE\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams are reconstructions for this exhibition.\n\nWest Pier Print Room\nBack to top ↑",
+      "reducedMotion": []
+    },
+    {
+      "width": 768,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Skip to the proofs",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 38.40625,
+            "y": 15.734375,
+            "width": 691.1875,
+            "height": 489.828125
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 0,
+            "y": 15.5625,
+            "width": 768,
+            "height": 616.25
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 38.40625,
+            "y": 321.8125,
+            "width": 691.1875,
+            "height": 492.78125
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "DIV",
+              "text": "CABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nTwo pulls of the same arch. Look wher",
+              "left": 38,
+              "right": 730,
+              "scroll": 698,
+              "client": 691,
+              "overflow": "visible"
+            },
+            {
+              "tag": "DIV",
+              "text": "PROOF A\nWP–17\nPROOF B\nWP–17",
+              "left": 391,
+              "right": 730,
+              "scroll": 345,
+              "client": 339,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to the proofs",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                121,
+                113,
+                126
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 3.551376183060345,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "Under the\nsecond colour",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                36,
+                33,
+                38
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 15.624523854292672,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "WP–17",
+              "fg": [
+                101,
+                95,
+                96
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 6.142328209138381,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Blue went down first, then orange. Compare the feet of the arches to see what changed.",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 8.210653892499105,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Reconstruction",
+              "fg": [
+                105,
+                98,
+                100
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 5.6441188556896975,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "READING THE PROOF",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare matching corners at the foot of each arch. In Proof B, more blue shows at the left",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 7.346508037942367,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                96,
+                73,
+                113
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 6.633239634811865,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A reconstruction. The orange arch sits inside the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "PROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B reconstruction. A wider strip of blue shows at the left foot, and the orange ink overhangs the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "3 mm to the right",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "DIV",
+              "text": "CABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nTwo pulls of the same arch. Look wher",
+              "left": 38,
+              "right": 730,
+              "scroll": 698,
+              "client": 691,
+              "overflow": "visible"
+            },
+            {
+              "tag": "DIV",
+              "text": "PROOF A\nWP–17\nPROOF B\nWP–17",
+              "left": 391,
+              "right": 730,
+              "scroll": 345,
+              "client": 339,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to the proofs",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                121,
+                113,
+                126
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 3.551376183060345,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "Under the\nsecond colour",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                36,
+                33,
+                38
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 15.624523854292672,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "WP–17",
+              "fg": [
+                101,
+                95,
+                96
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 6.142328209138381,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Blue went down first, then orange. Compare the feet of the arches to see what changed.",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 8.210653892499105,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Reconstruction",
+              "fg": [
+                105,
+                98,
+                100
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 5.6441188556896975,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "READING THE PROOF",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare matching corners at the foot of each arch. In Proof B, more blue shows at the left",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 7.346508037942367,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                96,
+                73,
+                113
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 6.633239634811865,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A reconstruction. The orange arch sits inside the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "PROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B reconstruction. A wider strip of blue shows at the left foot, and the orange ink overhangs the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "3 mm to the right",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to the proofs",
+        "outline": "3px solid rgb(117, 66, 161)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to the proofs\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nTwo pulls of the same arch. Look where the inks meet to see which way the second colour moved.\n\nCompare the pulls\n↓\nPROOF A\nWP–17\nPROOF B\nWP–17\n\nPROOF COMPARISON\n\nTwo pulls\n\nBlue went down first, then orange. Compare the feet of the arches to see what changed.\n\nFirst ink\nSecond ink\nPROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch.\n\nPROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left.\n\nREADING THE PROOF\n\nRead the edge\nStart at the feet.\n\nCompare matching corners at the foot of each arch. In Proof B, more blue shows at the left edge. At the right edge, orange reaches past the blue.\n\nFollow the straight sides.\n\nTrace those edges upwards. The same offset continues along the sides. Looking at just one curved edge can hide the shift.\n\n→\n3 mm to the right\n\nThe proofs show how far the orange impression moved and in which direction. Which press adjustment caused it remains unknown.\n\nView the source record\n↓\n\nCOLLECTION ENTRY\n\nObject record\nOBJECT\nWP-17\nMATERIAL\nTwo-colour proof on uncoated stock\nDIMENSIONS\n180 × 240 mm\nINK ORDER\nBlue arch, followed by orange arch\nSOURCE\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams are reconstructions for this exhibition.\n\nWest Pier Print Room\nBack to top ↑",
+      "reducedMotion": []
+    },
+    {
+      "width": 1440,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Skip to the proofs",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 72,
+            "y": 16.203125,
+            "width": 1296,
+            "height": 599.515625
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 0,
+            "y": 15.71875,
+            "width": 1440,
+            "height": 565.0625
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 72,
+            "y": 368.78125,
+            "width": 1296,
+            "height": 446.390625
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to the proofs",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                121,
+                113,
+                126
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 3.551376183060345,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "Under the\nsecond colour",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                36,
+                33,
+                38
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 15.624523854292672,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "WP–17",
+              "fg": [
+                101,
+                95,
+                96
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 6.142328209138381,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Blue went down first, then orange. Compare the feet of the arches to see what changed.",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 8.210653892499105,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Reconstruction",
+              "fg": [
+                105,
+                98,
+                100
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 5.6441188556896975,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "READING THE PROOF",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare matching corners at the foot of each arch. In Proof B, more blue shows at the left",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 7.346508037942367,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                96,
+                73,
+                113
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 6.633239634811865,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A reconstruction. The orange arch sits inside the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "PROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B reconstruction. A wider strip of blue shows at the left foot, and the orange ink overhangs the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "3 mm to the right",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [],
+          "contrast": [
+            {
+              "text": "Skip to the proofs",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Two pulls",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 15.094976898169906,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION\n/\nWP-17",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                121,
+                113,
+                126
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 3.551376183060345,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "Under the\nsecond colour",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                229,
+                221,
+                237
+              ],
+              "ratio": 12.038269431358797,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                36,
+                33,
+                38
+              ],
+              "ratio": 15.902533402921454,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 15.624523854292672,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "WP–17",
+              "fg": [
+                101,
+                95,
+                96
+              ],
+              "bg": [
+                255,
+                253,
+                246
+              ],
+              "ratio": 6.142328209138381,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Blue went down first, then orange. Compare the feet of the arches to see what changed.",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 8.210653892499105,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Reconstruction",
+              "fg": [
+                105,
+                98,
+                100
+              ],
+              "bg": [
+                250,
+                249,
+                245
+              ],
+              "ratio": 5.6441188556896975,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "READING THE PROOF",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Read the edge",
+              "fg": [
+                36,
+                33,
+                38
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 13.50627740091063,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare matching corners at the foot of each arch. In Proof B, more blue shows at the left",
+              "fg": [
+                80,
+                74,
+                77
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 7.346508037942367,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "→",
+              "fg": [
+                96,
+                73,
+                113
+              ],
+              "bg": [
+                239,
+                235,
+                242
+              ],
+              "ratio": 6.633239634811865,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "",
+              "width": 360
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Proof A reconstruction. The orange arch sits inside the blue arch, with a narrow blue rim on both sides.",
+              "width": 360,
+              "caption": "PROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "Proof B reconstruction. A wider strip of blue shows at the left foot, and the orange ink overhangs the blue at the right foot.",
+              "width": 360,
+              "caption": "PROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "The aligned pull",
+            "The shifted pull",
+            "Read the edge",
+            "Start at the feet.",
+            "Follow the straight sides.",
+            "3 mm to the right",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to the proofs",
+        "outline": "3px solid rgb(117, 66, 161)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to the proofs\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\n\nCABINET EXHIBITION\n/\nWP-17\n\nUnder the\nsecond colour\n\nTwo pulls of the same arch. Look where the inks meet to see which way the second colour moved.\n\nCompare the pulls\n↓\nPROOF A\nWP–17\nPROOF B\nWP–17\n\nPROOF COMPARISON\n\nTwo pulls\n\nBlue went down first, then orange. Compare the feet of the arches to see what changed.\n\nFirst ink\nSecond ink\nPROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch.\n\nPROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left.\n\nREADING THE PROOF\n\nRead the edge\nStart at the feet.\n\nCompare matching corners at the foot of each arch. In Proof B, more blue shows at the left edge. At the right edge, orange reaches past the blue.\n\nFollow the straight sides.\n\nTrace those edges upwards. The same offset continues along the sides. Looking at just one curved edge can hide the shift.\n\n→\n3 mm to the right\n\nThe proofs show how far the orange impression moved and in which direction. Which press adjustment caused it remains unknown.\n\nView the source record\n↓\n\nCOLLECTION ENTRY\n\nObject record\nOBJECT\nWP-17\nMATERIAL\nTwo-colour proof on uncoated stock\nDIMENSIONS\n180 × 240 mm\nINK ORDER\nBlue arch, followed by orange arch\nSOURCE\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams are reconstructions for this exhibition.\n\nWest Pier Print Room\nBack to top ↑",
+      "reducedMotion": []
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-B5TZTFBn.js",
+      "bytes": 225385,
+      "gzip": 69443
+    },
+    {
+      "name": "index-BlV44DNs.css",
+      "bytes": 6254,
+      "gzip": 2195
+    }
+  ],
+  "browser": "159.0.8154.6"
+}

@@ -1,0 +1,60 @@
+{
+  "pilot": [
+    "01-reading",
+    "03-bench",
+    "04-desk",
+    "06-date",
+    "07-live"
+  ],
+  "all_cases": {
+    "01-reading": "starter",
+    "02-library": "starter",
+    "03-bench": "starter",
+    "04-desk": "redux",
+    "05-viewings": "query",
+    "06-date": "react-aria",
+    "07-live": "query",
+    "08-parcel": "starter",
+    "09-duplicate": "redux",
+    "10-templates": null
+  },
+  "limit_seconds": 240,
+  "frozen_case_files": {
+    "common.txt": "a9fd19646a3accd1fd0104d929937867980b35c6625b612e85b9084ca81841cb",
+    "rubric.md": "f8543d807712653d45ac0bea6ae22a43dc586165fe021c31a9d3bb37bffa8e97",
+    "run.py": "eb8a64a8b0914f3a1482b3f5b83cddc6f2355a552914b8e26796e6b153086d64",
+    "cases/01-reading.md": "e1739ca12a617f1a432b4565ba25fff8c4bef76510e04b88041d085109554815",
+    "cases/02-library.md": "a1a445565ba942ecb737ccb0189b07f00fbc460a8689a51fd6542048e0b16d8d",
+    "cases/03-bench.md": "34ef549a5f3246b30e49b71209d9f98543f303e1dbc2c9e14442e098c5e650d8",
+    "cases/04-desk.md": "64bc9fb23f044cc3b025dd52c8f4b01caa14094f5f0fa48d6e02c441b70387ac",
+    "cases/05-viewings.md": "064a42fe3834fc50a146ff34a0be603bc5cf9385003363b297a38109d76b9780",
+    "cases/06-date.md": "b6c8d36a946ce28d3348648350df3b5ebaa25660e2ceb7a78595d009533f857e",
+    "cases/07-live.md": "e82d857cd97d24e6c97ae0053aa1971338b6020234851ee2b60e90c847fa46f1",
+    "cases/08-parcel.md": "802f0a1663d8d21537a9328f13431084dd641ac6b437e001acda09b46d176cca",
+    "cases/09-duplicate.md": "f982bdf0310f6cca50c037597799438618628e0c0c8696b4017c0680adb384a0",
+    "cases/10-templates.md": "e79af821a960d3846245a19fad4fe1f25b6b6875e47a5169749e5e1884e99d9e",
+    "environments/query/package-lock.json": "cb6b843d5834ffacef157647c30aba23e9cf89049d3bfb086bd2de617314d676",
+    "environments/query/package.json": "77f73a23f7917498d3787a67e89f8228bf607a21789d8f471ed7ab7a87aed41a",
+    "environments/redux/package-lock.json": "8a01aaefd626c0eb320bd63a163db0d4f8379992ed873edab61ec533e3c11ec5",
+    "environments/redux/package.json": "5997900b4638a2a2051a263d87b5558769035e32d9f3e9c7098ad633f85d68b3"
+  },
+  "baseline_dependency_commit": "00b964f9d8a3cb844ff9fbc0bef5417df41410c7",
+  "dependency_hashes": {
+    "query": {
+      "package.json": "77f73a23f7917498d3787a67e89f8228bf607a21789d8f471ed7ab7a87aed41a",
+      "package-lock.json": "cb6b843d5834ffacef157647c30aba23e9cf89049d3bfb086bd2de617314d676"
+    },
+    "react-aria": {
+      "package.json": "e9acdba2d1c8bdbe8a56af82de8b1358d95bd8c8500e500dd9f21f626e8f75ad",
+      "package-lock.json": "a10407d20cc7e6891a898ec1933c26fdcf70de5784d232bdad632d8fb98c8726"
+    },
+    "redux": {
+      "package.json": "5997900b4638a2a2051a263d87b5558769035e32d9f3e9c7098ad633f85d68b3",
+      "package-lock.json": "8a01aaefd626c0eb320bd63a163db0d4f8379992ed873edab61ec533e3c11ec5"
+    },
+    "starter": {
+      "package.json": "f167ad5ac9451b283412f34ec1b4f9629a07fffb41c7a9d743d80f8b2b0895be",
+      "package-lock.json": "163fb06f9381f90219c4a83c6b0b4f10c01f33b903d297d2d7a0cd805d95139c"
+    }
+  }
+}

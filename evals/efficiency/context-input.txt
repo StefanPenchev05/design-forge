@@ -1,0 +1,5 @@
+# West Pier print desk
+Last handoff at desk revision 1. Refer to the current source for any later moves.
+- Paper background, dark ink, green primary actions. Tokens in src/desk.css. Shared label control in src/TitleField.tsx.
+- The desk owns its two local input drafts. Browser-local pins were managed in src/saved-stock.ts under west-pier.pins.v1 as an array of names.
+- Local native controls, React and Vite. Verify the current package scripts before reusing them.

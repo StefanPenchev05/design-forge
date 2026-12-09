@@ -1,0 +1,7 @@
+Running 5 tests using 1 worker
+  ✓  1 ledger.spec.ts:5:3 › compare firings and inspect a gap at 320px (2.5s)
+  ✓  2 ledger.spec.ts:5:3 › compare firings and inspect a gap at 768px (388ms)
+  ✓  3 ledger.spec.ts:5:3 › compare firings and inspect a gap at 1440px (411ms)
+  ✓  4 ledger.spec.ts:77:1 › load failure can be retried from the keyboard (294ms)
+  ✓  5 ledger.spec.ts:94:1 › an empty log offers no misleading chart or measurements (124ms)
+  5 passed (7.3s)

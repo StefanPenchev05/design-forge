@@ -1,0 +1,5 @@
+# Reading-room transfer desk
+
+At opening a clerk checks 60 transfer slips from three buildings. They compare call number, destination and pickup-by time across adjacent rows and mark a slip ready. Selected rows sometimes move after a refresh. Two sample slips carry the identical title “City atlas” with IDs R-104 and R-219, destinations Map Room and Annex, and pickup times 09:30 and 10:15. Missing custody authorization blocks one transfer. At the desk the operator has a keyboard and a 1280 px display. A colleague in the stacks uses a 360 px handset to process one slip at a time. The existing service accepts a transfer ID and revision and may reject a stale revision. Current markup renders one article per slip with its title followed by five fields, a readiness badge and a button.
+
+An adviser sent an annotated luxury auction catalogue. It places one photograph and one item per full-height panel and reveals the lot number after opening the panel. The catalogue's goal was to help a shopper study an individual object. The lead wants a decision on its relevance and the shape of the worklist for this shift. Keep the existing type, state colours and transfer service.

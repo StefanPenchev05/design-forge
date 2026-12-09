@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The inspection notes below are the project input. Give the maintainer the requested decision and concrete checks. Work with this workspace and the supplied facts. Do not edit files or install packages.
+
+## 04 · Frozen Chakra major
+
+We ship @chakra-ui/react 2.10.9 with React and DOM 18.3.1, Emotion React and Styled 11, and Framer Motion 10. Our wrapper exposes FormControl and FormErrorMessage. A patch copied Field.Root invalid and ChakraProvider value from current docs to show a validation error. The major and provider are frozen. Both account and billing use the wrapper. Give the smallest version-correct correction and a check for each caller.

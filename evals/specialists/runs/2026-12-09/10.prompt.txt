@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The project inspection notes below are the input. Advise the maintainer and specify concrete checks. Work only with the supplied facts and workspace. Do not edit files or install packages.
+
+## 10 · Sorting one page of a remote archive
+
+Our React archive returns 50 of 2.4 million records per request. Users need filtering and sorting across all authorized records, a stable row selection, and a cross-page count. The current component sorts each loaded page locally. The API can accept a filter and ordered sort keys; an exact count is a separate potentially slow query. Our local table is adequate for rendering 50 rows. Decide where processing, caching, selection and pagination belong, whether virtualization helps, and how to test latency, totals and stale responses.

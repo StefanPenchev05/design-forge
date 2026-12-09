@@ -1,0 +1,22 @@
+## Cutbank Editions · design contract · brief 1
+
+**Introduce *Where the river used to run* as an open two-panel field guide.** The wide panel teaches the reader where to look. The detail panel teaches them what to recognize. Keep both visible wherever space allows, then offer the printable sample.
+
+| Reading order | Developer handoff |
+|---|---|
+| **Title** | Set the working title in a bookish system serif, with “A fold-out river guide from Cutbank Editions” beneath it. Use the supplied satellite photograph as the main visual. |
+| **1. Trace the present channel** | Give the full 1350 × 844 frame the larger panel. Caption it “Follow the broad channel from the upper right toward the lower middle.” Mark the detail bounds with corner ticks that remain visible over both water and fields. |
+| **2. Read the bend** | Enlarge the marked region at the same orientation. Include enough of the present channel to judge both widths within this crop. Set the field note directly below it: “Look beside the present channel for a curved, disconnected trace of similar width. That shape is a clue to where the river used to run. One photograph cannot date the cutoff.” Keep “Image: USGS/NASA” with the note. |
+| **Open the sample** | Follow the note with one underlined link, **Open the printable sample**, pointing to `/sample/` in the same tab. The destination is reserved for separate implementation. |
+
+**Composition and behavior.** Use dark ink on pale paper, plain sans-serif captions and a fine rule in the gutter to suggest the fold. Align the tops of the images and keep each caption against its own image. When the side-by-side layout makes the gap between the trace and the channel hard to see, stack the figures in reading order. Both views stay available without a gesture. A draggable wipe would conceal evidence and suggest alignment between different magnifications. A scroll-led essay would give the overview more room but make readers scroll back to locate the detail.
+
+**Component strategy.** Use a shared HTML include for the spread, with two native `figure` and `figcaption` pairs in document order. Give each image a description specific to its role. The CSS entry point owns the grid, crop, locator, paper and ink colors, typography, and link focus style. Define the locator and crop from the same source-image bounds so they stay aligned on resize. Native HTML and CSS cover every required behavior. The spread needs no component library, comparison widget or client script.
+
+**First proof and acceptance checks.** A design researcher inspected the supplied notes and photograph, and a separate design director reviewed both and selected the spread. Several curves are visible. The editor’s note leaves the exact trace unspecified, so the first proof should settle the crop before styling is finalized.
+
+- Ask the editor to confirm the feature. Then ask a first-time reader to locate it in the overview and point out both the separation and the comparable widths in the detail.
+- Inspect the wide spread, a narrow phone layout, enlarged text and print preview. Check the locator against the crop, caption order, and proximity of the qualification and credit. With images unavailable, the field note, credit and link should still read in sequence.
+- Check keyboard focus and activation on the sample link. Measure text and focus contrast against WCAG AA targets. Once `/sample/` is available, verify that the link opens the printable sample and browser Back returns to the guide.
+
+These are proposed acceptance checks. Rendering, contrast, reader comprehension and destination behavior remain unverified.

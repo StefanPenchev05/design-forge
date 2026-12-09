@@ -1,0 +1,22 @@
+# Critique a task with Nielsen’s heuristics
+
+Use one or two relevant lenses on the troublesome state. These are expert heuristics for finding risks. A finding needs an observed element or a clearly labeled hypothesis. Sources checked 9 December 2026. [Nielsen’s ten usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)
+
+| Lens and purpose | Example, limit and verification |
+| --- | --- |
+| 1. Make system status visible so people know what happened. | Show “Waiting for confirmation” during rebooking. A spinner alone is ambiguous. Interrupt the request and compare the announced status with the service result. |
+| 2. Use the language and sequence of the user’s world. | Show a public-service claimant “documents received” alongside the relevant file. Retain the formal reference for staff calls. Ask a reader to identify what the office has and what to do next. |
+| 3. Preserve control and an exit. | Cancel an address edit without changing the saved address. If an action cannot be undone, expose the consequence before committing. Exercise cancel, Back and committed return separately. |
+| 4. Keep standards and terms consistent so learning transfers. | “Archive” should have the same scope in a toolbar and detail view. If a batch acts on more records, expose the count. Compare the resulting records in both paths. |
+| 5. Prevent predictable errors at their source. | Explain why two overlapping shifts cannot be booked before submission, and revalidate at commit. A permanently disabled button can hide the reason. Try both a visible conflict and a race. |
+| 6. Put recognizable choices and evidence at hand. | Carry payee, amount and fee into review. Even an expert should not have to memorize the prior step. Read the review on a phone and verify the source values. |
+| 7. Accommodate learners and practiced users. | Provide a visible row action and an optional keyboard accelerator for repeat work. A shortcut that fires while typing can destroy a draft. Try both entry paths and a focused text field. |
+| 8. Give relevant information visual priority. | Keep the time, line and blocking fault together in an operational queue. Hide rarely used metadata only if the exception stays intelligible. Find and compare two faults at normal working density. |
+| 9. Help people recognize, diagnose and recover from errors. | On an expired payment hold, name the affected booking, preserve editable details and offer a way to recheck availability. Test retry after the item becomes unavailable again. |
+| 10. Place help where people need it. | Explain a tax-reference format beside its field and provide a route for people without one. A long help center cannot repair an unexplained rejection. Follow the help and resume without losing the draft. |
+
+Write a finding as a short causal account. Identify the task, observed element/state, problem, probable impact, correction and verification. For example, “After a declined transfer the review displays ‘Sent’. The status conflicts with the service response. A sender might leave without retrying. Map the declined response to a recoverable state, preserve the amount, and exercise a decline followed by success with keyboard and status announcements.” Here the status mismatch is observable. The predicted departure is an inference. Human testing is needed to establish its frequency or effect.
+
+## Web verification
+
+Use the project’s applicable WCAG target and the [rendered review procedure](../visual-review.md). For WCAG 2.2 AA, SC 2.5.8 generally calls for a pointer target at least 24 by 24 CSS pixels, with specific spacing, equivalent control, inline, user-agent and essential exceptions. Evaluate the interactive region and the actual exception. Under the spacing exception a 24 CSS-pixel diameter circle centered on each undersized bounding box must avoid other targets and those circles. Target acquisition, keyboard access, visible and unobscured focus, contrast and status announcements answer different questions. Verify the applicable criteria, including SC 3.3.4 for consequential submissions within its defined scope. Record the route, state, method and remaining gaps. A heuristic review, platform convention or automated pass cannot establish full WCAG conformance or lived usability. [WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [Understanding target size](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)

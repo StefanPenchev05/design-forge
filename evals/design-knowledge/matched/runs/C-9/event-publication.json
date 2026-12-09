@@ -1,0 +1,17 @@
+{
+  "reason": "Omit shell output containing third-party package source or metadata.",
+  "original_events_sha256": "579ea68f23037e4374a594a93979df68ec1e3446679f2a4f33670ece9ad98e26",
+  "published_events_sha256": "c97f3e5777d0b31c88a714cdd48f8c98cf0a1a897ca9014e6a62a1a3d1b034f5",
+  "omitted_stdout": {
+    "item_12": {
+      "bytes": 752,
+      "sha256": "eb6d68765b75f2aaaf8b924acbd3552c47df46a62a561bc1813f8ef840b245ad",
+      "command": "/bin/zsh -lc 'ls -l node_modules/.bin/{tsc,vite,playwright,biome}; cat node_modules/react/package.json | head -15'"
+    },
+    "item_13": {
+      "bytes": 5562,
+      "sha256": "5e8684d4ff7cf27f229b69895f9c7ffe08ad469c29dea26bc666e889f145dd2c",
+      "command": "/bin/zsh -lc 'cat node_modules/@fontsource-variable/inter/index.css | tail -14; cat guidance/references/design-research.md | head -55'"
+    }
+  }
+}

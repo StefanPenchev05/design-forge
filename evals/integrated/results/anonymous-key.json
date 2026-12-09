@@ -1,0 +1,70 @@
+{
+  "recruitment": {
+    "ids": {
+      "A": "View 447",
+      "B": "View 464",
+      "C": "View 164",
+      "D": "View 900"
+    },
+    "pairs": [
+      [
+        "View 164",
+        "View 447"
+      ],
+      [
+        "View 900",
+        "View 464"
+      ],
+      [
+        "View 464",
+        "View 447"
+      ],
+      [
+        "View 164",
+        "View 464"
+      ],
+      [
+        "View 447",
+        "View 900"
+      ],
+      [
+        "View 900",
+        "View 164"
+      ]
+    ]
+  },
+  "editorial": {
+    "ids": {
+      "A": "View 496",
+      "B": "View 235",
+      "C": "View 417",
+      "D": "View 398"
+    },
+    "pairs": [
+      [
+        "View 417",
+        "View 235"
+      ],
+      [
+        "View 417",
+        "View 496"
+      ],
+      [
+        "View 235",
+        "View 398"
+      ],
+      [
+        "View 496",
+        "View 235"
+      ],
+      [
+        "View 417",
+        "View 398"
+      ],
+      [
+        "View 496",
+        "View 398"
+      ]
+    ]
+  }
+}

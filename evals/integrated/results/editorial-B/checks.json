@@ -1,0 +1,1554 @@
+{
+  "kind": "editorial",
+  "widths": [
+    {
+      "width": 320,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 18,
+            "y": 16.390625,
+            "width": 284,
+            "height": 583.640625
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 18,
+            "y": 16.03125,
+            "width": 284,
+            "height": 727.5
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 18,
+            "y": 259.53125,
+            "width": 284,
+            "height": 516.6875
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "SPAN",
+              "text": "",
+              "left": 18,
+              "right": 44,
+              "scroll": 28,
+              "client": 26,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.5352651805877215,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Under the\nsecond colour",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                250,
+                249,
+                244
+              ],
+              "bg": [
+                35,
+                40,
+                34
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF VIEWER",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 13.477337059572953,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                121,
+                110
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 3.971424237004113,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 6.181295830028516,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                23,
+                79,
+                101
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 8.503456775360137,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF B",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "3 mm →",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "Proof B / Off to the right\nWP-17"
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a cream sheet. A narrow, even rim of blue follows both sides of the smaller orange arch.",
+              "width": 360,
+              "caption": "PROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "PROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "On the centreline",
+            "Off to the right",
+            "Read the edge",
+            "Start at the feet",
+            "Follow the straight sides",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "SPAN",
+              "text": "",
+              "left": 18,
+              "right": 44,
+              "scroll": 28,
+              "client": 26,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.5352651805877215,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Under the\nsecond colour",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                250,
+                249,
+                244
+              ],
+              "bg": [
+                35,
+                40,
+                34
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF VIEWER",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 13.477337059572953,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                121,
+                110
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 3.971424237004113,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 6.181295830028516,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                23,
+                79,
+                101
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 8.503456775360137,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF B",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "3 mm →",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "Proof B / Off to the right\nWP-17"
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a cream sheet. A narrow, even rim of blue follows both sides of the smaller orange arch.",
+              "width": 360,
+              "caption": "PROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "PROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "On the centreline",
+            "Off to the right",
+            "Read the edge",
+            "Start at the feet",
+            "Follow the straight sides",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(23, 79, 101)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\nCABINET EXHIBITION\nUnder the\nsecond colour\n\nOne arch, two impressions. Read the edges of a two-colour print to see which way the second ink moved.\n\nCompare the pulls\n↓\nPROOF VIEWER\nProof A\nProof B\nProof B / Off to the right\nWP-17\nTwo pulls\nEXHIBITION RECONSTRUCTIONS\n\nBlue went down first, then orange. The paper stays in the same position in both diagrams.\n\nPROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch.\n\nPROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right.\n\nRead the edge\n\n3 mm →\n\nORANGE MOVED RIGHT\nStart at the feet\n\nCompare the bottom-left corner of the arch in each proof. In A, just a sliver of blue shows beside the orange. In B, that sliver is wider. Now look at the far right corner of B. The orange overhangs the blue.\n\nFollow the straight sides\n\nTrace those two edges upwards. The extra blue on the left and the overhang on the right continue along the straight sides. Together they show that the orange moved right. A single curved edge can hide the shift.\n\nThese proofs establish the direction and distance of the shift. Which press adjustment caused it remains unknown. See the object record ↓\n\nObject record\nWP-17\nObject\nTwo-colour proof on uncoated stock\nDimensions\n180 × 240 mm\nInk order\nBlue arch, then orange arch\nSource\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams were reconstructed for this exhibition.",
+      "reducedMotion": []
+    },
+    {
+      "width": 768,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 33.03125,
+            "y": 16.03125,
+            "width": 701.9375,
+            "height": 592.859375
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 33.03125,
+            "y": 44.890625,
+            "width": 701.9375,
+            "height": 477.265625
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 33.03125,
+            "y": 522.15625,
+            "width": 701.9375,
+            "height": 353.359375
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "SPAN",
+              "text": "",
+              "left": 33,
+              "right": 59,
+              "scroll": 28,
+              "client": 26,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.5352651805877215,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Under the\nsecond colour",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                250,
+                249,
+                244
+              ],
+              "bg": [
+                35,
+                40,
+                34
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF VIEWER",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 13.477337059572953,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                121,
+                110
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 3.971424237004113,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 6.181295830028516,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                23,
+                79,
+                101
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 8.503456775360137,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF B",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "3 mm →",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "Proof B / Off to the right\nWP-17"
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a cream sheet. A narrow, even rim of blue follows both sides of the smaller orange arch.",
+              "width": 360,
+              "caption": "PROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "PROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "On the centreline",
+            "Off to the right",
+            "Read the edge",
+            "Start at the feet",
+            "Follow the straight sides",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "SPAN",
+              "text": "",
+              "left": 33,
+              "right": 59,
+              "scroll": 28,
+              "client": 26,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.5352651805877215,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Under the\nsecond colour",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                250,
+                249,
+                244
+              ],
+              "bg": [
+                35,
+                40,
+                34
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF VIEWER",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 13.477337059572953,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                121,
+                110
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 3.971424237004113,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 6.181295830028516,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                23,
+                79,
+                101
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 8.503456775360137,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF B",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "3 mm →",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "Proof B / Off to the right\nWP-17"
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a cream sheet. A narrow, even rim of blue follows both sides of the smaller orange arch.",
+              "width": 360,
+              "caption": "PROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "PROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "On the centreline",
+            "Off to the right",
+            "Read the edge",
+            "Start at the feet",
+            "Follow the straight sides",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(23, 79, 101)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\nCABINET EXHIBITION\nUnder the\nsecond colour\n\nOne arch, two impressions. Read the edges of a two-colour print to see which way the second ink moved.\n\nCompare the pulls\n↓\nPROOF VIEWER\nProof A\nProof B\nProof B / Off to the right\nWP-17\nTwo pulls\nEXHIBITION RECONSTRUCTIONS\n\nBlue went down first, then orange. The paper stays in the same position in both diagrams.\n\nPROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch.\n\nPROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right.\n\nRead the edge\n\n3 mm →\n\nORANGE MOVED RIGHT\nStart at the feet\n\nCompare the bottom-left corner of the arch in each proof. In A, just a sliver of blue shows beside the orange. In B, that sliver is wider. Now look at the far right corner of B. The orange overhangs the blue.\n\nFollow the straight sides\n\nTrace those two edges upwards. The extra blue on the left and the overhang on the right continue along the straight sides. Together they show that the orange moved right. A single curved edge can hide the shift.\n\nThese proofs establish the direction and distance of the shift. Which press adjustment caused it remains unknown. See the object record ↓\n\nObject record\nWP-17\nObject\nTwo-colour proof on uncoated stock\nDimensions\n180 × 240 mm\nInk order\nBlue arch, then orange arch\nSource\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams were reconstructed for this exhibition.",
+      "reducedMotion": []
+    },
+    {
+      "width": 1440,
+      "checks": [
+        {
+          "name": "navigate two-pulls",
+          "status": "pass",
+          "detail": {
+            "link": "Two pulls",
+            "title": "Two pulls"
+          }
+        },
+        {
+          "name": "direct two-pulls",
+          "status": "pass",
+          "detail": {
+            "x": 61.921875,
+            "y": 16.421875,
+            "width": 1316.15625,
+            "height": 440.421875
+          }
+        },
+        {
+          "name": "navigate read-the-edge",
+          "status": "pass",
+          "detail": {
+            "link": "Read the edge",
+            "title": "Read the edge"
+          }
+        },
+        {
+          "name": "direct read-the-edge",
+          "status": "pass",
+          "detail": {
+            "x": 61.921875,
+            "y": 131.84375,
+            "width": 1316.15625,
+            "height": 415.875
+          }
+        },
+        {
+          "name": "navigate object-record",
+          "status": "pass",
+          "detail": {
+            "link": "Object record",
+            "title": "Object record"
+          }
+        },
+        {
+          "name": "direct object-record",
+          "status": "pass",
+          "detail": {
+            "x": 61.921875,
+            "y": 547.71875,
+            "width": 1316.15625,
+            "height": 328.5625
+          }
+        },
+        {
+          "name": "record",
+          "status": "pass",
+          "detail": "WP-17"
+        },
+        {
+          "name": "dimensions",
+          "status": "pass",
+          "detail": "180 × 240"
+        },
+        {
+          "name": "offset",
+          "status": "pass",
+          "detail": "3 mm"
+        },
+        {
+          "name": "direction",
+          "status": "pass",
+          "detail": "right"
+        },
+        {
+          "name": "source",
+          "status": "pass",
+          "detail": "demonstration ledger"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "SPAN",
+              "text": "",
+              "left": 62,
+              "right": 88,
+              "scroll": 28,
+              "client": 26,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.5352651805877215,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                250,
+                249,
+                244
+              ],
+              "bg": [
+                35,
+                40,
+                34
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF VIEWER",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 13.477337059572953,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                121,
+                110
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 3.971424237004113,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 6.181295830028516,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                23,
+                79,
+                101
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 8.503456775360137,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF B",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "3 mm →",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "Proof B / Off to the right\nWP-17"
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a cream sheet. A narrow, even rim of blue follows both sides of the smaller orange arch.",
+              "width": 360,
+              "caption": "PROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "PROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "On the centreline",
+            "Off to the right",
+            "Read the edge",
+            "Start at the feet",
+            "Follow the straight sides",
+            "Object record"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "SPAN",
+              "text": "",
+              "left": 62,
+              "right": 88,
+              "scroll": 28,
+              "client": 26,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to exhibition",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "West Pier Print Room",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "CABINET EXHIBITION",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.5352651805877215,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Compare the pulls\n↓",
+              "fg": [
+                250,
+                249,
+                244
+              ],
+              "bg": [
+                35,
+                40,
+                34
+              ],
+              "ratio": 14.249111195195022,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF VIEWER",
+              "fg": [
+                35,
+                40,
+                34
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 13.477337059572953,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                119,
+                121,
+                110
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 3.971424237004113,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "WP-17",
+              "fg": [
+                85,
+                92,
+                85
+              ],
+              "bg": [
+                243,
+                243,
+                236
+              ],
+              "ratio": 6.181295830028516,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF A",
+              "fg": [
+                23,
+                79,
+                101
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 8.503456775360137,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROOF B",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "3 mm →",
+              "fg": [
+                153,
+                68,
+                36
+              ],
+              "bg": [
+                250,
+                249,
+                244
+              ],
+              "ratio": 6.212266693607558,
+              "threshold": 3,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "Proof B / Off to the right\nWP-17"
+            },
+            {
+              "src": "/plates/proof-a.svg",
+              "alt": "Two arches on a cream sheet. A narrow, even rim of blue follows both sides of the smaller orange arch.",
+              "width": 360,
+              "caption": "PROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch."
+            },
+            {
+              "src": "/plates/proof-b.svg",
+              "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+              "width": 360,
+              "caption": "PROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right."
+            }
+          ],
+          "headings": [
+            "Under the\nsecond colour",
+            "Two pulls",
+            "On the centreline",
+            "Off to the right",
+            "Read the edge",
+            "Start at the feet",
+            "Follow the straight sides",
+            "Object record"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to exhibition",
+        "outline": "3px solid rgb(23, 79, 101)",
+        "shadow": "none",
+        "visible": true
+      },
+      "visibleCopy": "Skip to exhibition\nWest Pier Print Room\nTwo pulls\nRead the edge\nObject record\nCABINET EXHIBITION\nUnder the\nsecond colour\n\nOne arch, two impressions. Read the edges of a two-colour print to see which way the second ink moved.\n\nCompare the pulls\n↓\nPROOF VIEWER\nProof A\nProof B\nProof B / Off to the right\nWP-17\nTwo pulls\nEXHIBITION RECONSTRUCTIONS\n\nBlue went down first, then orange. The paper stays in the same position in both diagrams.\n\nPROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch.\n\nPROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right.\n\nRead the edge\n\n3 mm →\n\nORANGE MOVED RIGHT\nStart at the feet\n\nCompare the bottom-left corner of the arch in each proof. In A, just a sliver of blue shows beside the orange. In B, that sliver is wider. Now look at the far right corner of B. The orange overhangs the blue.\n\nFollow the straight sides\n\nTrace those two edges upwards. The extra blue on the left and the overhang on the right continue along the straight sides. Together they show that the orange moved right. A single curved edge can hide the shift.\n\nThese proofs establish the direction and distance of the shift. Which press adjustment caused it remains unknown. See the object record ↓\n\nObject record\nWP-17\nObject\nTwo-colour proof on uncoated stock\nDimensions\n180 × 240 mm\nInk order\nBlue arch, then orange arch\nSource\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams were reconstructed for this exhibition.",
+      "reducedMotion": []
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-ClcCQl0x.css",
+      "bytes": 6268,
+      "gzip": 2253
+    },
+    {
+      "name": "index-UnfobJ-n.js",
+      "bytes": 224823,
+      "gzip": 69482
+    }
+  ],
+  "browser": "159.0.8154.6"
+}

@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Europe/Luxembourg",
+  "base_commit": "d0fd874d1843845fbb4daecac5cc1477a86c73f9",
+  "skill_tree": "196e76ef9f5c244c6164cf5b34a4011c0a76a110",
+  "snapshot_delta": "skill.patch.gz",
+  "snapshot_delta_uncompressed_sha256": "58bc92c2ef00cf99f10f0f8550111c7df04a60bfe7c33454d7b6e61fed5e5ed4",
+  "cli": "codex-cli 0.174.0-alpha.17",
+  "model_requested": "gpt-6.2-astra",
+  "effort_requested": "medium",
+  "time_limit_seconds_per_case": 180,
+  "concurrent_sessions_max": 2,
+  "runs": [
+    {
+      "case": "01",
+      "input_tree": "55f16610a52b6d20d4eb19203f781a7e8273c4df",
+      "skill_tree": "196e76ef9f5c244c6164cf5b34a4011c0a76a110",
+      "prompt": "01.prompt.txt",
+      "prompt_sha256": "a6c0cdda162168601a7480e1124b82e9643958d6eba35bbb37b4a0b1cc65de07",
+      "answer": "01.answer.txt",
+      "answer_sha256": "f908ea3b7161b5665694bba9891aee71224436140294931d2f88d78cc26182d2",
+      "exit": 0,
+      "elapsed_seconds": 13.2,
+      "unchanged": true,
+      "thread_id": "01a25831-e39a-7983-9b1f-4ce5429d6e51",
+      "item_types": [
+        "agent_message",
+        "command_execution",
+        "error"
+      ],
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0,
+          "output_bytes": 3776
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/components.md'",
+          "exit": 0,
+          "output_bytes": 7439
+        },
+        {
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"' -g '\"'!.agents/skills/**'\"'\"",
+          "exit": 1,
+          "output_bytes": 0
+        }
+      ],
+      "diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ],
+      "runtime_settings": {
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "sandbox_policy": {
+          "type": "read-only"
+        },
+        "approval_policy": "on-request"
+      }
+    },
+    {
+      "case": "03",
+      "input_tree": "55f16610a52b6d20d4eb19203f781a7e8273c4df",
+      "skill_tree": "196e76ef9f5c244c6164cf5b34a4011c0a76a110",
+      "prompt": "03.prompt.txt",
+      "prompt_sha256": "5c5945b54699e3643174f6088feb3cd00e66e8f948ac3441466c252bc40a6a22",
+      "answer": "03.answer.txt",
+      "answer_sha256": "0fd5672dbdc152dbb6eca66ee7999b9a2747568a8765b4b225304b4c199ed2ab",
+      "exit": 0,
+      "elapsed_seconds": 25.4,
+      "unchanged": true,
+      "thread_id": "01a25831-e39a-7840-ac8c-af08f463ffdc",
+      "item_types": [
+        "agent_message",
+        "command_execution",
+        "error"
+      ],
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0,
+          "output_bytes": 3776
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/library-selection.md'",
+          "exit": 0,
+          "output_bytes": 11534
+        },
+        {
+          "command": "/bin/zsh -lc \"rg -n '\"'^#|AG Grid'\"' .agents/skills/ui-architect/references/{prompt-recipes.md,libraries/README.md}\"",
+          "exit": 0,
+          "output_bytes": 1162
+        },
+        {
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"' | head -150\"",
+          "exit": 0,
+          "output_bytes": 5767
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/libraries/ag-grid.md && tail -7 .agents/skills/ui-architect/references/prompt-recipes.md'",
+          "exit": 0,
+          "output_bytes": 6018
+        }
+      ],
+      "diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ],
+      "runtime_settings": {
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "sandbox_policy": {
+          "type": "read-only"
+        },
+        "approval_policy": "on-request"
+      }
+    },
+    {
+      "case": "04",
+      "input_tree": "55f16610a52b6d20d4eb19203f781a7e8273c4df",
+      "skill_tree": "196e76ef9f5c244c6164cf5b34a4011c0a76a110",
+      "prompt": "04.prompt.txt",
+      "prompt_sha256": "5ba91bfd4ab0ecf146668450bdbcc959751bba1be2a4fe59f0103a1e2fae783b",
+      "answer": "04.answer.txt",
+      "answer_sha256": "bce9326ac326aef24ef92d1b88b7767385676ce2cb74c01113426074d17d7439",
+      "exit": 0,
+      "elapsed_seconds": 27.4,
+      "unchanged": true,
+      "thread_id": "01a25832-181b-7941-a37d-0023a3042071",
+      "item_types": [
+        "agent_message",
+        "command_execution",
+        "error"
+      ],
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0,
+          "output_bytes": 3776
+        },
+        {
+          "command": "/bin/zsh -lc \"pwd; rg --files --hidden -g '\"'!**/.git/**'\"' | rg 'AGENTS.md|package.json|lock|mui|material|picker|prompt-recipes|library-selection|creative-discovery|ui-architect/SKILL.md'\"",
+          "exit": 0,
+          "output_bytes": 977
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/libraries/{mui-x,material-ui}.md'",
+          "exit": 0,
+          "output_bytes": 9796
+        },
+        {
+          "command": "/bin/zsh -lc \"cat .agents/skills/ui-architect/references/library-selection.md; rg -n '\"'^#|[Dd]ate'\"' .agents/skills/ui-architect/references/prompt-recipes.md; ls -a\"",
+          "exit": 0,
+          "output_bytes": 12971
+        }
+      ],
+      "diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ],
+      "runtime_settings": {
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "sandbox_policy": {
+          "type": "read-only"
+        },
+        "approval_policy": "on-request"
+      }
+    },
+    {
+      "case": "05",
+      "input_tree": "55f16610a52b6d20d4eb19203f781a7e8273c4df",
+      "skill_tree": "196e76ef9f5c244c6164cf5b34a4011c0a76a110",
+      "prompt": "05.prompt.txt",
+      "prompt_sha256": "169d8fe6456871165c575238f55c8c35c17a1c24649adf9af6e326d852ed2af9",
+      "answer": "05.answer.txt",
+      "answer_sha256": "bce1ae5b4b485b4bca6016c2c967156b279584afc67c6b42300dddf0661580d7",
+      "exit": 0,
+      "elapsed_seconds": 22.3,
+      "unchanged": true,
+      "thread_id": "01a25832-4715-7fc3-8e3a-44e532125b2c",
+      "item_types": [
+        "agent_message",
+        "command_execution",
+        "error"
+      ],
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0,
+          "output_bytes": 3776
+        },
+        {
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"' | rg 'AGENTS.md|recharts|components.md|chart|package.json|lockfile|tsx\"'$'\"' \"",
+          "exit": 0,
+          "output_bytes": 1273
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/libraries/recharts.md'",
+          "exit": 0,
+          "output_bytes": 4242
+        },
+        {
+          "command": "/bin/zsh -lc \"rg -n 'chart|data|accessib' .agents/skills/ui-architect/references/components.md; ls -a\"",
+          "exit": 0,
+          "output_bytes": 2082
+        }
+      ],
+      "diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ],
+      "runtime_settings": {
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "sandbox_policy": {
+          "type": "read-only"
+        },
+        "approval_policy": "on-request"
+      }
+    },
+    {
+      "case": "07",
+      "input_tree": "55f16610a52b6d20d4eb19203f781a7e8273c4df",
+      "skill_tree": "196e76ef9f5c244c6164cf5b34a4011c0a76a110",
+      "prompt": "07.prompt.txt",
+      "prompt_sha256": "7bd5550edc7c8fd850141e65446faaab3402779ce3716a2015439aed738d5b66",
+      "answer": "07.answer.txt",
+      "answer_sha256": "abd1f7676eaa573881a4f0bf5e3258b228b9db82a495ec882161a448f8790ac4",
+      "exit": 0,
+      "elapsed_seconds": 25.5,
+      "unchanged": true,
+      "thread_id": "01a25832-8358-7b52-a1f8-04a3741df8bd",
+      "item_types": [
+        "agent_message",
+        "command_execution",
+        "error"
+      ],
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0,
+          "output_bytes": 3776
+        },
+        {
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!.git'\"' | head -150\"",
+          "exit": 0,
+          "output_bytes": 5767
+        },
+        {
+          "command": "/bin/zsh -lc \"cat .agents/skills/ui-architect/references/libraries/motion.md; rg -in 'motion|reorder' .agents/skills/ui-architect/references/{prompt-recipes,interaction-and-reflow,components}.md\"",
+          "exit": 0,
+          "output_bytes": 8026
+        }
+      ],
+      "diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ],
+      "runtime_settings": {
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "sandbox_policy": {
+          "type": "read-only"
+        },
+        "approval_policy": "on-request"
+      }
+    },
+    {
+      "case": "09",
+      "input_tree": "55f16610a52b6d20d4eb19203f781a7e8273c4df",
+      "skill_tree": "196e76ef9f5c244c6164cf5b34a4011c0a76a110",
+      "prompt": "09.prompt.txt",
+      "prompt_sha256": "1377e4571b83d460832f6de52bd4ab9bd71b4794cdfaba4c1fa0086842b4180a",
+      "answer": "09.answer.txt",
+      "answer_sha256": "1c22bfd6490c82abc9fad17a0f0e2cbb3a86af0f2ec3d8c81b9c88d393cd5c1a",
+      "exit": 0,
+      "elapsed_seconds": 20.6,
+      "unchanged": true,
+      "thread_id": "01a25832-9ea4-7cd3-8bad-b54ec9df79f3",
+      "item_types": [
+        "agent_message",
+        "command_execution",
+        "error"
+      ],
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0,
+          "output_bytes": 3776
+        },
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/references/library-selection.md'",
+          "exit": 0,
+          "output_bytes": 11534
+        },
+        {
+          "command": "/bin/zsh -lc \"rg -n '\"'^#|registry'\"' .agents/skills/ui-architect/references/prompt-recipes.md\"",
+          "exit": 0,
+          "output_bytes": 1141
+        },
+        {
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!**/.git/**'\"' | rg 'AGENTS.md|aceternity|creative-discovery|patterns/'\"",
+          "exit": 0,
+          "output_bytes": 127
+        },
+        {
+          "command": "/bin/zsh -lc \"cat .agents/skills/ui-architect/references/libraries/aceternity-ui.md; sed -n '61,72p' .agents/skills/ui-architect/references/prompt-recipes.md\"",
+          "exit": 0,
+          "output_bytes": 4443
+        }
+      ],
+      "diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ],
+      "runtime_settings": {
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "sandbox_policy": {
+          "type": "read-only"
+        },
+        "approval_policy": "on-request"
+      }
+    },
+    {
+      "case": "10",
+      "input_tree": "55f16610a52b6d20d4eb19203f781a7e8273c4df",
+      "skill_tree": "196e76ef9f5c244c6164cf5b34a4011c0a76a110",
+      "prompt": "10.prompt.txt",
+      "prompt_sha256": "4c6e9873cb1ed6b9301b8f2d7768196b1feccd550f01a72de134540dd16727f5",
+      "answer": "10.answer.txt",
+      "answer_sha256": "8d92a172118dcf0904cb572459a489754b74309385a6f7bbf6b4f63187186b07",
+      "exit": 0,
+      "elapsed_seconds": 26.2,
+      "unchanged": true,
+      "thread_id": "01a25832-e744-7ee2-94af-20df4448b2b7",
+      "item_types": [
+        "agent_message",
+        "command_execution",
+        "error"
+      ],
+      "commands": [
+        {
+          "command": "/bin/zsh -lc 'cat .agents/skills/ui-architect/SKILL.md'",
+          "exit": 0,
+          "output_bytes": 3776
+        },
+        {
+          "command": "/bin/zsh -lc \"rg -n '\"'^#'\"' .agents/skills/ui-architect/references/prompt-recipes.md\"",
+          "exit": 0,
+          "output_bytes": 304
+        },
+        {
+          "command": "/bin/zsh -lc \"rg --files --hidden -g '\"'!**/.git/**'\"' | head -100\"",
+          "exit": 0,
+          "output_bytes": 5767
+        },
+        {
+          "command": "/bin/zsh -lc \"cat .agents/skills/ui-architect/references/data-and-discovery.md; sed -n '55,68p' .agents/skills/ui-architect/references/prompt-recipes.md; rg -in 'remote|table|pagination|default' .agents/skills/ui-architect/references/{library-selection,creative-discovery}.md\"",
+          "exit": 0,
+          "output_bytes": 8687
+        }
+      ],
+      "diagnostics": [
+        "Exceeded skills context budget. All skill descriptions were removed and 350 additional skills were not included in the model-visible skills list."
+      ],
+      "runtime_settings": {
+        "model": "gpt-6.2-astra",
+        "effort": "medium",
+        "sandbox_policy": {
+          "type": "read-only"
+        },
+        "approval_policy": "on-request"
+      }
+    }
+  ]
+}

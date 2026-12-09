@@ -1,0 +1,23 @@
+**Reject `@heroui/react@3.2.9` under the freeze.** Ship the existing accessible department select and restyle it with the dashboard’s current tokens and Tailwind 3 classes. It already supports the fixed list. React and React DOM satisfy the proposed release’s requirements, but four other required peers fail.
+
+| Declared peer | Required by `@heroui/react@3.2.9` | Frozen version | Result |
+|---|---|---|---|
+| `react` | `>=19.0.0` | `19.3.1` | Pass |
+| `react-dom` | `>=19.0.0` | `19.3.1` | Pass |
+| `tailwindcss` | `>=4.0.0` | `3.4.17` | Fail |
+| `react-aria` | `^3.54.0` | `3.52.0` | Fail |
+| `react-aria-components` | `^1.23.0` | `1.21.1` | Fail |
+| `@internationalized/date` | `^3.12.4` | `3.10.1` | Fail |
+
+All six peers are required. HeroUI also depends on **exactly `@heroui/styles@3.2.9`**, which itself requires `tailwindcss >=4.0.0`. In a compatible project, the global stylesheet processed by Tailwind 4 would use the following import order, with product overrides afterward. Verify that the production build resolves both imports and emits the select styles. [Workspace HeroUI release profile](/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/ui-architect-styled-uatuv4w0/case-05/consumer/.agents/skills/ui-architect/references/libraries/heroui.md)
+
+```css
+@import "tailwindcss";
+@import "@heroui/styles";
+```
+
+**Release checks for the local restyle** *(verification targets, not executed)*
+
+- Confirm the dashboard’s production build emits the new classes with Tailwind `3.4.17` and the manifest and lockfile retain the frozen versions.
+- Tab to the select and verify its accessible name is “Department” and its focus indicator is visible. Navigate the list by keyboard, commit a department, and confirm the form receives the expected value. Reopen it and press Escape to verify dismissal preserves the committed choice.
+- Check text and focus contrast against WCAG AA in each supported theme. If the styling touches the shared select wrapper, check one other caller for visual regressions.

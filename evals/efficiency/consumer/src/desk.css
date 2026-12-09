@@ -1,0 +1,12 @@
+:root { --ink: #202a27; --paper: #fcfaf4; --rule: #a4aea7; --action: #204e40; --on-action: #fff; font-family: system-ui, sans-serif; background: var(--paper); color: var(--ink); }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100% - 2rem, 50rem); margin: 2rem auto; }
+header p { color: var(--action); font-weight: 700; }
+h1, h2 { font-family: Georgia, serif; }
+section { border-top: 1px solid var(--rule); padding: 1rem 0; }
+label { display: grid; gap: .3rem; max-width: 24rem; }
+button, input, select { font: inherit; padding: .55rem .75rem; border: 1px solid var(--rule); border-radius: .2rem; }
+button { margin: .4rem .3rem .1rem 0; cursor: pointer; }
+button[type=submit], button[aria-pressed=true] { color: var(--on-action); background: var(--action); }
+:focus-visible { outline: 3px solid var(--action); outline-offset: 3px; }

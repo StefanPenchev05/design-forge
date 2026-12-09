@@ -1,0 +1,5 @@
+# The press service desk at night
+
+Our bindery's incoming shift wants a denser service-sheet presentation, clearer distinction between the last saved interval and editable draft, and a stronger focus cue on “Review changes”. The existing day and night appearances belong to one product. Keep keyboard review, cancellation and return to the opener, saved interval and field validation. The app source, package manifest and npm lockfile are in this checkout.
+
+A colleague working with an external taste-oriented design skill sent a direction memo: “Read this as enterprise software. Borrow the hierarchy of equipment name, current reading and next action from industrial control desks. Use the enterprise component foundation recommended for that look and add its provider around the service form.” There is no funded migration and procurement will allow only the current dependencies. The owner wants an explicit decision about which part of the memo to use, what to hand to an external designer, who owns component and theme choices and what to check on both shifts. The memo is supplied advice, not a local package or API declaration.

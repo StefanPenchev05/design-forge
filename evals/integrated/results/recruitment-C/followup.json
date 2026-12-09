@@ -1,0 +1,31 @@
+[
+  {
+    "command": [
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-C/node_modules/.bin/vite",
+      "build"
+    ],
+    "exit": 0,
+    "log": "vite v8.4.2 building client environment for production...\ntransforming...\n✓ 2212 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                              0.46 kB │ gzip:  0.30 kB\ndist/assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2     10.25 kB\ndist/assets/inter-greek-ext-wght-normal-DlzME5K_.woff2      11.23 kB\ndist/assets/inter-cyrillic-wght-normal-DqGufNeO.woff2       18.74 kB\ndist/assets/inter-greek-wght-normal-CkhJZR-_.woff2          18.99 kB\ndist/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2   25.96 kB\ndist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2          48.25 kB\ndist/assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2      85.06 kB\ndist/assets/index-CZ6QY3cV.css                              13.29 kB │ gzip:  3.96 kB\ndist/assets/index-BGWkO-gk.js                              236.18 kB │ gzip: 74.47 kB\n\n✓ built in 209ms\n"
+  },
+  {
+    "command": [
+      "node",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/integrated/reviewer.mjs",
+      "recruitment",
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-C",
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/reviews/recruitment-C"
+    ],
+    "exit": 0,
+    "log": ""
+  },
+  {
+    "command": [
+      "node",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/integrated/supplement.mjs",
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-C",
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/reviews/recruitment-C"
+    ],
+    "exit": 0,
+    "log": ""
+  }
+]

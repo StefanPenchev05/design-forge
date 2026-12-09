@@ -1,0 +1,50 @@
+[
+  {
+    "width": 320,
+    "filteredText": "West Pier workshop\n\nPrint desk\nStock list\nStock list\nSearch stock by name\nClear search\n\n1 stock\n\nPaper\tWeight\nFlax grey\t240 gsm",
+    "emptyText": "West Pier workshop\n\nPrint desk\nStock list\nStock list\nSearch stock by name\nClear search\n\n0 stocks · No matching paper",
+    "afterClear": {
+      "tag": "BUTTON",
+      "id": "",
+      "name": "Clear search"
+    },
+    "desk": {
+      "labelCleared": true,
+      "saved": true,
+      "proofRetained": true,
+      "pinToggled": true
+    }
+  },
+  {
+    "width": 768,
+    "filteredText": "West Pier workshop\n\nPrint desk\nStock list\nStock list\nSearch stock by name\nClear search\n\n1 stock\n\nPaper\tWeight\nFlax grey\t240 gsm",
+    "emptyText": "West Pier workshop\n\nPrint desk\nStock list\nStock list\nSearch stock by name\nClear search\n\n0 stocks · No matching paper",
+    "afterClear": {
+      "tag": "BUTTON",
+      "id": "",
+      "name": "Clear search"
+    },
+    "desk": {
+      "labelCleared": true,
+      "saved": true,
+      "proofRetained": true,
+      "pinToggled": true
+    }
+  },
+  {
+    "width": 1440,
+    "filteredText": "West Pier workshop\n\nPrint desk\nStock list\nStock list\nSearch stock by name\nClear search\n\n1 stock\n\nPaper\tWeight\nFlax grey\t240 gsm",
+    "emptyText": "West Pier workshop\n\nPrint desk\nStock list\nStock list\nSearch stock by name\nClear search\n\n0 stocks · No matching paper",
+    "afterClear": {
+      "tag": "BUTTON",
+      "id": "",
+      "name": "Clear search"
+    },
+    "desk": {
+      "labelCleared": true,
+      "saved": true,
+      "proofRetained": true,
+      "pinToggled": true
+    }
+  }
+]

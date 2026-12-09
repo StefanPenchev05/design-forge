@@ -1,0 +1,20 @@
+Use Base UI 1.9.0’s `render` prop so `IconAction` supplies the trigger’s single native button. Keep this caller inside the existing controlled `Dialog.Root` and keep the current `IconAction` styles.
+
+```tsx
+import { Dialog } from "@base-ui/react/dialog";
+
+<Dialog.Trigger
+  aria-label="Open receipt"
+  render={<IconAction icon={receiptIcon} />}
+/>
+```
+
+Give `IconAction` its existing `icon` prop plus `React.ComponentPropsWithRef<"button">`. In React 19.3.1 it can accept `ref` as a prop. Attach that ref to the native `<button>`, default `type` to `"button"`, merge the incoming `className` with the existing classes, and spread the remaining button props onto that same node. This carries the accessible name, ARIA and data attributes, and event handlers through to the focusable element. Keep the icon decorative.
+
+The element form of `render` merges the trigger’s ref and handlers with those supplied on `IconAction`. The wrapper must pass the merged values through. If the caller adds analytics, let its handler compose with Base UI’s handler. Leave opening and dismissal to Base UI, with the existing root owner applying `nextOpen` from `onOpenChange(nextOpen, details)`.
+
+**Maintainer checks** — the nested buttons are reported in the inspection notes. These browser checks remain unverified.
+
+1. Inspect the closed trigger. Expect one native button named “Open receipt,” one Tab stop, visible keyboard focus, and `aria-expanded="false"`. Confirm the existing icon styling still applies.
+2. With the trigger focused, press **Enter**. Verify the dialog opens once, has its receipt title as its accessible name, and receives focus. For a modal, Tab and Shift+Tab should keep focus inside. Press **Escape** and verify the dialog closes, `aria-expanded` returns to `false`, and focus returns to the same trigger.
+3. Repeat with **Space**, then dismiss using the dialog’s keyboard-accessible close control. Verify the same focus return. Check an existing `IconAction` caller as well for its original styling, focus behavior, and single activation.

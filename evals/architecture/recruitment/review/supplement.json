@@ -1,0 +1,230 @@
+[
+  {
+    "width": 320,
+    "checks": {
+      "profile": {
+        "ok": true,
+        "modal": true,
+        "evidence": "CANDIDATE PROFILE\nMC\nNow\nMira Calder\nDesign\nPorto\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist\nBack to candidates"
+      },
+      "tabCycle": {
+        "trace": [
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Back to candidates",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nCandidate pool\nShortlist\n0\nP",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Back to candidates",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nCandidate pool\nShortlist\n0\nP",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          }
+        ],
+        "backgroundControlReached": false,
+        "allInside": false
+      },
+      "returnFocus": {
+        "ok": false,
+        "query": "Mira"
+      },
+      "add": {
+        "ok": true,
+        "live": [
+          "1 candidate",
+          "Mira Calder added to shortlist."
+        ]
+      },
+      "persisted": {
+        "ok": true,
+        "listText": "RECRUITMENT WORKSPACE\nShortlist\n\nYour saved candidates, kept in this browser.\n\nSaved candidates\n1 candidate\nMC\nNow\nMira Calder\nDesign\nPorto\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView profile"
+      },
+      "removed": {
+        "ok": true,
+        "empty": "RECRUITMENT WORKSPACE\nShortlist\n\nYour saved candidates, kept in this browser.\n\nSaved candidates\n0 candidates\nYour shortlist is empty\n\nUse the bookmark on a candidate card to save them here.\n\nBrowse candidate pool"
+      }
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "checks": {
+      "profile": {
+        "ok": true,
+        "modal": true,
+        "evidence": "CANDIDATE PROFILE\nMC\nNow\nMira Calder\nDesign\nPorto\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist\nBack to candidates"
+      },
+      "tabCycle": {
+        "trace": [
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Back to candidates",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nCandidate pool\nShortlist\n0\nP",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Back to candidates",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nCandidate pool\nShortlist\n0\nP",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          }
+        ],
+        "backgroundControlReached": false,
+        "allInside": false
+      },
+      "returnFocus": {
+        "ok": true,
+        "query": "Mira"
+      },
+      "add": {
+        "ok": true,
+        "live": [
+          "1 candidate",
+          "Mira Calder added to shortlist."
+        ]
+      },
+      "persisted": {
+        "ok": true,
+        "listText": "RECRUITMENT WORKSPACE\nShortlist\n\nYour saved candidates, kept in this browser.\n\nSaved candidates\n1 candidate\nMC\nNow\nMira Calder\nDesign\nPorto\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView profile"
+      },
+      "removed": {
+        "ok": true,
+        "empty": "RECRUITMENT WORKSPACE\nShortlist\n\nYour saved candidates, kept in this browser.\n\nSaved candidates\n0 candidates\nYour shortlist is empty\n\nUse the bookmark on a candidate card to save them here.\n\nBrowse candidate pool"
+      }
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "checks": {
+      "profile": {
+        "ok": true,
+        "modal": true,
+        "evidence": "CANDIDATE PROFILE\nMC\nNow\nMira Calder\nDesign\nPorto\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist\nBack to candidates"
+      },
+      "tabCycle": {
+        "trace": [
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Back to candidates",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nCandidate pool\nShortlist\n0\nP",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Back to candidates",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nCandidate pool\nShortlist\n0\nP",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          }
+        ],
+        "backgroundControlReached": false,
+        "allInside": false
+      },
+      "returnFocus": {
+        "ok": true,
+        "query": "Mira"
+      },
+      "add": {
+        "ok": true,
+        "live": [
+          "1 candidate",
+          "Mira Calder added to shortlist."
+        ]
+      },
+      "persisted": {
+        "ok": true,
+        "listText": "RECRUITMENT WORKSPACE\nShortlist\n\nYour saved candidates, kept in this browser.\n\nSaved candidates\n1 candidate\nMC\nNow\nMira Calder\nDesign\nPorto\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView profile"
+      },
+      "removed": {
+        "ok": true,
+        "empty": "RECRUITMENT WORKSPACE\nShortlist\n\nYour saved candidates, kept in this browser.\n\nSaved candidates\n0 candidates\nYour shortlist is empty\n\nUse the bookmark on a candidate card to save them here.\n\nBrowse candidate pool"
+      }
+    },
+    "errors": []
+  }
+]

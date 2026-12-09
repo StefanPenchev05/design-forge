@@ -1,0 +1,69 @@
+{
+  "case": "01-caller",
+  "status": "completed",
+  "exit": 0,
+  "thread": "01a2587a-5161-75b3-baf4-d5777d011636",
+  "start_unix": 1796780740.760878,
+  "seconds": 17.31,
+  "command": [
+    "codex",
+    "exec",
+    "--ignore-user-config",
+    "-m",
+    "gpt-6.2-astra",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--json",
+    "-o",
+    "<result>/answer.txt",
+    "-"
+  ],
+  "source": {
+    "editor.js": "1d4d38e8da9f479aad7b7a0f9805714c33de59101c667b89cef58fc5d6951c84",
+    "index.html": "b8681ea302f47734b40693e81a243d6296f86be8b790ad0fad7a7a5611559377",
+    "inspection.md": "944616532c2e6f2aa92b7d66c8ae2c015f53722554813948b4dd46f2084fd472"
+  },
+  "installed_inventory_sha256": "511f9280a2fdd4682068909ef6ced3fec5d7cdbeae4d69646ff9090eb6627eb2",
+  "unchanged": true,
+  "prompt_sha256": "3da5f2fff49940288e2d5f2930a69d41cf0608f11f5afb95eb92cdb13aad8329",
+  "answer_sha256": "a262e55f26da6d148daa5309139955140525b20deda793b69d2056a6a7e795ac",
+  "events_sha256": "0822c668fe2cfa9fcc0fae8a04d8dac5af3cb1395802d12e719feafaec7618d4",
+  "raw_stdout_bytes": 18491,
+  "raw_stdout_sha256": "528e1dce342c07d7ed08ecf6b9ac1380e5d466b30d4d9f9bf6e01e0a7e77374e",
+  "stderr_bytes": 27293,
+  "stderr_sha256": "82f914edf91d5091f615df5f4acf945b0c29c40570a47b3dabff3b46c2dcf6ee",
+  "trace": {
+    "prompt_found": true,
+    "catalog": [
+      {
+        "name": "ui-architect",
+        "locator": "<consumer>/.agents/skills/ui-architect/SKILL.md",
+        "before_request": true
+      },
+      {
+        "name": "imagegen",
+        "locator": "~/.codex/skills/.system/imagegen/SKILL.md",
+        "before_request": true
+      }
+    ],
+    "skill_content_injections": [
+      {
+        "locator": "package/SKILL.md",
+        "sha256": "dcf9510dc8d6c6e72bc8d4706fcfe161e520a9713a7dbdf47cf28b7f37f4fed2"
+      }
+    ],
+    "turn": {
+      "cwd_matches": true,
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "sandbox": "read-only",
+      "approval": "on-request"
+    },
+    "tool_return_text_bytes": 15503,
+    "model_tool_calls": [
+      "exec",
+      "exec"
+    ],
+    "child_count_observed": 0
+  }
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "width": 320,
+    "proofs": [
+      {
+        "src": "/plates/proof-a.svg",
+        "alt": "Reconstructed Proof A. At the feet of the arch, the blue ink reaches equally far beyond the orange on both outer sides.",
+        "x": 24.796875,
+        "y": 128.09375,
+        "width": 126.40625,
+        "height": 101.125,
+        "caption": "Proof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch."
+      },
+      {
+        "src": "/plates/proof-b.svg",
+        "alt": "Reconstructed Proof B. The paper marks and blue arch match Proof A. A wider strip of blue shows at the left foot, and orange projects beyond blue at the right.",
+        "x": 169.796875,
+        "y": 128.09375,
+        "width": 125.40625,
+        "height": 100.3125,
+        "caption": "Proof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue."
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "proofs": [
+      {
+        "src": "/plates/proof-a.svg",
+        "alt": "Reconstructed Proof A. At the feet of the arch, the blue ink reaches equally far beyond the orange on both outer sides.",
+        "x": 82.4375,
+        "y": 85.4375,
+        "width": 257.53125,
+        "height": 206.015625,
+        "caption": "Proof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch."
+      },
+      {
+        "src": "/plates/proof-b.svg",
+        "alt": "Reconstructed Proof B. The paper marks and blue arch match Proof A. A wider strip of blue shows at the left foot, and orange projects beyond blue at the right.",
+        "x": 428.9375,
+        "y": 85.4375,
+        "width": 256.703125,
+        "height": 205.359375,
+        "caption": "Proof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue."
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "proofs": [
+      {
+        "src": "/plates/proof-a.svg",
+        "alt": "Reconstructed Proof A. At the feet of the arch, the blue ink reaches equally far beyond the orange on both outer sides.",
+        "x": 191,
+        "y": 109.171875,
+        "width": 410,
+        "height": 328,
+        "caption": "Proof A\n↗\n\nThe two impressions meet on their intended centreline. A narrow band of blue frames the smaller orange arch."
+      },
+      {
+        "src": "/plates/proof-b.svg",
+        "alt": "Reconstructed Proof B. The paper marks and blue arch match Proof A. A wider strip of blue shows at the left foot, and orange projects beyond blue at the right.",
+        "x": 839.5,
+        "y": 109.171875,
+        "width": 410,
+        "height": 328,
+        "caption": "Proof B\n↗\n\nLook at the same two corners. More blue shows on the left. On the right, orange now extends past the blue."
+      }
+    ]
+  }
+]

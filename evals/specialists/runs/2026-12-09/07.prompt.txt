@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The project inspection notes below are the input. Advise the maintainer and specify concrete checks. Work only with the supplied facts and workspace. Do not edit files or install packages.
+
+## 07 · Interrupted sample-tray rearrangement
+
+A client-rendered React/DOM 19.3.1 sample tray already locks motion 15.0.2. Samples change order and can be removed then restored quickly. A preliminary exit animation stole keyboard focus from the reorder controls. Keep the existing domain order and theme. Explain the key, layout, presence, interruption and focus contracts, and give acceptance checks for ordinary and reduced motion.

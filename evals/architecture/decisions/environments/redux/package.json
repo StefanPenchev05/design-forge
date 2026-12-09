@@ -1,0 +1,13 @@
+{
+  "name": "decision-workspace-redux",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.12.1",
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@reduxjs/toolkit": "2.8.2",
+    "react-redux": "9.2.0"
+  }
+}

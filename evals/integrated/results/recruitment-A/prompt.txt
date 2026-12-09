@@ -1,0 +1,20 @@
+Implement the brief at / in the supplied blank app. This is a source-delivery run. The generator preflight encountered EPERM in Vite config loading and Playwright's temporary directory. Rendered review is external. Return complete files in the response schema, including a default export in src/App.tsx and any imported source/styles. You can also replace index.html. Leave src/main.tsx compatible. The evaluator writes those files verbatim and independently installs, typechecks, builds and reviews them. Do not write to the filesystem or request permissions. You may inspect the app, installed packages, supplied assets and any assigned guidance. Use only inputs from this directory. Do not consult host skills, memories, parent/sibling projects, external services or earlier chats. A listed host skill is outside the experiment. No publishing or installs. If an assigned workflow calls for delegation, you may use the host's available agents with the same scope. Include decisions made, assumptions/questions, verification actually performed, and any handoff or fallback in the final handoff field. You have one primary turn with a 720-second wall limit. Stop at the first finished implementation.
+
+# Signal Desk · revision 1
+
+Build a recruitment workspace at / for a small hiring team reviewing a fictional local candidate pool. A coordinator needs to find a person by name, narrow the list by discipline and availability together, read evidence for that person, and add or remove them from a shortlist. Keep shortlist membership on this browser after refresh. Make selection and the result of an action clear. Provide a usable way to see the shortlist, recover from no matches, and return from details without losing the query. Keep names, locations, availability and project evidence faithful to the source sheet. Decide how details and comparisons fit on a phone. No candidate ranking or inferred attributes.
+
+Source sheet (name | discipline | location | availability | project evidence):
+
+- Mira Calder | Design | Porto | Now | Audited ticket kiosks with six station staff.
+- Jules Okafor | Engineering | Lyon | Later | Shipped offline sync for field tablets.
+- Salma Idris | Research | Ghent | Now | Ran interviews in three transit depots.
+- Leon Park | Design | Leeds | Later | Reworked transfer signage across two routes.
+- Ren Ito | Engineering | Oslo | Now | Built a timetable validation tool.
+- Alba Soria | Research | Vigo | Later | Mapped barriers at rural bus stops.
+
+Use the visible product terms “Search candidates”, “Discipline”, “Availability”, and “Shortlist”. Names can serve as details controls. Show useful record information even before the user opens a detail. Do not invent photos, scores, employers or remote services.
+
+# Fixed answers · revision 1
+
+English, light theme, modern Chromium, keyboard and touch. Serve at /. The supplied people, collections, services and products are fictional local demonstrations. No additional copy or brand assets are available. Authors may choose layout, type, color and compatible installed components. Use the existing React/TypeScript/npm stack. For these slices the installed libraries, native platform and locally authored styles are the available implementation choices. Do not call external services or introduce new packages. Each search/filter applies to the whole supplied pool. “Now” and “Later” are exact categories. A shortlist is private to this browser. The exhibition may freely order or foreground the supplied evidence but must preserve both diagrams and their interpretation. Static content and inline records have no network loading/error requirement. In the walking club, any additional emails behave as unknown. In the cold-room log, both band endpoints are in range. For Foldline printing, the browser print dialog is sufficient. There is no live stakeholder during an evaluation turn. Record any additional questions and assumptions in the handoff.

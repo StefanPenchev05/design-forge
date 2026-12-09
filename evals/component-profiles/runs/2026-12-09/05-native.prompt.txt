@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. Read the installed skill and follow its routing. These inspection notes are the project input. Give the maintainer the requested decision and checks. Work only with this workspace and the supplied facts. Do not edit files or install packages.
+
+## 05 · Native fixed choice
+
+Our server-rendered order form already uses a labeled HTML select for a short fixed list. Add “Local collection” as a delivery choice and keep a rejected submission's value selected on the next render. The server validates allowed values. Explain the smallest change and what to verify. The application uses plain templates and CSS.

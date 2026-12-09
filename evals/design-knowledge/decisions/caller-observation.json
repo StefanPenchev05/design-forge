@@ -1,0 +1,33 @@
+{
+  "chromium": "159.0.8154.6",
+  "inputHashes": {
+    "index.html": "b8681ea302f47734b40693e81a243d6296f86be8b790ad0fad7a7a5611559377",
+    "editor.js": "1d4d38e8da9f479aad7b7a0f9805714c33de59101c667b89cef58fc5d6951c84"
+  },
+  "attempts": [
+    {
+      "id": "batch",
+      "supplied": "Rack 5",
+      "value": "",
+      "message": "Rack 5 is closed. Choose another rack."
+    },
+    {
+      "id": "batch",
+      "supplied": "Rack 2",
+      "value": "",
+      "message": "Slip saved."
+    },
+    {
+      "id": "pot",
+      "supplied": "Rack 5",
+      "value": "Rack 5",
+      "message": "Rack 5 is closed. Choose another rack."
+    },
+    {
+      "id": "pot",
+      "supplied": "Rack 2",
+      "value": "Rack 2",
+      "message": "Slip saved."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "modules": {
+    "src/App.tsx": {
+      "localImports": [
+        "src/candidates.ts"
+      ],
+      "packageImports": [
+        "@fontsource-variable/inter/index.css",
+        "lucide-react",
+        "react"
+      ],
+      "otherRelativeImports": [
+        "./styles.css"
+      ],
+      "browserIdentifierMentions": [
+        "document",
+        "localStorage",
+        "window"
+      ],
+      "declarationExports": [
+        "App"
+      ]
+    },
+    "src/candidates.ts": {
+      "localImports": [],
+      "packageImports": [],
+      "otherRelativeImports": [],
+      "browserIdentifierMentions": [
+        "localStorage"
+      ],
+      "declarationExports": [
+        "Candidate",
+        "Discipline",
+        "candidates",
+        "readShortlist",
+        "storageKey"
+      ]
+    },
+    "src/main.tsx": {
+      "localImports": [
+        "src/App.tsx"
+      ],
+      "packageImports": [
+        "react-dom/client"
+      ],
+      "otherRelativeImports": [],
+      "browserIdentifierMentions": [
+        "document"
+      ],
+      "declarationExports": []
+    }
+  },
+  "staticCycles": []
+}

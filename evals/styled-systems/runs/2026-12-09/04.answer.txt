@@ -1,0 +1,6 @@
+Revert the `ChakraProvider value={…}` change and restore the existing v2 provider configuration. At the patched field, replace `<Field.Root invalid={showError}>` with `<FormControl isInvalid={showError}>` from the wrapper. Keep the existing label and input inside it, and render `<FormErrorMessage>{errorMessage}</FormErrorMessage>` alongside the input. Use the caller’s existing validation condition for `showError`. Chakra 2.10.9 supports this through the current wrapper API.
+
+- **Account:** Trigger a field error. Verify the input has `aria-invalid="true"` and its `aria-describedby` includes the visible error message’s ID. Correct the value and revalidate. The message and invalid state should clear.
+- **Billing:** Start with a valid field and verify its label still names the input and any helper text remains associated. Trigger a billing validation error and confirm its message is linked to that field. Correct the value and verify the normal submit path succeeds.
+
+Run the app’s existing typecheck against the locked dependencies to catch any remaining v3 imports or provider props. These are verification targets. The workspace contained no application source to typecheck or exercise.

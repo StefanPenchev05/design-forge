@@ -1,0 +1,3 @@
+# A tool library's renewal screen
+
+A borrower has deliberately chosen “Return on Friday”. The proposal preselects a paid protection add-on, describes Continue as “Keep my loan safe”, and places a faint “Take my chances” link under a closed accordion. Protection costs £4.50 for this renewal and is optional. The team has no evidence the add-on is necessary. A renewal can still be submitted without it. The next screen currently shows one combined total and a Back button which silently restores the default choice. Decide the choice, review and correction behavior. The owner wants both the add-on and ordinary renewal discoverable, with success and failure visible. Do not invent legal obligations or claim an increase in conversion.

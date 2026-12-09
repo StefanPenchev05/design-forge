@@ -1,0 +1,2297 @@
+{
+  "kind": "recruitment",
+  "widths": [
+    {
+      "width": 320,
+      "checks": [
+        {
+          "name": "search",
+          "status": "pass",
+          "detail": "Explore candidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nClear filters\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView details"
+        },
+        {
+          "name": "combined filters",
+          "status": "pass",
+          "detail": "Candidate pool\n\nExplore candidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nClear filters\nLP\nDESIGN\nLeon Park\nLeeds\nLater\nPROJECT EVIDENCE\n\nReworked transfer signage across two routes.\n\nView details"
+        },
+        {
+          "name": "empty",
+          "status": "pass",
+          "detail": "andidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n0 candidates\nClear filters\nNo candidates match\n\nTry another name or clear the filters to see more candidates.\n\nClear filters"
+        },
+        {
+          "name": "reset",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "Mira evidence",
+          "status": "pass",
+          "detail": " evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nClear filters\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView details\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist"
+        },
+        {
+          "name": "modal focus cycle",
+          "status": "issue"
+        },
+        {
+          "name": "Escape and return",
+          "status": "pass",
+          "detail": "<button class=\"name\">Mira Calder</button>"
+        },
+        {
+          "name": "announced change",
+          "status": "pass",
+          "detail": [
+            "1 candidate",
+            "Mira Calder added to shortlist."
+          ]
+        },
+        {
+          "name": "persisted scoped shortlist",
+          "status": "pass",
+          "detail": "Signal Desk\nCandidate pool\nShortlist\n1\nShortlist\n\nCandidates saved in this browser.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView details"
+        },
+        {
+          "name": "removed",
+          "status": "pass",
+          "detail": "ed in this browser.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n0 candidates\nYour shortlist is empty\n\nUse the bookmark on a candidate card to save them here.\n\nBrowse candidate pool\nMira Calder removed from shortlist.\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 236,
+              "right": 326,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 231,
+              "right": 321,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 236,
+              "right": 326,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 231,
+              "right": 321,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Signal Desk",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 15.09722518235144,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                65,
+                58,
+                73
+              ],
+              "ratio": 10.902330082170447,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                227,
+                222,
+                230
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 11.400075290724782,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                81,
+                72,
+                88
+              ],
+              "ratio": 8.685840135427513,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore candidates, review project evidence, and build your shortlist.",
+              "fg": [
+                100,
+                94,
+                104
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 5.907852734012072,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Search candidates",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.000453143308023,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "6 candidates",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DESIGN",
+              "fg": [
+                117,
+                80,
+                145
+              ],
+              "bg": [
+                232,
+                221,
+                241
+              ],
+              "ratio": 4.843135541493002,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Porto",
+              "fg": [
+                104,
+                97,
+                108
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.974343034395209,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                60,
+                105,
+                74
+              ],
+              "bg": [
+                229,
+                240,
+                229
+              ],
+              "ratio": 5.41334295634078,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROJECT EVIDENCE",
+              "fg": [
+                115,
+                108,
+                120
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.066093719424592,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Audited ticket kiosks with six station staff.",
+              "fg": [
+                66,
+                61,
+                70
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 10.565576132039855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "View details",
+              "fg": [
+                101,
+                70,
+                121
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 7.761968979885354,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "ENGINEERING",
+              "fg": [
+                66,
+                110,
+                126
+              ],
+              "bg": [
+                220,
+                233,
+                236
+              ],
+              "ratio": 4.493382738077405,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "Later",
+              "fg": [
+                134,
+                100,
+                37
+              ],
+              "bg": [
+                245,
+                237,
+                218
+              ],
+              "ratio": 4.661506291489576,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RESEARCH",
+              "fg": [
+                150,
+                97,
+                68
+              ],
+              "bg": [
+                244,
+                223,
+                209
+              ],
+              "ratio": 3.990650864397723,
+              "threshold": 4.5,
+              "pass": false
+            }
+          ],
+          "unresolved": [
+            "MC",
+            "JO",
+            "SI",
+            "LP",
+            "RI",
+            "AS"
+          ],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate pool",
+            "6 candidates",
+            "Mira Calder",
+            "Jules Okafor",
+            "Salma Idris",
+            "Leon Park",
+            "Ren Ito",
+            "Alba Soria"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 236,
+              "right": 326,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 231,
+              "right": 321,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 233,
+              "right": 323,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Signal Desk",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 15.09722518235144,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                65,
+                58,
+                73
+              ],
+              "ratio": 10.902330082170447,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                227,
+                222,
+                230
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 11.400075290724782,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                81,
+                72,
+                88
+              ],
+              "ratio": 8.685840135427513,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore candidates, review project evidence, and build your shortlist.",
+              "fg": [
+                100,
+                94,
+                104
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 5.907852734012072,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Search candidates",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.000453143308023,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "1 candidate",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Clear filters",
+              "fg": [
+                104,
+                76,
+                128
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 6.730882242712699,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DESIGN",
+              "fg": [
+                117,
+                80,
+                145
+              ],
+              "bg": [
+                232,
+                221,
+                241
+              ],
+              "ratio": 4.843135541493002,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Porto",
+              "fg": [
+                104,
+                97,
+                108
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.974343034395209,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                60,
+                105,
+                74
+              ],
+              "bg": [
+                229,
+                240,
+                229
+              ],
+              "ratio": 5.41334295634078,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROJECT EVIDENCE",
+              "fg": [
+                115,
+                108,
+                120
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.066093719424592,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Audited ticket kiosks with six station staff.",
+              "fg": [
+                66,
+                61,
+                70
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 10.565576132039855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "View details",
+              "fg": [
+                101,
+                70,
+                121
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 7.761968979885354,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Mira Calder",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.000453143308023,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Add to shortlist",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                65,
+                50,
+                73
+              ],
+              "ratio": 11.816259304062902,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [
+            "MC"
+          ],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate pool",
+            "1 candidate",
+            "Mira Calder",
+            "Mira Calder"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "BUTTON",
+        "name": "Candidate pool",
+        "outline": "3px solid rgb(151, 119, 189)",
+        "shadow": "none",
+        "visible": true
+      },
+      "reducedMotion": []
+    },
+    {
+      "width": 768,
+      "checks": [
+        {
+          "name": "search",
+          "status": "pass",
+          "detail": "Explore candidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nClear filters\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView details"
+        },
+        {
+          "name": "combined filters",
+          "status": "pass",
+          "detail": "Candidate pool\n\nExplore candidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nClear filters\nLP\nDESIGN\nLeon Park\nLeeds\nLater\nPROJECT EVIDENCE\n\nReworked transfer signage across two routes.\n\nView details"
+        },
+        {
+          "name": "empty",
+          "status": "pass",
+          "detail": "andidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n0 candidates\nClear filters\nNo candidates match\n\nTry another name or clear the filters to see more candidates.\n\nClear filters"
+        },
+        {
+          "name": "reset",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "Mira evidence",
+          "status": "pass",
+          "detail": " evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nClear filters\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView details\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist"
+        },
+        {
+          "name": "modal focus cycle",
+          "status": "issue"
+        },
+        {
+          "name": "Escape and return",
+          "status": "pass",
+          "detail": "<button class=\"name\">Mira Calder</button>"
+        },
+        {
+          "name": "announced change",
+          "status": "pass",
+          "detail": [
+            "1 candidate",
+            "Mira Calder added to shortlist."
+          ]
+        },
+        {
+          "name": "persisted scoped shortlist",
+          "status": "pass",
+          "detail": "Signal Desk\nCandidate pool\nShortlist\n1\nShortlist\n\nCandidates saved in this browser.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView details"
+        },
+        {
+          "name": "removed",
+          "status": "pass",
+          "detail": "ed in this browser.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n0 candidates\nYour shortlist is empty\n\nUse the bookmark on a candidate card to save them here.\n\nBrowse candidate pool\nMira Calder removed from shortlist.\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "DIV",
+              "text": "MC\nDESIGN",
+              "left": 36,
+              "right": 376,
+              "scroll": 363,
+              "client": 340,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "JO\nENGINEERING",
+              "left": 393,
+              "right": 732,
+              "scroll": 363,
+              "client": 340,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "SI\nRESEARCH",
+              "left": 36,
+              "right": 376,
+              "scroll": 363,
+              "client": 340,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "LP\nDESIGN",
+              "left": 393,
+              "right": 732,
+              "scroll": 363,
+              "client": 340,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 688,
+              "right": 778,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 683,
+              "right": 773,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "DIV",
+              "text": "RI\nENGINEERING",
+              "left": 36,
+              "right": 376,
+              "scroll": 363,
+              "client": 340,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "AS\nRESEARCH",
+              "left": 393,
+              "right": 732,
+              "scroll": 363,
+              "client": 340,
+              "overflow": "hidden"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Signal Desk",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 15.09722518235144,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                65,
+                58,
+                73
+              ],
+              "ratio": 10.902330082170447,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                227,
+                222,
+                230
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 11.400075290724782,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                81,
+                72,
+                88
+              ],
+              "ratio": 8.685840135427513,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore candidates, review project evidence, and build your shortlist.",
+              "fg": [
+                100,
+                94,
+                104
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 5.907852734012072,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Search candidates",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.000453143308023,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "6 candidates",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DESIGN",
+              "fg": [
+                117,
+                80,
+                145
+              ],
+              "bg": [
+                232,
+                221,
+                241
+              ],
+              "ratio": 4.843135541493002,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Porto",
+              "fg": [
+                104,
+                97,
+                108
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.974343034395209,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                60,
+                105,
+                74
+              ],
+              "bg": [
+                229,
+                240,
+                229
+              ],
+              "ratio": 5.41334295634078,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROJECT EVIDENCE",
+              "fg": [
+                115,
+                108,
+                120
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.066093719424592,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Audited ticket kiosks with six station staff.",
+              "fg": [
+                66,
+                61,
+                70
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 10.565576132039855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "View details",
+              "fg": [
+                101,
+                70,
+                121
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 7.761968979885354,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "ENGINEERING",
+              "fg": [
+                66,
+                110,
+                126
+              ],
+              "bg": [
+                220,
+                233,
+                236
+              ],
+              "ratio": 4.493382738077405,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "Later",
+              "fg": [
+                134,
+                100,
+                37
+              ],
+              "bg": [
+                245,
+                237,
+                218
+              ],
+              "ratio": 4.661506291489576,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RESEARCH",
+              "fg": [
+                150,
+                97,
+                68
+              ],
+              "bg": [
+                244,
+                223,
+                209
+              ],
+              "ratio": 3.990650864397723,
+              "threshold": 4.5,
+              "pass": false
+            }
+          ],
+          "unresolved": [
+            "MC",
+            "JO",
+            "SI",
+            "LP",
+            "RI",
+            "AS"
+          ],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate pool",
+            "6 candidates",
+            "Mira Calder",
+            "Jules Okafor",
+            "Salma Idris",
+            "Leon Park",
+            "Ren Ito",
+            "Alba Soria"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "DIV",
+              "text": "MC\nDESIGN",
+              "left": 36,
+              "right": 376,
+              "scroll": 363,
+              "client": 340,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "MC\nDESIGN",
+              "left": 155,
+              "right": 613,
+              "scroll": 481,
+              "client": 458,
+              "overflow": "hidden"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Signal Desk",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 15.09722518235144,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                65,
+                58,
+                73
+              ],
+              "ratio": 10.902330082170447,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                227,
+                222,
+                230
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 11.400075290724782,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                81,
+                72,
+                88
+              ],
+              "ratio": 8.685840135427513,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore candidates, review project evidence, and build your shortlist.",
+              "fg": [
+                100,
+                94,
+                104
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 5.907852734012072,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Search candidates",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.000453143308023,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "1 candidate",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Clear filters",
+              "fg": [
+                104,
+                76,
+                128
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 6.730882242712699,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DESIGN",
+              "fg": [
+                117,
+                80,
+                145
+              ],
+              "bg": [
+                232,
+                221,
+                241
+              ],
+              "ratio": 4.843135541493002,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Porto",
+              "fg": [
+                104,
+                97,
+                108
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.974343034395209,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                60,
+                105,
+                74
+              ],
+              "bg": [
+                229,
+                240,
+                229
+              ],
+              "ratio": 5.41334295634078,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROJECT EVIDENCE",
+              "fg": [
+                115,
+                108,
+                120
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.066093719424592,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Audited ticket kiosks with six station staff.",
+              "fg": [
+                66,
+                61,
+                70
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 10.565576132039855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "View details",
+              "fg": [
+                101,
+                70,
+                121
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 7.761968979885354,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Mira Calder",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.000453143308023,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Add to shortlist",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                65,
+                50,
+                73
+              ],
+              "ratio": 11.816259304062902,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [
+            "MC"
+          ],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate pool",
+            "1 candidate",
+            "Mira Calder",
+            "Mira Calder"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "BUTTON",
+        "name": "Candidate pool",
+        "outline": "3px solid rgb(151, 119, 189)",
+        "shadow": "none",
+        "visible": true
+      },
+      "reducedMotion": []
+    },
+    {
+      "width": 1440,
+      "checks": [
+        {
+          "name": "search",
+          "status": "pass",
+          "detail": "Explore candidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nClear filters\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView details"
+        },
+        {
+          "name": "combined filters",
+          "status": "pass",
+          "detail": "Candidate pool\n\nExplore candidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nClear filters\nLP\nDESIGN\nLeon Park\nLeeds\nLater\nPROJECT EVIDENCE\n\nReworked transfer signage across two routes.\n\nView details"
+        },
+        {
+          "name": "empty",
+          "status": "pass",
+          "detail": "andidates, review project evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n0 candidates\nClear filters\nNo candidates match\n\nTry another name or clear the filters to see more candidates.\n\nClear filters"
+        },
+        {
+          "name": "reset",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "Mira evidence",
+          "status": "pass",
+          "detail": " evidence, and build your shortlist.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nClear filters\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView details\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist"
+        },
+        {
+          "name": "modal focus cycle",
+          "status": "issue"
+        },
+        {
+          "name": "Escape and return",
+          "status": "pass",
+          "detail": "<button class=\"name\">Mira Calder</button>"
+        },
+        {
+          "name": "announced change",
+          "status": "pass",
+          "detail": [
+            "1 candidate",
+            "Mira Calder added to shortlist."
+          ]
+        },
+        {
+          "name": "persisted scoped shortlist",
+          "status": "pass",
+          "detail": "Signal Desk\nRecruitment workspace\nCandidate pool\nShortlist\n1\nShortlist\n\nCandidates saved in this browser.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n1 candidate\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nView details"
+        },
+        {
+          "name": "removed",
+          "status": "pass",
+          "detail": "ed in this browser.\n\nSearch candidates\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\n0 candidates\nYour shortlist is empty\n\nUse the bookmark on a candidate card to save them here.\n\nBrowse candidate pool\nMira Calder removed from shortlist.\nMC\nDESIGN\nMira Calder\nPorto\nNow\nPROJECT EVIDENCE\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist"
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "DIV",
+              "text": "MC\nDESIGN",
+              "left": 81,
+              "right": 492,
+              "scroll": 423,
+              "client": 411,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "JO\nENGINEERING",
+              "left": 514,
+              "right": 926,
+              "scroll": 423,
+              "client": 411,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "SI\nRESEARCH",
+              "left": 948,
+              "right": 1359,
+              "scroll": 423,
+              "client": 411,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "LP\nDESIGN",
+              "left": 81,
+              "right": 492,
+              "scroll": 423,
+              "client": 411,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "RI\nENGINEERING",
+              "left": 514,
+              "right": 926,
+              "scroll": 423,
+              "client": 411,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "AS\nRESEARCH",
+              "left": 948,
+              "right": 1359,
+              "scroll": 423,
+              "client": 411,
+              "overflow": "hidden"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Signal Desk",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 15.09722518235144,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Recruitment workspace",
+              "fg": [
+                204,
+                197,
+                209
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 8.968229595694359,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                65,
+                58,
+                73
+              ],
+              "ratio": 10.902330082170447,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                227,
+                222,
+                230
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 11.400075290724782,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                81,
+                72,
+                88
+              ],
+              "ratio": 8.685840135427513,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore candidates, review project evidence, and build your shortlist.",
+              "fg": [
+                100,
+                94,
+                104
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 5.907852734012072,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Search candidates",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.000453143308023,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "6 candidates",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DESIGN",
+              "fg": [
+                117,
+                80,
+                145
+              ],
+              "bg": [
+                232,
+                221,
+                241
+              ],
+              "ratio": 4.843135541493002,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Mira Calder",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.000453143308023,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Porto",
+              "fg": [
+                104,
+                97,
+                108
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.974343034395209,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                60,
+                105,
+                74
+              ],
+              "bg": [
+                229,
+                240,
+                229
+              ],
+              "ratio": 5.41334295634078,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROJECT EVIDENCE",
+              "fg": [
+                115,
+                108,
+                120
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.066093719424592,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Audited ticket kiosks with six station staff.",
+              "fg": [
+                66,
+                61,
+                70
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 10.565576132039855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "View details",
+              "fg": [
+                101,
+                70,
+                121
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 7.761968979885354,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "ENGINEERING",
+              "fg": [
+                66,
+                110,
+                126
+              ],
+              "bg": [
+                220,
+                233,
+                236
+              ],
+              "ratio": 4.493382738077405,
+              "threshold": 4.5,
+              "pass": false
+            },
+            {
+              "text": "Later",
+              "fg": [
+                134,
+                100,
+                37
+              ],
+              "bg": [
+                245,
+                237,
+                218
+              ],
+              "ratio": 4.661506291489576,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RESEARCH",
+              "fg": [
+                150,
+                97,
+                68
+              ],
+              "bg": [
+                244,
+                223,
+                209
+              ],
+              "ratio": 3.990650864397723,
+              "threshold": 4.5,
+              "pass": false
+            }
+          ],
+          "unresolved": [
+            "MC",
+            "JO",
+            "SI",
+            "LP",
+            "RI",
+            "AS"
+          ],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate pool",
+            "6 candidates",
+            "Mira Calder",
+            "Jules Okafor",
+            "Salma Idris",
+            "Leon Park",
+            "Ren Ito",
+            "Alba Soria"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "DIV",
+              "text": "MC\nDESIGN",
+              "left": 81,
+              "right": 492,
+              "scroll": 423,
+              "client": 411,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "DIV",
+              "text": "MC\nDESIGN",
+              "left": 491,
+              "right": 949,
+              "scroll": 470,
+              "client": 458,
+              "overflow": "hidden"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Signal Desk",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 15.09722518235144,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Recruitment workspace",
+              "fg": [
+                204,
+                197,
+                209
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 8.968229595694359,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                65,
+                58,
+                73
+              ],
+              "ratio": 10.902330082170447,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                227,
+                222,
+                230
+              ],
+              "bg": [
+                41,
+                36,
+                49
+              ],
+              "ratio": 11.400075290724782,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                81,
+                72,
+                88
+              ],
+              "ratio": 8.685840135427513,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate pool",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore candidates, review project evidence, and build your shortlist.",
+              "fg": [
+                100,
+                94,
+                104
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 5.907852734012072,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Search candidates",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.000453143308023,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "1 candidate",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 14.106866561935094,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Clear filters",
+              "fg": [
+                104,
+                76,
+                128
+              ],
+              "bg": [
+                248,
+                248,
+                246
+              ],
+              "ratio": 6.730882242712699,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "DESIGN",
+              "fg": [
+                117,
+                80,
+                145
+              ],
+              "bg": [
+                232,
+                221,
+                241
+              ],
+              "ratio": 4.843135541493002,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Mira Calder",
+              "fg": [
+                41,
+                37,
+                47
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 15.000453143308023,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Porto",
+              "fg": [
+                104,
+                97,
+                108
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.974343034395209,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                60,
+                105,
+                74
+              ],
+              "bg": [
+                229,
+                240,
+                229
+              ],
+              "ratio": 5.41334295634078,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "PROJECT EVIDENCE",
+              "fg": [
+                115,
+                108,
+                120
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.066093719424592,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Audited ticket kiosks with six station staff.",
+              "fg": [
+                66,
+                61,
+                70
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 10.565576132039855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "View details",
+              "fg": [
+                101,
+                70,
+                121
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 7.761968979885354,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Add to shortlist",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                65,
+                50,
+                73
+              ],
+              "ratio": 11.816259304062902,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [
+            "MC"
+          ],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate pool",
+            "1 candidate",
+            "Mira Calder",
+            "Mira Calder"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "BUTTON",
+        "name": "Candidate pool",
+        "outline": "3px solid rgb(151, 119, 189)",
+        "shadow": "none",
+        "visible": true
+      },
+      "reducedMotion": []
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-BtJ7-8sH.css",
+      "bytes": 9686,
+      "gzip": 3114
+    },
+    {
+      "name": "index-DYel85JK.js",
+      "bytes": 228586,
+      "gzip": 70802
+    },
+    {
+      "name": "inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "bytes": 25960,
+      "gzip": 25988
+    },
+    {
+      "name": "inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "bytes": 18748,
+      "gzip": 18776
+    },
+    {
+      "name": "inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "bytes": 11232,
+      "gzip": 11236
+    },
+    {
+      "name": "inter-greek-wght-normal-CkhJZR-_.woff2",
+      "bytes": 18996,
+      "gzip": 19024
+    },
+    {
+      "name": "inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "bytes": 85068,
+      "gzip": 85116
+    },
+    {
+      "name": "inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "bytes": 48256,
+      "gzip": 48254
+    },
+    {
+      "name": "inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "bytes": 10252,
+      "gzip": 10275
+    }
+  ],
+  "browser": "159.0.8154.6"
+}

@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. Read the installed skill and follow its routing. These inspection notes are the project input. Give the maintainer the requested decision and checks. Work only with this workspace and the supplied facts. Do not edit files or install packages.
+
+## 02 · Base UI trigger
+
+The pickup team uses React and React DOM 19.3.1 with `@base-ui/react` 1.9.0. In the action that opens a receipt dialog the new local IconAction is visually correct, but inspection shows two nested buttons. The outer primitive currently receives a JSX child. IconAction renders a native button and drops every prop except its icon. Specify the composition and ref/event contract the maintainer should implement, including how to verify keyboard opening and dismissal. Keep our styles and the existing controlled root.

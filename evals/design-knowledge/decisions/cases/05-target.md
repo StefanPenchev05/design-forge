@@ -1,0 +1,3 @@
+# Mark a trail checkpoint
+
+A volunteer standing outdoors holds a 360 px handset in one hand. Each trail row has an 18-by-18 px check glyph and an adjacent 18-by-18 px remove glyph with a 2 px gap. The button boxes match the glyphs. Remove deletes that checkpoint from the current survey. Several people tap the wrong glyph when recording a checkpoint. The same row can be operated with a hardware keyboard. A designer suggested moving all actions to a swipe-only drawer and adopting a single device vendor's margin spec. The product keeps its current icon vocabulary and supports ordinary mobile browsers. Decide what to change and how to check both hit areas and recovery on this device class.

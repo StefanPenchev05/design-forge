@@ -1,0 +1,29 @@
+{
+  "browser": "159.0.8154.6",
+  "viewport": [
+    768,
+    900
+  ],
+  "entry": [
+    {
+      "file": "index-DM8-qbaI.js",
+      "decodedBodyBytes": 263017
+    }
+  ],
+  "afterPlot": [
+    {
+      "file": "index-DM8-qbaI.js",
+      "decodedBodyBytes": 263017
+    },
+    {
+      "file": "plot-Dc7RuXAd.js",
+      "decodedBodyBytes": 378678
+    }
+  ],
+  "openingHasPlot": false,
+  "plottedSegments": 2,
+  "observedDots": 6,
+  "negativeAndMissingExactValues": true,
+  "keyboardSort": true,
+  "errors": []
+}

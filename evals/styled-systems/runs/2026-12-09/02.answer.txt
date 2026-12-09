@@ -1,0 +1,30 @@
+Extend the existing MUI theme with publisher roles, and have `ProofField` and `ProofDialog` consume them through a scoped review treatment. Existing callers should retain their current appearance and behavior when they omit that treatment. Keep the current `ThemeProvider`, Emotion setup and dialog focus management.
+
+### Theme mapping
+
+These color values are proposed starting points. Define them in the existing light and dark scheme definitions, using publisher-specific roles wherever changing a global palette value would affect other callers.
+
+| Role | Light scheme | Dark scheme | Consumer |
+|---|---|---|---|
+| Canvas / paper | `#F3EEE3` / `#FFFBF2` | `#191816` / `#26231F` | Form canvas uses the background role. Field surface and dialog paper use the paper role. |
+| Ink / supporting ink | `#241F1A` / `#60574D` | `#F5EFE4` / `#C9BFB0` | Titles, values, labels and helper text on their actual surface |
+| Review action fill / label | `#382C24` / `#FFFBF2` | `#E5D6BF` / `#241F1A` | Shared review button variant. Define hover and pressed fills in each scheme. |
+| Keyboard focus | `#754226` | `#FFE3A6` | Use a 2 px outline with a 2 px offset on actions. Show field focus around the input boundary. Check the ring against the surface in the gap. |
+| Error, warning and success | Existing light status roles | Existing dark status roles | Pair status text and icons with paper, or with the matching status background for filled feedback. Give errors a text explanation. |
+
+Use a publisher title typography variant with the project serif if available and `Georgia, serif` as fallback. Apply it to the visible proof and dialog titles while preserving their heading semantics. Keep form labels and actions in the existing UI face. Define compact review actions once under `components.MuiButton`, with zero border radius, theme-spaced padding and a proposed minimum height of 36 px. Preserve dialog elevation, transition and reduced-motion behavior. Add TypeScript augmentation for any new named theme roles or MUI variants.
+
+### Ownership boundaries
+
+- **`ProofField` owns field composition.** Preserve `value`/`onChange` and `defaultValue`, the existing ref destinations, input name, label association, error state and helper-text IDs. Merge caller slot props and handlers. `slotProps.htmlInput` addresses the native input for attributes such as `maxLength`. `slotProps.input` addresses the MUI input component for styling its boundary. The form owns the draft, validation timing and submission.
+- **`ProofDialog` owns confirmation presentation.** Apply the scheme surface to the dialog’s `paper` slot and associate the visible serif title with the dialog’s accessible name. Forward `open` and `onClose(event, reason)` under the existing contract. The caller decides what Escape, backdrop dismissal and confirmation do, including pending and failure handling. Keep the primitive’s focus trap and return-focus behavior. If confirmation removes the opener, the caller owns the surviving focus destination.
+- **The form caller owns reflow.** Use responsive `sx` at the existing breakpoint to put fields in one column on mobile, retain DOM reading order and let long labels and actions wrap. Keep page layout out of shared field defaults. Ensure the actual portal container resolves the active scheme’s CSS variables, including when the scheme changes while the dialog is open.
+
+### Verification before merge
+
+1. **Check compatibility in the application.** Trace one publisher caller and one existing caller through their wrappers to the theme and rendered slots. Confirm the lockfile resolves MUI 9.6.0, React and React DOM 19.3.1, and the supplied Emotion versions. Typecheck both callers, including existing refs, handlers and slot overrides.
+2. **Measure both schemes in the form and the open portal.** Inspect computed ink/paper, helper and error text, action fill/label, title font, button radius and focus outline. Target WCAG AA contrast of 4.5:1 for normal text, 3:1 for large text and 3:1 for essential control boundaries and focus indicators against adjacent colors. Exercise hover, pressed, keyboard focus, disabled and pending states. Switch schemes with an edited field and an open confirmation. The draft, focus position and portal colors should survive the switch.
+3. **Run the keyboard flow.** Enter an invalid value, verify that its explanation is associated with the input, correct it and open confirmation. Check initial focus, forward and reverse Tab containment, Escape and backdrop reasons, and focus restoration. Confirm once during a pending submission and check that the command fires once. Exercise the fallback destination if the opener disappears.
+4. **Check reflow and regressions.** At 320 CSS px, use long proof names, helper text and action labels. Verify one column, no horizontal scroll, visible focus rings and reachable dialog actions on a short viewport. At desktop width, compare the existing caller in both schemes against its baseline for layout, appearance and behavior.
+
+The workspace contains the skill materials. Application source and a running build were unavailable, so the palette, rendered contrast, portal behavior and caller compatibility remain verification targets.

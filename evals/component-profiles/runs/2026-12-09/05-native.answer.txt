@@ -1,0 +1,10 @@
+Keep the existing labeled native `<select>`. Add **Local collection** to the order form’s delivery choices and the server’s allowlist using the same stable value, such as `local_collection`.
+
+On the first render, use the existing default. When validation rejects a submission, pass the submitted delivery value back to the template. Render the `selected` attribute only on the allowed `<option>` whose value matches. This preserves any valid delivery choice when another field fails validation.
+
+**Maintainer checks** — the workspace contains no application template or handler, so these checks are unverified.
+
+- Open a fresh form. Confirm the usual default, then use the keyboard to select **Local collection**. Check that the field has its existing accessible label and visible focus.
+- Trigger a server-side error in another field. Confirm **Local collection** is still selected on the returned form. Correct the error and submit again. Confirm the server accepts the new value.
+- Repeat the rejected submission with an existing delivery choice and confirm it stays selected.
+- Submit an unknown delivery value. Confirm the server rejects it, associates the error with the select, and renders only allowed options.

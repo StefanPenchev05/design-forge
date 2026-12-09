@@ -1,0 +1,11 @@
+**Recommendation.** Commission one photorealistic illustration centered on the spot where steel meets copper. The article already places its text outside the photograph, and the centered 4:5 crop retains only the middle 53⅓% of the 3:2 frame’s width. Use that space for the plate and the action, with the workbench extending into the margins.
+
+**Picture-desk prompt**
+
+> Create a 3:2 landscape editorial photograph-style illustration for a fictional essay about burnishing a copper etching plate. On a used printmaker’s bench, show a hand holding a smooth steel burnisher nearly parallel to the copper. View it obliquely so the rounded flank visibly presses against a brightened patch and the hand leaves the contact point clear. Use soft light from the side to reveal fine scored lines that fade into the polished patch. Center the contact point and keep the whole plate and enough of the shaft to read its angle within the middle half of the frame. Exclude cutting tips, fresh furrows, metal shavings, lettering and logos.
+
+**Crop acceptance.** At publication size, inspect the full frame and its centered, full-height 4:5 crop with the caption hidden. Approve only if a reviewer can trace the plate outline in both, point to where the rounded steel touches copper, and identify polishing from the shallow angle and the transition from scored to smooth.
+
+**Proposed page caption.** “AI-generated illustration of a printmaker burnishing a copper etching plate for this fictional essay.”
+
+The installed imagegen prompt guidance was available. Visual acceptance awaits the picture desk’s generated frame.
