@@ -2,6 +2,8 @@
 
 Research references to resolve a design question. The researcher gathers evidence and candidates; the reviewing designer selects against the brief. Preserve the [design contract](design-contract.md) and [art direction guidance](direction-and-assets.md) as the implementation handoff.
 
+If a professional precedent or HCI finding could distinguish two choices, use the [question guide](design-knowledge/README.md). Return the source, evidence type, tested context and one condition under which it would fail to transfer. Respect a closed research corpus.
+
 ## Set the research question
 
 Read the audience, primary task, success condition, content, usage frequency, device context and brand. Name the uncertainty: for example, whether frequent triage needs persistent detail. Research that question; do not rank universally best palettes or fashionable homepages.

@@ -4,7 +4,7 @@ Keep one contract in the working plan or response. For ordinary work a few sente
 
 **Example contract.** A desk clerk scans today's arrivals in time order and opens one stay to check in a guest. Put the date and outstanding counts above aligned rows so the clerk can compare times, use a quiet surface and restrained status labels, and keep secondary stay details in the dialog on a phone.
 
-For substantial work reuse one compact record in the task’s normal working notes. Keep the brief revision, job, selected direction, consequential constraints, visual and interaction roles, foundation, ownership, verification targets and open assumptions. Cite the source behind a disputed choice. For a routine follow-up carry forward the agreed decisions and review only the affected rows. A local caller correction needs no separate document.
+For substantial work reuse one compact record in the task’s normal working notes. Keep the brief revision, job, selected direction, consequential constraints, visual and interaction roles, foundation, ownership, verification targets and open assumptions. If a principle changed the choice, record its source, interface implication, important trade-off and observable check. For a routine follow-up carry forward the agreed decisions and review only the affected rows. A local caller correction needs no separate document.
 
 ## Shared handoff for substantial work
 

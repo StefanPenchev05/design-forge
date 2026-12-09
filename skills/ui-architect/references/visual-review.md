@@ -18,6 +18,8 @@ Choose the affected path and a plausible regression before running checks. For a
 8. Prioritize interaction failures and measurable accessibility defects, then hierarchy and composition, then decorative polish. For reference-led work compare at matching proportions and call out intentional adaptations.
 9. Record the commands and outcomes, views actually seen, interactions tried, repairs and remaining gaps. If a browser cannot run, complete static/behavior checks that can run and explicitly leave visual review pending. A saved screenshot still needs someone to inspect it.
 
+For a disputed usability finding, apply the [relevant heuristic](design-knowledge/critique.md) to the observed state. Give the probable user consequence, correction and verification. Keep inferred harm, actual behavior and applicable WCAG checks distinct.
+
 ## Record each reviewed screen
 
 Name the viewport, theme, state and element. Separate reproducible behavior, measured accessibility and agent visual judgment. For composition, answer four questions:
