@@ -5,7 +5,7 @@ description: Design, implement, improve or review web UI and UX in Codex. Use fo
 
 # ui-architect
 
-Identify the deliverable and the user’s primary task. Follow project instructions, the visual brief and the installed system. Inspect the nearest caller, its owner and the evidence that could change the decision. For repeated work, validate any permitted project note against current code. Keep the framework, package manager, tokens and working interactions unless the task calls for change.
+Use this entry directly when the host has already supplied its contents. Identify the deliverable and primary task. Follow project instructions, the visual brief and the installed system. Search application source separately from the installed skill. Follow its links to a specific section only when the decision needs it. Inspect the nearest caller and its owner. For repeated work, validate any permitted project note against current code. Keep the framework, package manager, tokens and working interactions unless the task calls for change.
 
 | Mode | First read and scope |
 | --- | --- |
