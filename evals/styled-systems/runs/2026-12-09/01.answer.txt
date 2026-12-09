@@ -1,0 +1,9 @@
+Remove the assignment that resets the draft to `initialHours` in the reminder-hours form’s `catch` handler. Keep its error handling and pending-state cleanup so the user can edit the rejected value and retry. The form owns the draft. Keep `ServiceField`, its `TextInput`, the shared provider, and the established theme as they are.
+
+**Maintainer checks**
+
+1. Start with a saved value of `24`, enter `12`, and force the server to reject the save. Before the fix, the field reverts to `24`. Afterward, it should still show `12`, display the error, and allow another submission.
+2. Use the keyboard to change `12` to `18` and retry. Verify the request sends `18`, the error clears on success, and reopening the form shows the saved value of `18`.
+3. Exercise the other `ServiceField` caller’s existing edit-and-submit flow. In both forms, confirm the label names the input, help and field-error text are associated with it when present, and the forwarded ref focuses the input.
+
+These are verification targets based on the supplied inspection notes. The workspace contained no application source to run.

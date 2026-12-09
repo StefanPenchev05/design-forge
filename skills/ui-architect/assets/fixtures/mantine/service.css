@@ -1,0 +1,34 @@
+body { background: var(--press-canvas); color: var(--press-ink); }
+main { max-width: 62rem; margin-inline: auto; padding: 1.6rem clamp(1rem, 5vw, 3.5rem); }
+.masthead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; border-block-end: 2px solid var(--press-ink); padding-block-end: 1rem; }
+.imprint { font: 600 1.1rem var(--mantine-font-family-headings); }
+h1, h2 { font-family: var(--mantine-font-family-headings); line-height: 1.1; }
+h1 { margin: clamp(2rem, 6vw, 4.5rem) 0 1.75rem; font-size: clamp(2.45rem, 6vw, 4.75rem); letter-spacing: -.045em; }
+h2 { margin: 0 0 1rem; font-size: 1.55rem; }
+.workbench { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr); border-block-start: 1px solid var(--press-rule); }
+.record, form { min-width: 0; padding-block: 1.65rem; }
+.record { padding-inline-end: 1.5rem; }
+dl { margin: 0; }
+dt { color: var(--press-muted); margin-block-start: .9rem; font-size: .85rem; }
+dd { margin: 0; overflow-wrap: anywhere; }
+form { display: grid; gap: 1.15rem; align-content: start; border-inline-start: 1px solid var(--press-rule); background: var(--press-surface); padding-inline: clamp(1rem, 4vw, 2rem); }
+form h2 { margin: 0; }
+form button { justify-self: start; }
+.press-input, .mantine-NativeSelect-input { background: var(--press-surface); color: var(--press-ink); border-color: var(--press-rule); }
+.press-input[data-error] { border-color: var(--press-error); }
+.mantine-InputWrapper-description, .note { color: var(--press-muted); }
+.mantine-InputWrapper-error { color: var(--press-error); }
+.press-action[aria-disabled="true"] { cursor: progress; }
+.mantine-focus-auto:focus-visible, .press-input:focus-visible, .mantine-NativeSelect-input:focus-visible { outline: 3px solid var(--press-focus); outline-offset: 2px; }
+.press-dialog, .press-dialog-head { background: var(--press-surface); color: var(--press-ink); }
+.press-dialog h2 { font-size: 1.45rem; }
+.press-dialog p { margin: 0 0 1rem; overflow-wrap: anywhere; }
+.dialog-actions { display: flex; gap: .75rem; flex-wrap: wrap; }
+.result, .pending { color: var(--press-success); font-weight: 600; }
+.result:not(:empty), .pending:not(:empty) { margin-block-start: 1rem; }
+@media (max-width: 40rem) {
+  .workbench { grid-template-columns: minmax(0, 1fr); }
+  .record { padding-inline-end: 0; }
+  form { border-inline-start: 0; border-block-start: 1px solid var(--press-rule); }
+  main { padding-block-start: 1rem; }
+}

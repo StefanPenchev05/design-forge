@@ -20,6 +20,13 @@ Use the [creative team's handoff](design-team.md) when specialists participated.
 
 For example, a director proposes two synchronized detail panes so a reader can compare annotations. Technical selection finds that the publication target supports static HTML and print. Keep the paired annotations, figure order and typographic roles. Revise synchronized scrolling to adjacent, numbered figure-caption pairs with ordinary anchors. Check that the references still make sense in a single column and on paper. The capability changed while the reading goal held.
 
+## Translate the contract into the installed theme
+
+1. Trace one representative control from its caller through the local wrapper, provider and style entry to its rendered parts. Identify which source already owns each shared decision. For an established system, change the narrowest owner that serves the affected callers.
+2. Map canvas, surface, primary and supporting text, brand/action pairs, focus, errors, warnings and success to the selected library's supported roles. Map typography, spacing and density, geometry, borders, elevation and relevant motion at the same time. For each supported scheme, specify both sides of important color pairs. Honor reduced motion. The compact working record can be one row per consequential choice: product role, library key/slot, consuming component and first check.
+3. Put shared values in the existing theme or its source tokens. Put repeated control behavior and appearance in its defaults, recipes, slot overrides or local wrapper. Keep local layout with its caller. Use the [selected profile](libraries/README.md) to identify the provider, style order and portal scope. A second theme or token registry adds another owner.
+4. Inspect computed foreground/background, focus indicator, font, spacing and geometry in a representative caller and a portal, in each supported scheme. Measure contrast against the real surface, exercise keyboard and pointer states, switch schemes with an in-progress edit, and check narrow reflow. If the engine cannot deliver a consequential choice, record the constraint here and revisit that choice with its owner.
+
 ## Pick an arrangement from the content
 
 | Decision | One arrangement | When the choice changes |

@@ -7,7 +7,7 @@ For proposals, stop at the decision and name the first check. For implementation
 ## Existing component modification
 
 - **Trigger and inputs.** One caller or shared control needs a correction. Read the defect, wrapper, affected callers, existing variant and supported input states.
-- **Apply.** Trace the failing path through the [component contract](components.md). A caller that removes a dialog opener owns the fallback focus destination. Extend the wrapper only if the behavior belongs to all callers or needs a small opt-in. If the change depends on a primitive API or a registry update, inspect the [profile for the installed layer](libraries/README.md).
+- **Apply.** Trace the failing path through the [component contract](components.md). A caller that removes a dialog opener owns the fallback focus destination. Extend the wrapper only if the behavior belongs to all callers or needs a small opt-in. If the change depends on a primitive API, styled-system theme or registry update, inspect the [profile for the installed layer](libraries/README.md).
 - **Output and exit.** Deliver the scoped fix. Reproduce the original condition, exercise keyboard use where relevant and check an unaffected caller. Skip creative exploration and library selection when the existing primitive suffices.
 
 ## New reusable component

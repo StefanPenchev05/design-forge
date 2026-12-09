@@ -1,0 +1,8 @@
+Running 6 tests using 1 worker
+  ✓  1 service.spec.ts:24:5 › paper service review at 320px (1.6s)
+  ✓  2 service.spec.ts:24:5 › paper service review at 768px (1.2s)
+  ✓  3 service.spec.ts:24:5 › paper service review at 1440px (1.2s)
+  ✓  4 service.spec.ts:24:5 › night service review at 320px (1.2s)
+  ✓  5 service.spec.ts:24:5 › night service review at 768px (1.2s)
+  ✓  6 service.spec.ts:24:5 › night service review at 1440px (1.2s)
+  6 passed (9.3s)

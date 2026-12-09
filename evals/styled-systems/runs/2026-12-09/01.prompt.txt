@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The inspection notes below are the project input. Give the maintainer the requested decision and concrete checks. Work with this workspace and the supplied facts. Do not edit files or install packages.
+
+## 01 · Correct one Mantine setting
+
+Our bindery uses Mantine core and hooks 9.9.0, React and DOM 19.3.1, and one shared provider. Two forms share ServiceField, which already forwards label, description, error and the input ref to TextInput. Only the reminder-hours form loses its draft on server rejection. Its catch handler resets the draft to initialHours. The other caller works. Tell the maintainer what to change and check. Keep our established theme and existing wrappers.

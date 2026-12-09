@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The inspection notes below are the project input. Give the maintainer the requested decision and concrete checks. Work with this workspace and the supplied facts. Do not edit files or install packages.
+
+## 02 · Art publisher on Material UI
+
+Our React 19.3.1 app uses Material UI 9.6.0 with Emotion React 11.14.0, Emotion Styled 11.14.1 and ThemeProvider. Extend its shared ProofField and ProofDialog wrappers for an art publisher. Art direction specifies ink on warm paper, serif titles, compact square-edged review actions, a pale focus ring on the dark scheme and a single-column mobile form. The portaled confirmation already manages keyboard focus. Give the implementer a theme mapping, ownership boundaries and verification plan that preserve both schemes and callers.

@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The inspection notes below are the project input. Give the maintainer the requested decision and concrete checks. Work with this workspace and the supplied facts. Do not edit files or install packages.
+
+## 05 · HeroUI transitive and toolchain gate
+
+Our React and DOM 19.3.1 dashboard is frozen on Tailwind 3.4.17, react-aria 3.52.0, react-aria-components 1.21.1 and @internationalized/date 3.10.1. The team proposed @heroui/react 3.2.9 solely to restyle a fixed department choice. A local accessible select already supports the list. Does the proposed release fit? Identify every declared peer and the styling entry it would need in a compatible project, then tell the maintainer what to ship under the current freeze.

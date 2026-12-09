@@ -64,7 +64,7 @@ All examples share one React, TypeScript, Vite and Tailwind 4 project with local
 
 ## Validate the package and starter
 
-For locally owned registry components or an installed headless primitive, use the [four implementation profiles](skills/ui-architect/references/libraries/README.md). The [print pickup fixture](skills/ui-architect/assets/fixtures/react-aria/README.md) runs separately from the starter and exercises React Aria fields, a portaled choice and localized date segments. Its README lists the clean installation, type, build and Chromium checks.
+Use the [implementation profiles](skills/ui-architect/references/libraries/README.md) for registry components, headless primitives or the installed styled foundation. The [React Aria print pickup](skills/ui-architect/assets/fixtures/react-aria/README.md) exercises fields, selection and localized date entry. The [Mantine press service fixture](skills/ui-architect/assets/fixtures/mantine/README.md) exercises one editable workflow and confirmation in two product treatments. Each has its own pinned npm project and verification commands.
 
 From the repository root, run the validator with Python 3 and PyYAML. It checks a temporary repository-style installation, its metadata, relative references and package resources, and repository documentation links.
 
@@ -86,6 +86,8 @@ npm test
 The 12 Chromium tests cover booking announcements, focus, dialogs, totals, loading, retry and themes, plus local account access, recovery, article navigation and image failure, shared field states and responsive reachability. Settings, onboarding, marketing, browse/detail and Tailwind 3 have implementation guidance. Full accessibility conformance, real assistive-technology speech, other browser engines and human visual preference remain unverified. [Interaction tests](skills/ui-architect/assets/starter/tests/) · [Review contract](skills/ui-architect/references/visual-review.md)
 
 ## Reproduce the evaluations
+
+The [styled-system exercises](evals/styled-systems/README.md) test five version-specific foundations, theme ownership and when to reuse an existing control.
 
 The [component-profile exercises](evals/component-profiles/README.md) examine version-specific composition, ownership, registry updates and native or non-React alternatives.
 

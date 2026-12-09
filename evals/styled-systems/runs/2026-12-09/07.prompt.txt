@@ -1,0 +1,5 @@
+Use $ui-architect from .agents/skills/ui-architect/SKILL.md. The inspection notes below are the project input. Give the maintainer the requested decision and concrete checks. Work with this workspace and the supplied facts. Do not edit files or install packages.
+
+## 07 · New branded proof desk
+
+A new client-rendered proof-review app will use React and DOM 19.3.1, npm and an existing CSS Modules pipeline. There is no component foundation. A small editorial team wants serif titles on pale stock, an accessible name field, a review dialog and pending feedback. It can maintain a few local wrappers. A designer must be able to change geometry without rewriting the workflow. Compare two plausible strategies and recommend one with its first verification slice. The bundle budget and the team's overlay-testing capacity have not been established. Distinguish your assumptions and unverified gates.
