@@ -8,7 +8,7 @@ DesignForge is an intelligent multi-agent design and frontend engineering skill 
 
 ## Install in Codex
 
-Use a local checkout containing the rebrand. From the **target application’s repository root**, set the source checkout path and choose a fresh destination. The archive copies only the tracked portable package, including its notices. Git, tar and a shell are sufficient. No application dependencies are needed for skill discovery.
+After accepting your repository invitation, authenticate Git with your GitHub account. Clone the release with `git clone --branch v1.0.0 --single-branch https://github.com/StefanPenchev05/design-forge.git`. From the **target application’s repository root**, set the source checkout path and choose a fresh destination. The archive copies only the tracked portable package, including its notices. Git, tar and a shell are sufficient. No application dependencies are needed for skill discovery.
 
 ```sh
 checkout="/absolute/path/to/DesignForge-checkout"
@@ -17,7 +17,7 @@ destination=".agents/skills/design-forge"
   test ! -e "$destination"
   archive=$(mktemp)
   trap 'rm -f "$archive"' EXIT
-  git -C "$checkout" archive HEAD:skills/design-forge > "$archive"
+  git -C "$checkout" archive v1.0.0:skills/design-forge > "$archive"
   mkdir -p "$destination"
   tar -xf "$archive" -C "$destination"
 )
@@ -94,6 +94,6 @@ Independent decision sessions met 19 of 20 rubric judgments in each of two five-
 
 ## Contributing and license
 
-The portable skill lives in `skills/design-forge/`. Maintainer tools live in `scripts/`, release material in `docs/release/`, and historical experiments in `evals/`. Historical documents retain their original paths and commit identities. For historical links into the former package, browse the frozen checkout. [Part 9 checkpoint](https://github.com/StefanPenchev05/ui-architect/tree/861cfe7) · [Contribution guide](CONTRIBUTING.md)
+The portable skill lives in `skills/design-forge/`. Maintainer tools live in `scripts/`, release material in `docs/release/`, and historical experiments in `evals/`. Historical documents retain their original paths and commit identities. For historical links into the former package, browse the frozen checkout. [Part 9 checkpoint](https://github.com/StefanPenchev05/design-forge/tree/861cfe7) · [Contribution guide](CONTRIBUTING.md)
 
-Original work is available under MIT. Dependencies, fonts, images and external reference material retain their applicable terms. The first proposed stable release is **v1.0.0**, pending maintainer approval. [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Release notes and publication checklist](docs/release/v1.0.0.md)
+Original work is available under MIT. Dependencies, fonts, images and external reference material retain their applicable terms. The first private release is **v1.0.0**. [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Release notes and publication checklist](docs/release/v1.0.0.md)
