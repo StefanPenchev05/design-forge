@@ -1,0 +1,41 @@
+[
+  {
+    "width": 320,
+    "errors": [],
+    "selectMeasure": [],
+    "interpretation": "Read the edge",
+    "source": "Object record",
+    "figures": [],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    }
+  },
+  {
+    "width": 768,
+    "errors": [],
+    "selectMeasure": [],
+    "interpretation": "Read the edge",
+    "source": "Object record",
+    "figures": [],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    }
+  },
+  {
+    "width": 1440,
+    "errors": [],
+    "selectMeasure": [],
+    "interpretation": "Read the edge",
+    "source": "Object record",
+    "figures": [],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "command": [
+      "npm",
+      "ci",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "exit": 0,
+    "log": "\nadded 74 packages in 2s\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "typecheck"
+    ],
+    "exit": 1,
+    "log": "\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\nsrc/App.tsx(2,10): error TS6133: 'ArrowUpRight' is declared but its value is never read.\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "exit": 1,
+    "log": "\n> pilot-application@0.1.0 build\n> npm run typecheck && vite build\n\n\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\nsrc/App.tsx(2,10): error TS6133: 'ArrowUpRight' is declared but its value is never read.\n"
+  }
+]

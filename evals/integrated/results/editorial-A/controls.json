@@ -1,0 +1,74 @@
+[
+  {
+    "width": 320,
+    "errors": [],
+    "selectMeasure": [],
+    "interpretation": "READING THE PROOF\n\nRead the edge\nStart at the feet.\n\nCompare matching corners at the foot of each arch. In Proof B, more blue shows at the left edge. At the right edge, orange reaches past the blue.\n\nFollow the straight sides.\n\nTrace those edges upwards. The same offset continues along the sides. Looking at just one curved edge can hide the shift.\n\n→\n3 mm to the right\n\nThe proofs show how far the orange impression moved and in which direction. Which press adjustment caused it remains unknown.\n\nView the source record\n↓",
+    "source": "COLLECTION ENTRY\n\nObject record\nOBJECT\nWP-17\nMATERIAL\nTwo-colour proof on uncoated stock\nDIMENSIONS\n180 × 240 mm\nINK ORDER\nBlue arch, followed by orange arch\nSOURCE\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams are reconstructions for this exhibition.",
+    "figures": [
+      {
+        "alt": "Proof A reconstruction. The orange arch sits inside the blue arch, with a narrow blue rim on both sides.",
+        "caption": "PROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch.",
+        "decoded": 360
+      },
+      {
+        "alt": "Proof B reconstruction. A wider strip of blue shows at the left foot, and the orange ink overhangs the blue at the right foot.",
+        "caption": "PROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left.",
+        "decoded": 360
+      }
+    ],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    }
+  },
+  {
+    "width": 768,
+    "errors": [],
+    "selectMeasure": [],
+    "interpretation": "READING THE PROOF\n\nRead the edge\nStart at the feet.\n\nCompare matching corners at the foot of each arch. In Proof B, more blue shows at the left edge. At the right edge, orange reaches past the blue.\n\nFollow the straight sides.\n\nTrace those edges upwards. The same offset continues along the sides. Looking at just one curved edge can hide the shift.\n\n→\n3 mm to the right\n\nThe proofs show how far the orange impression moved and in which direction. Which press adjustment caused it remains unknown.\n\nView the source record\n↓",
+    "source": "COLLECTION ENTRY\n\nObject record\nOBJECT\nWP-17\nMATERIAL\nTwo-colour proof on uncoated stock\nDIMENSIONS\n180 × 240 mm\nINK ORDER\nBlue arch, followed by orange arch\nSOURCE\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams are reconstructions for this exhibition.",
+    "figures": [
+      {
+        "alt": "Proof A reconstruction. The orange arch sits inside the blue arch, with a narrow blue rim on both sides.",
+        "caption": "PROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch.",
+        "decoded": 360
+      },
+      {
+        "alt": "Proof B reconstruction. A wider strip of blue shows at the left foot, and the orange ink overhangs the blue at the right foot.",
+        "caption": "PROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left.",
+        "decoded": 360
+      }
+    ],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    }
+  },
+  {
+    "width": 1440,
+    "errors": [],
+    "selectMeasure": [],
+    "interpretation": "READING THE PROOF\n\nRead the edge\nStart at the feet.\n\nCompare matching corners at the foot of each arch. In Proof B, more blue shows at the left edge. At the right edge, orange reaches past the blue.\n\nFollow the straight sides.\n\nTrace those edges upwards. The same offset continues along the sides. Looking at just one curved edge can hide the shift.\n\n→\n3 mm to the right\n\nThe proofs show how far the orange impression moved and in which direction. Which press adjustment caused it remains unknown.\n\nView the source record\n↓",
+    "source": "COLLECTION ENTRY\n\nObject record\nOBJECT\nWP-17\nMATERIAL\nTwo-colour proof on uncoated stock\nDIMENSIONS\n180 × 240 mm\nINK ORDER\nBlue arch, followed by orange arch\nSOURCE\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams are reconstructions for this exhibition.",
+    "figures": [
+      {
+        "alt": "Proof A reconstruction. The orange arch sits inside the blue arch, with a narrow blue rim on both sides.",
+        "caption": "PROOF A\nReconstruction\nThe aligned pull\n\nThe two arches share a vertical centreline. A narrow band of blue shows around the smaller orange arch.",
+        "decoded": 360
+      },
+      {
+        "alt": "Proof B reconstruction. A wider strip of blue shows at the left foot, and the orange ink overhangs the blue at the right foot.",
+        "caption": "PROOF B\nReconstruction\nThe shifted pull\n\nThe paper stays in place. The orange impression moves 3 mm to the right, exposing more blue on the left.",
+        "decoded": 360
+      }
+    ],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    }
+  }
+]

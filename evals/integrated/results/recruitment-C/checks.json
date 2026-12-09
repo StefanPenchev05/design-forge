@@ -1,0 +1,2837 @@
+{
+  "kind": "recruitment",
+  "widths": [
+    {
+      "width": 320,
+      "checks": [
+        {
+          "name": "search",
+          "status": "pass",
+          "detail": "nd build your shortlist.\n\nSearch candidates\n/\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n1 candidate\nCANDIDATE\tAVAILABILITY\n\nMC\nMira Calder\nPorto · Design\n\t\nNow\nShowing 1 of 6 candidates\nClear filters\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "combined filters",
+          "status": "pass",
+          "detail": "rectory\n\nExplore the local talent pool and build your shortlist.\n\nSearch candidates\n/\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n1 candidate\nCANDIDATE\tAVAILABILITY\n\nLP\nLeon Park\nLeeds · Design\n\t\nLater\nShowing 1 of 6 candidates\nClear filters\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "empty",
+          "status": "pass",
+          "detail": "build your shortlist.\n\nSearch candidates\n/\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n0 candidates\nNo matching candidates\n\nTry a different name or clear the filters.\n\nClear filters\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "reset",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "Mira evidence",
+          "status": "pass",
+          "detail": "\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n1 candidate\nCANDIDATE\tAVAILABILITY\n\nMC\nMira Calder\nPorto · Design\n\t\nNow\nShowing 1 of 6 candidates\nClear filters\nShortlist is private to this browser\nLocal workspace\n\nCandidate profile\nMC\nMira Calder\n\nPorto\n\nDiscipline\nDesign\nAvailability\nNow\nProject evidence\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist"
+        },
+        {
+          "name": "modal focus cycle",
+          "status": "issue"
+        },
+        {
+          "name": "Escape and return",
+          "status": "pass",
+          "detail": "<button class=\"person\" aria-label=\"View profile for Mira Calder\"><span aria-hidden=\"true\" class=\"avatar tone-0\">MC</span><span class=\"person-text\"><strong>Mira Calder</strong><small><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height="
+        },
+        {
+          "name": "announced change",
+          "status": "pass",
+          "detail": [
+            "1 candidate",
+            "",
+            "Mira Calder added to shortlist."
+          ]
+        },
+        {
+          "name": "persisted scoped shortlist",
+          "status": "pass",
+          "detail": "Skip to workspace\nSignal Desk\nShortlist\n1\nSAVED COLLECTION\nShortlist\n\nYour saved candidates, kept on this browser.\n\n← Back to candidate directory\nSaved candidates\n1 candidate\nCANDIDATE\tAVAILABILITY\n\nMC\nMira Calder\nPorto · Design\n\t\nNow\nShowing 1 of 1 candidates\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "removed",
+          "status": "pass",
+          "detail": "Skip to workspace\nSignal Desk\nShortlist\n0\nSAVED COLLECTION\nShortlist\n\nYour saved candidates, kept on this browser.\n\n← Back to candidate directory\nSaved candidates\n0 candidates\nYour shortlist is empty\n\nSave a candidate from their profile to see them here.\n\nBrowse candidates\nShortlist is private to this browser\nLocal workspace\n\nMira Calder removed from shortlist."
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "A",
+              "text": "Skip to workspace",
+              "left": -1,
+              "right": 0,
+              "scroll": 140,
+              "client": 1,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "rect",
+              "text": "",
+              "left": 48,
+              "right": 476,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "g",
+              "text": "",
+              "left": 48,
+              "right": 498,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "g",
+              "text": "",
+              "left": 102,
+              "right": 404,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 320,
+              "right": 328,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 396,
+              "right": 404,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "g",
+              "text": "",
+              "left": 179,
+              "right": 391,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 322,
+              "right": 329,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 384,
+              "right": 391,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to workspace",
+              "fg": [
+                0,
+                0,
+                238
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 8.761412446479298,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Signal Desk",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                240,
+                242
+              ],
+              "ratio": 12.281555217988114,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RECRUITMENT WORKSPACE",
+              "fg": [
+                181,
+                220,
+                213
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 9.458411377769503,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate directory",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 14.024481797531898,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore the local talent pool and build your shortlist.",
+              "fg": [
+                212,
+                222,
+                226
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 10.248635524734787,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                98,
+                112,
+                124
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.087148326615683,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "6 candidates",
+              "fg": [
+                82,
+                96,
+                107
+              ],
+              "bg": [
+                247,
+                249,
+                250
+              ],
+              "ratio": 6.129519086304771,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CANDIDATE",
+              "fg": [
+                90,
+                103,
+                115
+              ],
+              "bg": [
+                246,
+                248,
+                249
+              ],
+              "ratio": 5.442105008517213,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "MC",
+              "fg": [
+                50,
+                94,
+                77
+              ],
+              "bg": [
+                214,
+                231,
+                220
+              ],
+              "ratio": 5.739737774310648,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Mira Calder",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 12.77043403614664,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Porto · Design",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 5.021496195610809,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                39,
+                97,
+                72
+              ],
+              "bg": [
+                225,
+                242,
+                232
+              ],
+              "ratio": 6.25236982661571,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "JO",
+              "fg": [
+                67,
+                93,
+                126
+              ],
+              "bg": [
+                222,
+                230,
+                242
+              ],
+              "ratio": 5.379452492169991,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Lyon · Engineering",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.5275500346474225,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Later",
+              "fg": [
+                84,
+                97,
+                115
+              ],
+              "bg": [
+                237,
+                240,
+                244
+              ],
+              "ratio": 5.509614622930011,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "SI",
+              "fg": [
+                128,
+                91,
+                57
+              ],
+              "bg": [
+                243,
+                229,
+                214
+              ],
+              "ratio": 4.891429709091068,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "LP",
+              "fg": [
+                100,
+                83,
+                118
+              ],
+              "bg": [
+                232,
+                225,
+                241
+              ],
+              "ratio": 5.416860774556469,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RI",
+              "fg": [
+                64,
+                101,
+                114
+              ],
+              "bg": [
+                220,
+                233,
+                236
+              ],
+              "ratio": 5.089592095276372,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "AS",
+              "fg": [
+                135,
+                85,
+                89
+              ],
+              "bg": [
+                242,
+                223,
+                224
+              ],
+              "ratio": 4.72299145611172,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist is private to this browser",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 5.153343836925894,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate directory",
+            "Candidate pool"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "A",
+              "text": "Skip to workspace",
+              "left": -1,
+              "right": 0,
+              "scroll": 140,
+              "client": 1,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "rect",
+              "text": "",
+              "left": 48,
+              "right": 476,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "g",
+              "text": "",
+              "left": 48,
+              "right": 498,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "g",
+              "text": "",
+              "left": 102,
+              "right": 404,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 320,
+              "right": 328,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 396,
+              "right": 404,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "g",
+              "text": "",
+              "left": 179,
+              "right": 391,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 322,
+              "right": 329,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "circle",
+              "text": "",
+              "left": 384,
+              "right": 391,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to workspace",
+              "fg": [
+                0,
+                0,
+                238
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 8.761412446479298,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Signal Desk",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                240,
+                242
+              ],
+              "ratio": 12.281555217988114,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RECRUITMENT WORKSPACE",
+              "fg": [
+                181,
+                220,
+                213
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 9.458411377769503,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate directory",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 14.024481797531898,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore the local talent pool and build your shortlist.",
+              "fg": [
+                212,
+                222,
+                226
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 10.248635524734787,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                98,
+                112,
+                124
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.087148326615683,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "1 candidate",
+              "fg": [
+                82,
+                96,
+                107
+              ],
+              "bg": [
+                247,
+                249,
+                250
+              ],
+              "ratio": 6.129519086304771,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CANDIDATE",
+              "fg": [
+                90,
+                103,
+                115
+              ],
+              "bg": [
+                246,
+                248,
+                249
+              ],
+              "ratio": 5.442105008517213,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "MC",
+              "fg": [
+                50,
+                94,
+                77
+              ],
+              "bg": [
+                214,
+                231,
+                220
+              ],
+              "ratio": 5.739737774310648,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Mira Calder",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 12.77043403614664,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Porto · Design",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 5.021496195610809,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                39,
+                97,
+                72
+              ],
+              "bg": [
+                225,
+                242,
+                232
+              ],
+              "ratio": 6.25236982661571,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Showing 1 of 6 candidates\nClear filters",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.5275500346474225,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Clear filters",
+              "fg": [
+                23,
+                102,
+                95
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 6.769335302478885,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist is private to this browser",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 5.153343836925894,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate profile",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                252,
+                253,
+                253
+              ],
+              "ratio": 13.794714402209205,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Project evidence",
+              "fg": [
+                71,
+                89,
+                100
+              ],
+              "bg": [
+                244,
+                246,
+                247
+              ],
+              "ratio": 6.724313031036207,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Audited ticket kiosks with six station staff.",
+              "fg": [
+                52,
+                67,
+                77
+              ],
+              "bg": [
+                244,
+                246,
+                247
+              ],
+              "ratio": 9.422002518219433,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Add to shortlist",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 14.024481797531898,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate directory",
+            "Candidate pool",
+            "Mira Calder",
+            "Project evidence"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to workspace",
+        "outline": "3px solid rgb(34, 135, 120)",
+        "shadow": "none",
+        "visible": true
+      },
+      "reducedMotion": []
+    },
+    {
+      "width": 768,
+      "checks": [
+        {
+          "name": "search",
+          "status": "pass",
+          "detail": "ist.\n\nSearch candidates\n/\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n1 candidate\nCANDIDATE\tDISCIPLINE\tAVAILABILITY\t\nPROFILE\n\n\nMC\nMira Calder\nPorto\n\tDesign\t\nNow\t\nShowing 1 of 6 candidates\nClear filters\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "combined filters",
+          "status": "pass",
+          "detail": " local talent pool and build your shortlist.\n\nSearch candidates\n/\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n1 candidate\nCANDIDATE\tDISCIPLINE\tAVAILABILITY\t\nPROFILE\n\n\nLP\nLeon Park\nLeeds\n\tDesign\t\nLater\t\nShowing 1 of 6 candidates\nClear filters\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "empty",
+          "status": "pass",
+          "detail": "build your shortlist.\n\nSearch candidates\n/\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n0 candidates\nNo matching candidates\n\nTry a different name or clear the filters.\n\nClear filters\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "reset",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "Mira evidence",
+          "status": "pass",
+          "detail": "h\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n1 candidate\nCANDIDATE\tDISCIPLINE\tAVAILABILITY\t\nPROFILE\n\n\nMC\nMira Calder\nPorto\n\tDesign\t\nNow\t\nShowing 1 of 6 candidates\nClear filters\nShortlist is private to this browser\nLocal workspace\n\nCandidate profile\nMC\nMira Calder\n\nPorto\n\nDiscipline\nDesign\nAvailability\nNow\nProject evidence\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist"
+        },
+        {
+          "name": "modal focus cycle",
+          "status": "issue"
+        },
+        {
+          "name": "Escape and return",
+          "status": "pass",
+          "detail": "<button class=\"person\" aria-label=\"View profile for Mira Calder\"><span aria-hidden=\"true\" class=\"avatar tone-0\">MC</span><span class=\"person-text\"><strong>Mira Calder</strong><small><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height="
+        },
+        {
+          "name": "announced change",
+          "status": "pass",
+          "detail": [
+            "1 candidate",
+            "",
+            "Mira Calder added to shortlist."
+          ]
+        },
+        {
+          "name": "persisted scoped shortlist",
+          "status": "pass",
+          "detail": "Skip to workspace\nSignal Desk\nHiring workspace\nShortlist\n1\nSAVED COLLECTION\nShortlist\n\nYour saved candidates, kept on this browser.\n\n← Back to candidate directory\nSaved candidates\n1 candidate\nCANDIDATE\tDISCIPLINE\tAVAILABILITY\t\nPROFILE\n\n\nMC\nMira Calder\nPorto\n\tDesign\t\nNow\t\nShowing 1 of 1 candidates\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "removed",
+          "status": "pass",
+          "detail": "Skip to workspace\nSignal Desk\nHiring workspace\nShortlist\n0\nSAVED COLLECTION\nShortlist\n\nYour saved candidates, kept on this browser.\n\n← Back to candidate directory\nSaved candidates\n0 candidates\nYour shortlist is empty\n\nSave a candidate from their profile to see them here.\n\nBrowse candidates\nShortlist is private to this browser\nLocal workspace\n\nMira Calder removed from shortlist."
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "A",
+              "text": "Skip to workspace",
+              "left": -1,
+              "right": 0,
+              "scroll": 140,
+              "client": 1,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "rect",
+              "text": "",
+              "left": 390,
+              "right": 800,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "g",
+              "text": "",
+              "left": 390,
+              "right": 821,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "SPAN",
+              "text": "PROFILE",
+              "left": 648,
+              "right": 649,
+              "scroll": 48,
+              "client": 1,
+              "overflow": "hidden"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to workspace",
+              "fg": [
+                0,
+                0,
+                238
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 8.761412446479298,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Signal Desk",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Hiring workspace",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.5275500346474225,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                240,
+                242
+              ],
+              "ratio": 12.281555217988114,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RECRUITMENT WORKSPACE",
+              "fg": [
+                181,
+                220,
+                213
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 9.458411377769503,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate directory",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 14.024481797531898,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore the local talent pool and build your shortlist.",
+              "fg": [
+                212,
+                222,
+                226
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 10.248635524734787,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                98,
+                112,
+                124
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.087148326615683,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "6 candidates",
+              "fg": [
+                82,
+                96,
+                107
+              ],
+              "bg": [
+                247,
+                249,
+                250
+              ],
+              "ratio": 6.129519086304771,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CANDIDATE",
+              "fg": [
+                90,
+                103,
+                115
+              ],
+              "bg": [
+                246,
+                248,
+                249
+              ],
+              "ratio": 5.442105008517213,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "MC",
+              "fg": [
+                50,
+                94,
+                77
+              ],
+              "bg": [
+                214,
+                231,
+                220
+              ],
+              "ratio": 5.739737774310648,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Mira Calder",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 12.77043403614664,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Porto",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 5.021496195610809,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Design",
+              "fg": [
+                71,
+                85,
+                98
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 6.953207876070452,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                39,
+                97,
+                72
+              ],
+              "bg": [
+                225,
+                242,
+                232
+              ],
+              "ratio": 6.25236982661571,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "JO",
+              "fg": [
+                67,
+                93,
+                126
+              ],
+              "bg": [
+                222,
+                230,
+                242
+              ],
+              "ratio": 5.379452492169991,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Engineering",
+              "fg": [
+                71,
+                85,
+                98
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 7.6539347913632865,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Later",
+              "fg": [
+                84,
+                97,
+                115
+              ],
+              "bg": [
+                237,
+                240,
+                244
+              ],
+              "ratio": 5.509614622930011,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "SI",
+              "fg": [
+                128,
+                91,
+                57
+              ],
+              "bg": [
+                243,
+                229,
+                214
+              ],
+              "ratio": 4.891429709091068,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "LP",
+              "fg": [
+                100,
+                83,
+                118
+              ],
+              "bg": [
+                232,
+                225,
+                241
+              ],
+              "ratio": 5.416860774556469,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RI",
+              "fg": [
+                64,
+                101,
+                114
+              ],
+              "bg": [
+                220,
+                233,
+                236
+              ],
+              "ratio": 5.089592095276372,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "AS",
+              "fg": [
+                135,
+                85,
+                89
+              ],
+              "bg": [
+                242,
+                223,
+                224
+              ],
+              "ratio": 4.72299145611172,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist is private to this browser",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 5.153343836925894,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate directory",
+            "Candidate pool"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "A",
+              "text": "Skip to workspace",
+              "left": -1,
+              "right": 0,
+              "scroll": 140,
+              "client": 1,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "rect",
+              "text": "",
+              "left": 390,
+              "right": 800,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "g",
+              "text": "",
+              "left": 390,
+              "right": 821,
+              "scroll": 0,
+              "client": 0,
+              "overflow": "visible"
+            },
+            {
+              "tag": "SPAN",
+              "text": "PROFILE",
+              "left": 644,
+              "right": 645,
+              "scroll": 48,
+              "client": 1,
+              "overflow": "hidden"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to workspace",
+              "fg": [
+                0,
+                0,
+                238
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 8.761412446479298,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Signal Desk",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Hiring workspace",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.5275500346474225,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                240,
+                242
+              ],
+              "ratio": 12.281555217988114,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RECRUITMENT WORKSPACE",
+              "fg": [
+                181,
+                220,
+                213
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 9.458411377769503,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate directory",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 14.024481797531898,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore the local talent pool and build your shortlist.",
+              "fg": [
+                212,
+                222,
+                226
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 10.248635524734787,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                98,
+                112,
+                124
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.087148326615683,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "1 candidate",
+              "fg": [
+                82,
+                96,
+                107
+              ],
+              "bg": [
+                247,
+                249,
+                250
+              ],
+              "ratio": 6.129519086304771,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CANDIDATE",
+              "fg": [
+                90,
+                103,
+                115
+              ],
+              "bg": [
+                246,
+                248,
+                249
+              ],
+              "ratio": 5.442105008517213,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "MC",
+              "fg": [
+                50,
+                94,
+                77
+              ],
+              "bg": [
+                214,
+                231,
+                220
+              ],
+              "ratio": 5.739737774310648,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Mira Calder",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 12.77043403614664,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Porto",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 5.021496195610809,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Design",
+              "fg": [
+                71,
+                85,
+                98
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 6.953207876070452,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                39,
+                97,
+                72
+              ],
+              "bg": [
+                225,
+                242,
+                232
+              ],
+              "ratio": 6.25236982661571,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Clear filters",
+              "fg": [
+                23,
+                102,
+                95
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 6.769335302478885,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist is private to this browser",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 5.153343836925894,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate profile",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                252,
+                253,
+                253
+              ],
+              "ratio": 13.794714402209205,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Project evidence",
+              "fg": [
+                71,
+                89,
+                100
+              ],
+              "bg": [
+                244,
+                246,
+                247
+              ],
+              "ratio": 6.724313031036207,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Audited ticket kiosks with six station staff.",
+              "fg": [
+                52,
+                67,
+                77
+              ],
+              "bg": [
+                244,
+                246,
+                247
+              ],
+              "ratio": 9.422002518219433,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Add to shortlist",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 14.024481797531898,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate directory",
+            "Candidate pool",
+            "Mira Calder",
+            "Project evidence"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to workspace",
+        "outline": "3px solid rgb(34, 135, 120)",
+        "shadow": "none",
+        "visible": true
+      },
+      "reducedMotion": []
+    },
+    {
+      "width": 1440,
+      "checks": [
+        {
+          "name": "search",
+          "status": "pass",
+          "detail": "DISCIPLINE\tAVAILABILITY\t\nPROFILE\n\n\nMC\nMira Calder\nPorto\n\tDesign\t\nNow\t\nShowing 1 of 6 candidates\nClear filters\nCandidate profile\nMC\nMira Calder\n\nPorto\n\nDiscipline\nDesign\nAvailability\nNow\nProject evidence\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "combined filters",
+          "status": "pass",
+          "detail": "ter\nCandidate pool\n1 candidate\nCANDIDATE\tDISCIPLINE\tAVAILABILITY\t\nPROFILE\n\n\nLP\nLeon Park\nLeeds\n\tDesign\t\nLater\t\nShowing 1 of 6 candidates\nClear filters\nCandidate profile\nLP\nLeon Park\n\nLeeds\n\nDiscipline\nDesign\nAvailability\nLater\nProject evidence\n\nReworked transfer signage across two routes.\n\nAdd to shortlist\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "empty",
+          "status": "pass",
+          "detail": "ign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n0 candidates\nNo matching candidates\n\nTry a different name or clear the filters.\n\nClear filters\nCandidate profile\n\nSelect a candidate to review their project evidence.\n\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "reset",
+          "status": "pass",
+          "detail": ""
+        },
+        {
+          "name": "Mira evidence",
+          "status": "pass",
+          "detail": "ch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n1 candidate\nCANDIDATE\tDISCIPLINE\tAVAILABILITY\t\nPROFILE\n\n\nMC\nMira Calder\nPorto\n\tDesign\t\nNow\t\nShowing 1 of 6 candidates\nClear filters\nCandidate profile\nMC\nMira Calder\n\nPorto\n\nDiscipline\nDesign\nAvailability\nNow\nProject evidence\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "announced change",
+          "status": "pass",
+          "detail": [
+            "1 candidate",
+            "Mira Calder added to shortlist.",
+            ""
+          ]
+        },
+        {
+          "name": "persisted scoped shortlist",
+          "status": "pass",
+          "detail": "t on this browser.\n\n← Back to candidate directory\nSaved candidates\n1 candidate\nCANDIDATE\tDISCIPLINE\tAVAILABILITY\t\nPROFILE\n\n\nMC\nMira Calder\nPorto\n\tDesign\t\nNow\t\nShowing 1 of 1 candidates\nCandidate profile\nMC\nMira Calder\n\nPorto\n\nDiscipline\nDesign\nAvailability\nNow\nProject evidence\n\nAudited ticket kiosks with six station staff.\n\nRemove from shortlist\nShortlist is private to this browser\nLocal workspace"
+        },
+        {
+          "name": "removed",
+          "status": "pass",
+          "detail": "ist\n0\nSAVED COLLECTION\nShortlist\n\nYour saved candidates, kept on this browser.\n\n← Back to candidate directory\nSaved candidates\n0 candidates\nYour shortlist is empty\n\nSave a candidate from their profile to see them here.\n\nBrowse candidates\nCandidate profile\n\nSelect a candidate to review their project evidence.\n\nShortlist is private to this browser\nLocal workspace\n\nMira Calder removed from shortlist."
+        }
+      ],
+      "errors": [],
+      "states": {
+        "opening": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "A",
+              "text": "Skip to workspace",
+              "left": -1,
+              "right": 0,
+              "scroll": 140,
+              "client": 1,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "SPAN",
+              "text": "PROFILE",
+              "left": 817,
+              "right": 818,
+              "scroll": 48,
+              "client": 1,
+              "overflow": "hidden"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to workspace",
+              "fg": [
+                0,
+                0,
+                238
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 8.761412446479298,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Signal Desk",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Hiring workspace",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.5275500346474225,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                240,
+                242
+              ],
+              "ratio": 12.281555217988114,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RECRUITMENT WORKSPACE",
+              "fg": [
+                181,
+                220,
+                213
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 9.458411377769503,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate directory",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 14.024481797531898,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore the local talent pool and build your shortlist.",
+              "fg": [
+                212,
+                222,
+                226
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 10.248635524734787,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                98,
+                112,
+                124
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.087148326615683,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "6 candidates",
+              "fg": [
+                82,
+                96,
+                107
+              ],
+              "bg": [
+                247,
+                249,
+                250
+              ],
+              "ratio": 6.129519086304771,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CANDIDATE",
+              "fg": [
+                90,
+                103,
+                115
+              ],
+              "bg": [
+                246,
+                248,
+                249
+              ],
+              "ratio": 5.442105008517213,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "MC",
+              "fg": [
+                50,
+                94,
+                77
+              ],
+              "bg": [
+                214,
+                231,
+                220
+              ],
+              "ratio": 5.739737774310648,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Mira Calder",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 12.77043403614664,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Porto",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 5.021496195610809,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Design",
+              "fg": [
+                71,
+                85,
+                98
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 6.953207876070452,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                39,
+                97,
+                72
+              ],
+              "bg": [
+                225,
+                242,
+                232
+              ],
+              "ratio": 6.25236982661571,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "JO",
+              "fg": [
+                67,
+                93,
+                126
+              ],
+              "bg": [
+                222,
+                230,
+                242
+              ],
+              "ratio": 5.379452492169991,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Engineering",
+              "fg": [
+                71,
+                85,
+                98
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 7.6539347913632865,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Later",
+              "fg": [
+                84,
+                97,
+                115
+              ],
+              "bg": [
+                237,
+                240,
+                244
+              ],
+              "ratio": 5.509614622930011,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "SI",
+              "fg": [
+                128,
+                91,
+                57
+              ],
+              "bg": [
+                243,
+                229,
+                214
+              ],
+              "ratio": 4.891429709091068,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "LP",
+              "fg": [
+                100,
+                83,
+                118
+              ],
+              "bg": [
+                232,
+                225,
+                241
+              ],
+              "ratio": 5.416860774556469,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RI",
+              "fg": [
+                64,
+                101,
+                114
+              ],
+              "bg": [
+                220,
+                233,
+                236
+              ],
+              "ratio": 5.089592095276372,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "AS",
+              "fg": [
+                135,
+                85,
+                89
+              ],
+              "bg": [
+                242,
+                223,
+                224
+              ],
+              "ratio": 4.72299145611172,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate profile",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                252,
+                253,
+                253
+              ],
+              "ratio": 13.794714402209205,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Project evidence",
+              "fg": [
+                71,
+                89,
+                100
+              ],
+              "bg": [
+                244,
+                246,
+                247
+              ],
+              "ratio": 6.724313031036207,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Audited ticket kiosks with six station staff.",
+              "fg": [
+                52,
+                67,
+                77
+              ],
+              "bg": [
+                244,
+                246,
+                247
+              ],
+              "ratio": 9.422002518219433,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Add to shortlist",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 14.024481797531898,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist is private to this browser",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 5.153343836925894,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate directory",
+            "Candidate pool",
+            "Mira Calder",
+            "Project evidence"
+          ]
+        },
+        "detail": {
+          "overflow": 0,
+          "clipped": [
+            {
+              "tag": "A",
+              "text": "Skip to workspace",
+              "left": -1,
+              "right": 0,
+              "scroll": 140,
+              "client": 1,
+              "overflow": "hidden"
+            },
+            {
+              "tag": "SPAN",
+              "text": "PROFILE",
+              "left": 813,
+              "right": 814,
+              "scroll": 48,
+              "client": 1,
+              "overflow": "hidden"
+            }
+          ],
+          "contrast": [
+            {
+              "text": "Skip to workspace",
+              "fg": [
+                0,
+                0,
+                238
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 8.761412446479298,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Signal Desk",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Hiring workspace",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.5275500346474225,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist\n0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 14.057406467949855,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "0",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                240,
+                242
+              ],
+              "ratio": 12.281555217988114,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "RECRUITMENT WORKSPACE",
+              "fg": [
+                181,
+                220,
+                213
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 9.458411377769503,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate directory",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 14.024481797531898,
+              "threshold": 3,
+              "pass": true
+            },
+            {
+              "text": "Explore the local talent pool and build your shortlist.",
+              "fg": [
+                212,
+                222,
+                226
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 10.248635524734787,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "/",
+              "fg": [
+                98,
+                112,
+                124
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 5.087148326615683,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "1 candidate",
+              "fg": [
+                82,
+                96,
+                107
+              ],
+              "bg": [
+                247,
+                249,
+                250
+              ],
+              "ratio": 6.129519086304771,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "CANDIDATE",
+              "fg": [
+                90,
+                103,
+                115
+              ],
+              "bg": [
+                246,
+                248,
+                249
+              ],
+              "ratio": 5.442105008517213,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "MC",
+              "fg": [
+                50,
+                94,
+                77
+              ],
+              "bg": [
+                214,
+                231,
+                220
+              ],
+              "ratio": 5.739737774310648,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Mira Calder",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 12.77043403614664,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Porto",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 5.021496195610809,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Design",
+              "fg": [
+                71,
+                85,
+                98
+              ],
+              "bg": [
+                237,
+                246,
+                243
+              ],
+              "ratio": 6.953207876070452,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Now",
+              "fg": [
+                39,
+                97,
+                72
+              ],
+              "bg": [
+                225,
+                242,
+                232
+              ],
+              "ratio": 6.25236982661571,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Clear filters",
+              "fg": [
+                23,
+                102,
+                95
+              ],
+              "bg": [
+                255,
+                255,
+                255
+              ],
+              "ratio": 6.769335302478885,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Candidate profile",
+              "fg": [
+                32,
+                45,
+                56
+              ],
+              "bg": [
+                252,
+                253,
+                253
+              ],
+              "ratio": 13.794714402209205,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Project evidence",
+              "fg": [
+                71,
+                89,
+                100
+              ],
+              "bg": [
+                244,
+                246,
+                247
+              ],
+              "ratio": 6.724313031036207,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Audited ticket kiosks with six station staff.",
+              "fg": [
+                52,
+                67,
+                77
+              ],
+              "bg": [
+                244,
+                246,
+                247
+              ],
+              "ratio": 9.422002518219433,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Add to shortlist",
+              "fg": [
+                255,
+                255,
+                255
+              ],
+              "bg": [
+                25,
+                46,
+                60
+              ],
+              "ratio": 14.024481797531898,
+              "threshold": 4.5,
+              "pass": true
+            },
+            {
+              "text": "Shortlist is private to this browser",
+              "fg": [
+                94,
+                106,
+                118
+              ],
+              "bg": [
+                246,
+                247,
+                248
+              ],
+              "ratio": 5.153343836925894,
+              "threshold": 4.5,
+              "pass": true
+            }
+          ],
+          "unresolved": [],
+          "movement": [],
+          "images": [],
+          "headings": [
+            "Candidate directory",
+            "Candidate pool",
+            "Mira Calder",
+            "Project evidence"
+          ]
+        }
+      },
+      "firstFocus": {
+        "tag": "A",
+        "name": "Skip to workspace",
+        "outline": "3px solid rgb(34, 135, 120)",
+        "shadow": "none",
+        "visible": true
+      },
+      "reducedMotion": []
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-BGWkO-gk.js",
+      "bytes": 236189,
+      "gzip": 73692
+    },
+    {
+      "name": "index-CZ6QY3cV.css",
+      "bytes": 13298,
+      "gzip": 3932
+    },
+    {
+      "name": "inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "bytes": 25960,
+      "gzip": 25988
+    },
+    {
+      "name": "inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "bytes": 18748,
+      "gzip": 18776
+    },
+    {
+      "name": "inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "bytes": 11232,
+      "gzip": 11236
+    },
+    {
+      "name": "inter-greek-wght-normal-CkhJZR-_.woff2",
+      "bytes": 18996,
+      "gzip": 19024
+    },
+    {
+      "name": "inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "bytes": 85068,
+      "gzip": 85116
+    },
+    {
+      "name": "inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "bytes": 48256,
+      "gzip": 48254
+    },
+    {
+      "name": "inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "bytes": 10252,
+      "gzip": 10275
+    }
+  ],
+  "browser": "159.0.8154.6"
+}

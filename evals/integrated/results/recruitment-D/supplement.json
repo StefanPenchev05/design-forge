@@ -1,0 +1,233 @@
+[
+  {
+    "width": 320,
+    "checks": {
+      "profile": {
+        "ok": true,
+        "modal": true,
+        "evidence": "CANDIDATE PROFILE\nMC\nMira Calder\nDiscipline\nDesign\nLocation\nPorto\nAvailability\nNow\nProject evidence\n\nAudited ticket kiosks with six station staff.\n\nBack to directory\nAdd to shortlist"
+      },
+      "tabCycle": {
+        "trace": [
+          {
+            "tag": "BUTTON",
+            "name": "Back to directory",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nDirectory\nShortlist\n0\nHIRING",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Back to directory",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nDirectory\nShortlist\n0\nHIRING",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          }
+        ],
+        "backgroundControlReached": false,
+        "allInside": false
+      },
+      "returnFocus": {
+        "ok": true,
+        "query": "Mira"
+      },
+      "add": {
+        "ok": true,
+        "live": [
+          "1 candidates matching Mira.",
+          "",
+          "Mira Calder added to shortlist."
+        ]
+      },
+      "persisted": {
+        "ok": true,
+        "listText": "HIRING WORKSPACE\nShortlist\n\nYour saved candidates, kept on this browser.\n\nSEARCH CANDIDATES\nDISCIPLINE\nAll disciplines\nDesign\nEngineering\nResearch\nAVAILABILITY\nAny availability\nNow\nLater\nSaved candidates\n1\n1 saved candidates.\nMC\nMira Calder\nDesign\nPorto\n\nAudited ticket kiosks with six station staff.\n\nNow\nView profile\nYour shortlist is private to this browser."
+      },
+      "removed": {
+        "ok": true,
+        "empty": "HIRING WORKSPACE\nShortlist\n\nYour saved candidates, kept on this browser.\n\nSEARCH CANDIDATES\nDISCIPLINE\nAll disciplines\nDesign\nEngineering\nResearch\nAVAILABILITY\nAny availability\nNow\nLater\nSaved candidates\n0\n0 saved candidates.\nYour shortlist is empty\n\nSave a candidate using the bookmark on their profile card.\n\nBrowse candidates\nYour shortlist is private to this browser."
+      }
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "checks": {
+      "profile": {
+        "ok": true,
+        "modal": true,
+        "evidence": "CANDIDATE PROFILE\nMC\nMira Calder\nDiscipline\nDesign\nLocation\nPorto\nAvailability\nNow\nProject evidence\n\nAudited ticket kiosks with six station staff.\n\nBack to directory\nAdd to shortlist"
+      },
+      "tabCycle": {
+        "trace": [
+          {
+            "tag": "BUTTON",
+            "name": "Back to directory",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nDirectory\nShortlist\n0\nHIRING",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Back to directory",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nDirectory\nShortlist\n0\nHIRING",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          }
+        ],
+        "backgroundControlReached": false,
+        "allInside": false
+      },
+      "returnFocus": {
+        "ok": true,
+        "query": "Mira"
+      },
+      "add": {
+        "ok": true,
+        "live": [
+          "1 candidates matching Mira.",
+          "",
+          "Mira Calder added to shortlist."
+        ]
+      },
+      "persisted": {
+        "ok": true,
+        "listText": "HIRING WORKSPACE\nShortlist\n\nYour saved candidates, kept on this browser.\n\nSEARCH CANDIDATES\nDISCIPLINE\nAll disciplines\nDesign\nEngineering\nResearch\nAVAILABILITY\nAny availability\nNow\nLater\nSaved candidates\n1\n1 saved candidates.\nMC\nMira Calder\nDesign\nPorto\n\nAudited ticket kiosks with six station staff.\n\nNow\nView profile\nYour shortlist is private to this browser."
+      },
+      "removed": {
+        "ok": true,
+        "empty": "HIRING WORKSPACE\nShortlist\n\nYour saved candidates, kept on this browser.\n\nSEARCH CANDIDATES\nDISCIPLINE\nAll disciplines\nDesign\nEngineering\nResearch\nAVAILABILITY\nAny availability\nNow\nLater\nSaved candidates\n0\n0 saved candidates.\nYour shortlist is empty\n\nSave a candidate using the bookmark on their profile card.\n\nBrowse candidates\nYour shortlist is private to this browser."
+      }
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "checks": {
+      "profile": {
+        "ok": true,
+        "modal": true,
+        "evidence": "CANDIDATE PROFILE\nMC\nMira Calder\nDiscipline\nDesign\nLocation\nPorto\nAvailability\nNow\nProject evidence\n\nAudited ticket kiosks with six station staff.\n\nBack to directory\nAdd to shortlist"
+      },
+      "tabCycle": {
+        "trace": [
+          {
+            "tag": "BUTTON",
+            "name": "Back to directory",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nDirectory\nShortlist\n0\nHIRING",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Back to directory",
+            "inside": true
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Add to shortlist",
+            "inside": true
+          },
+          {
+            "tag": "BODY",
+            "name": "Signal Desk\nDirectory\nShortlist\n0\nHIRING",
+            "inside": false
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Close profile",
+            "inside": true
+          }
+        ],
+        "backgroundControlReached": false,
+        "allInside": false
+      },
+      "returnFocus": {
+        "ok": true,
+        "query": "Mira"
+      },
+      "add": {
+        "ok": true,
+        "live": [
+          "1 candidates matching Mira.",
+          "",
+          "Mira Calder added to shortlist."
+        ]
+      },
+      "persisted": {
+        "ok": true,
+        "listText": "HIRING WORKSPACE\nShortlist\n\nYour saved candidates, kept on this browser.\n\nSEARCH CANDIDATES\nDISCIPLINE\nAll disciplines\nDesign\nEngineering\nResearch\nAVAILABILITY\nAny availability\nNow\nLater\nSaved candidates\n1\n1 saved candidates.\nMC\nMira Calder\nDesign\nPorto\n\nAudited ticket kiosks with six station staff.\n\nNow\nView profile\nYour shortlist is private to this browser."
+      },
+      "removed": {
+        "ok": true,
+        "empty": "HIRING WORKSPACE\nShortlist\n\nYour saved candidates, kept on this browser.\n\nSEARCH CANDIDATES\nDISCIPLINE\nAll disciplines\nDesign\nEngineering\nResearch\nAVAILABILITY\nAny availability\nNow\nLater\nSaved candidates\n0\n0 saved candidates.\nYour shortlist is empty\n\nSave a candidate using the bookmark on their profile card.\n\nBrowse candidates\nYour shortlist is private to this browser."
+      }
+    },
+    "errors": []
+  }
+]

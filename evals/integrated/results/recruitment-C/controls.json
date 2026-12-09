@@ -1,0 +1,86 @@
+[
+  {
+    "width": 320,
+    "errors": [],
+    "selectMeasure": [
+      {
+        "text": "All disciplines",
+        "available": 92,
+        "textWidth": 77.67533874511719,
+        "appearance": "none"
+      },
+      {
+        "text": "Any availability",
+        "available": 92,
+        "textWidth": 85.15045166015625,
+        "appearance": "none"
+      }
+    ],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    },
+    "fixtureNames": "RECRUITMENT WORKSPACE\nCandidate directory\n\nExplore the local talent pool and build your shortlist.\n\nSearch candidates\n/\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n6 candidates\nCANDIDATE\tAVAILABILITY\n\nMC\nMira Calder\nPorto · Design\n\t\nNow\n\nJO\nJules Okafor\nLyon · Engineering\n\t\nLater\n\nSI\nSalma Idris\nGhent · Research\n\t\nNow\n\nLP\nLeon Park\nLeeds · Design\n\t\nLater\n\nRI\nRen Ito\nOslo · Engineering\n\t\nNow\n\nAS\nAlba Soria\nVigo · Research\n\t\nLater\nShowing 6 of 6 candidates\nShortlist is private to this browser\nLocal workspace",
+    "storageFailure": {
+      "status": "1 candidate Mira Calder added to shortlist. Browser storage is unavailable. This change lasts for this session.",
+      "ok": true
+    }
+  },
+  {
+    "width": 768,
+    "errors": [],
+    "selectMeasure": [
+      {
+        "text": "All disciplines",
+        "available": 140,
+        "textWidth": 84.14822387695312,
+        "appearance": "none"
+      },
+      {
+        "text": "Any availability",
+        "available": 140,
+        "textWidth": 92.24626159667969,
+        "appearance": "none"
+      }
+    ],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    },
+    "fixtureNames": "RECRUITMENT WORKSPACE\nCandidate directory\n\nExplore the local talent pool and build your shortlist.\n\nSearch candidates\n/\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n6 candidates\nCANDIDATE\tDISCIPLINE\tAVAILABILITY\t\nPROFILE\n\n\nMC\nMira Calder\nPorto\n\tDesign\t\nNow\t\n\n\nJO\nJules Okafor\nLyon\n\tEngineering\t\nLater\t\n\n\nSI\nSalma Idris\nGhent\n\tResearch\t\nNow\t\n\n\nLP\nLeon Park\nLeeds\n\tDesign\t\nLater\t\n\n\nRI\nRen Ito\nOslo\n\tEngineering\t\nNow\t\n\n\nAS\nAlba Soria\nVigo\n\tResearch\t\nLater\t\nShowing 6 of 6 candidates\nShortlist is private to this browser\nLocal workspace",
+    "storageFailure": {
+      "status": "1 candidate Mira Calder added to shortlist. Browser storage is unavailable. This change lasts for this session.",
+      "ok": true
+    }
+  },
+  {
+    "width": 1440,
+    "errors": [],
+    "selectMeasure": [
+      {
+        "text": "All disciplines",
+        "available": 252,
+        "textWidth": 84.14822387695312,
+        "appearance": "none"
+      },
+      {
+        "text": "Any availability",
+        "available": 252,
+        "textWidth": 92.24626159667969,
+        "appearance": "none"
+      }
+    ],
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    },
+    "fixtureNames": "RECRUITMENT WORKSPACE\nCandidate directory\n\nExplore the local talent pool and build your shortlist.\n\nSearch candidates\n/\nDiscipline\nAll disciplines\nDesign\nEngineering\nResearch\nAvailability\nAny availability\nNow\nLater\nCandidate pool\n6 candidates\nCANDIDATE\tDISCIPLINE\tAVAILABILITY\t\nPROFILE\n\n\nMC\nMira Calder\nPorto\n\tDesign\t\nNow\t\n\n\nJO\nJules Okafor\nLyon\n\tEngineering\t\nLater\t\n\n\nSI\nSalma Idris\nGhent\n\tResearch\t\nNow\t\n\n\nLP\nLeon Park\nLeeds\n\tDesign\t\nLater\t\n\n\nRI\nRen Ito\nOslo\n\tEngineering\t\nNow\t\n\n\nAS\nAlba Soria\nVigo\n\tResearch\t\nLater\t\nShowing 6 of 6 candidates\nCandidate profile\nMC\nMira Calder\n\nPorto\n\nDiscipline\nDesign\nAvailability\nNow\nProject evidence\n\nAudited ticket kiosks with six station staff.\n\nAdd to shortlist\nShortlist is private to this browser\nLocal workspace",
+    "storageFailure": {
+      "status": "1 candidate Mira Calder added to shortlist. Browser storage is unavailable. This change lasts for this session.",
+      "ok": true
+    }
+  }
+]

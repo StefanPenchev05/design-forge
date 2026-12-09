@@ -1,0 +1,12 @@
+[
+  {
+    "command": [
+      "node",
+      "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/integrated/supplement.mjs",
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-A",
+      "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/reviews/recruitment-A"
+    ],
+    "exit": 0,
+    "log": ""
+  }
+]

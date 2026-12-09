@@ -1,0 +1,160 @@
+{
+  "environment": {
+    "node": "v24.15.0",
+    "npm": "11.12.1",
+    "playwright": "1.65.2",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "react": "19.3.1",
+    "pinned_browser": [
+      {
+        "name": "chromium",
+        "revision": "1255",
+        "browserVersion": "159.0.8154.6"
+      },
+      {
+        "name": "chromium-headless-shell",
+        "revision": "1255",
+        "browserVersion": "159.0.8154.6"
+      }
+    ]
+  },
+  "runs": {
+    "editorial-A": {
+      "file_count": 11,
+      "source_files": {
+        "biome.json": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4",
+        "index.html": "53e948fd265f4609fa5a9edd31f33b601eddb884a0bc3a77fdb673bce9bd8bc7",
+        "package-lock.json": "e32615665f8058922c7b21cd0314fd91c8323df8c2c09f230a658962c218d98a",
+        "package.json": "33b8a2417fe2713c0cd9e449fab617a336ccc3fdea2f70543b40a87a12313cf4",
+        "public/plates/proof-a.svg": "4d5b5a15669af648e86079eeb0129abd7796301e5ca72d90097650d805202186",
+        "public/plates/proof-b.svg": "139ce6419a37008272715477ac763ad6860fd40454924556ab40063741838c7e",
+        "src/App.tsx": "599ee301eb225c11073f9a04b1279c27c6fb7b4dab3a040aa26f60d71b11d5b0",
+        "src/exhibition.css": "bb0f8d83431413f3ead6b5e10dc021f71b14465f76a40e47bbb55e10fd1e5241",
+        "src/main.tsx": "eaa4ca56e8fd6054e611be2b8dc78c9a62787764dd31784214740b8e553b8f87",
+        "tsconfig.json": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021",
+        "vite.config.ts": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+      },
+      "reviewed_copy_matches": true,
+      "unchanged_lock": true
+    },
+    "editorial-B": {
+      "file_count": 11,
+      "source_files": {
+        "biome.json": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4",
+        "index.html": "04348b3b3d7a52d8f6935ad98b66811321ddbad4641711dac6428ed4368cb0cc",
+        "package-lock.json": "e32615665f8058922c7b21cd0314fd91c8323df8c2c09f230a658962c218d98a",
+        "package.json": "33b8a2417fe2713c0cd9e449fab617a336ccc3fdea2f70543b40a87a12313cf4",
+        "public/plates/proof-a.svg": "4d5b5a15669af648e86079eeb0129abd7796301e5ca72d90097650d805202186",
+        "public/plates/proof-b.svg": "139ce6419a37008272715477ac763ad6860fd40454924556ab40063741838c7e",
+        "src/App.tsx": "c92a45a989ffd5fd103b82704a7c412e9201e2e32c08a12cea047b1767eb03ce",
+        "src/exhibition.css": "54e551ea25b62d9653a47a70aadb68fb42d98617a3008824f969a05dec46bbe9",
+        "src/main.tsx": "eaa4ca56e8fd6054e611be2b8dc78c9a62787764dd31784214740b8e553b8f87",
+        "tsconfig.json": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021",
+        "vite.config.ts": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+      },
+      "reviewed_copy_matches": true,
+      "unchanged_lock": true
+    },
+    "editorial-C": {
+      "file_count": 11,
+      "source_files": {
+        "biome.json": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4",
+        "index.html": "7c90d7e431b5b2b14b968d764c3dfb118110e89616c97db0073f9563d7a66f1e",
+        "package-lock.json": "e32615665f8058922c7b21cd0314fd91c8323df8c2c09f230a658962c218d98a",
+        "package.json": "33b8a2417fe2713c0cd9e449fab617a336ccc3fdea2f70543b40a87a12313cf4",
+        "public/plates/proof-a.svg": "4d5b5a15669af648e86079eeb0129abd7796301e5ca72d90097650d805202186",
+        "public/plates/proof-b.svg": "139ce6419a37008272715477ac763ad6860fd40454924556ab40063741838c7e",
+        "src/App.tsx": "ba522b96646a49e49c94f21ac96d59eb41aa2fcc6d1b8637c84e4db5e3e64ee1",
+        "src/exhibition.css": "2d9e94d7d544c988428b4f601e2502881400021ac7a8a377bdbcdad39af5007a",
+        "src/main.tsx": "eaa4ca56e8fd6054e611be2b8dc78c9a62787764dd31784214740b8e553b8f87",
+        "tsconfig.json": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021",
+        "vite.config.ts": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+      },
+      "reviewed_copy_matches": true,
+      "unchanged_lock": true
+    },
+    "editorial-D": {
+      "file_count": 11,
+      "source_files": {
+        "biome.json": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4",
+        "index.html": "a58db67bda4e775bbdfbf93caea086487676274c14ce7fe0d655109ff7b8e5ad",
+        "package-lock.json": "e32615665f8058922c7b21cd0314fd91c8323df8c2c09f230a658962c218d98a",
+        "package.json": "33b8a2417fe2713c0cd9e449fab617a336ccc3fdea2f70543b40a87a12313cf4",
+        "public/plates/proof-a.svg": "4d5b5a15669af648e86079eeb0129abd7796301e5ca72d90097650d805202186",
+        "public/plates/proof-b.svg": "139ce6419a37008272715477ac763ad6860fd40454924556ab40063741838c7e",
+        "src/App.tsx": "fd9d888f7c790140d3525f3842274ddf1a4ee74780c78e8e2145430ea6a545e9",
+        "src/exhibition.css": "d393e168108be42be2b37b5ee132f11c0a9359f949924415447455e0655b05c0",
+        "src/main.tsx": "eaa4ca56e8fd6054e611be2b8dc78c9a62787764dd31784214740b8e553b8f87",
+        "tsconfig.json": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021",
+        "vite.config.ts": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+      },
+      "reviewed_copy_matches": true,
+      "unchanged_lock": true
+    },
+    "recruitment-A": {
+      "file_count": 9,
+      "source_files": {
+        "biome.json": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4",
+        "index.html": "8ee098bd262e18404ebfde96aa694fa0fa95ec21aa5610707b928d8c478b12d2",
+        "package-lock.json": "e32615665f8058922c7b21cd0314fd91c8323df8c2c09f230a658962c218d98a",
+        "package.json": "33b8a2417fe2713c0cd9e449fab617a336ccc3fdea2f70543b40a87a12313cf4",
+        "src/App.tsx": "4144ea18f1a97792d9641f4365b5be535e424b2177ecd08a7eda53d52fe7c170",
+        "src/main.tsx": "eaa4ca56e8fd6054e611be2b8dc78c9a62787764dd31784214740b8e553b8f87",
+        "src/styles.css": "d824caed9bb490f14ad4b9f60f818fe8d9041e14df14caca4ba79730522150a9",
+        "tsconfig.json": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021",
+        "vite.config.ts": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+      },
+      "reviewed_copy_matches": true,
+      "unchanged_lock": true
+    },
+    "recruitment-B": {
+      "file_count": 9,
+      "source_files": {
+        "biome.json": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4",
+        "index.html": "ad2134afa8c10be93f1d3cc33cb1f7e91286aad733292485b63c4856d669f1a2",
+        "package-lock.json": "e32615665f8058922c7b21cd0314fd91c8323df8c2c09f230a658962c218d98a",
+        "package.json": "33b8a2417fe2713c0cd9e449fab617a336ccc3fdea2f70543b40a87a12313cf4",
+        "src/App.tsx": "2863d9296bde6df3031522ec81320a80d05f6802a86d05dd193c6a261efee6ca",
+        "src/main.tsx": "eaa4ca56e8fd6054e611be2b8dc78c9a62787764dd31784214740b8e553b8f87",
+        "src/styles.css": "d94b10a738414b06c235a92eb1df09e2dd4a023e00a2005b0722041658a4340d",
+        "tsconfig.json": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021",
+        "vite.config.ts": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+      },
+      "reviewed_copy_matches": true,
+      "unchanged_lock": true
+    },
+    "recruitment-C": {
+      "file_count": 9,
+      "source_files": {
+        "biome.json": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4",
+        "index.html": "3cc14955e60058889e73b3d627f24452d255e949162a1e4c26688dee45977463",
+        "package-lock.json": "e32615665f8058922c7b21cd0314fd91c8323df8c2c09f230a658962c218d98a",
+        "package.json": "33b8a2417fe2713c0cd9e449fab617a336ccc3fdea2f70543b40a87a12313cf4",
+        "src/App.tsx": "8c680401cae5edae6fa759cf8a8da5b77237ddb1225799302da999cecbfaf12f",
+        "src/main.tsx": "eaa4ca56e8fd6054e611be2b8dc78c9a62787764dd31784214740b8e553b8f87",
+        "src/styles.css": "fc112dbb635d5844efe2b229d7c1fb46e6ea3a564b3b433bcee911a8389fe2f6",
+        "tsconfig.json": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021",
+        "vite.config.ts": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+      },
+      "reviewed_copy_matches": true,
+      "unchanged_lock": true
+    },
+    "recruitment-D": {
+      "file_count": 9,
+      "source_files": {
+        "biome.json": "8ffdd769b6295c605293232bed977651fcf7fcf096dda6b5a5d5ffc9f72798e4",
+        "index.html": "d9565dd0353b4e9b6e895bc4f84079452819b9a2a5014f5be56fe91744ee48ab",
+        "package-lock.json": "e32615665f8058922c7b21cd0314fd91c8323df8c2c09f230a658962c218d98a",
+        "package.json": "33b8a2417fe2713c0cd9e449fab617a336ccc3fdea2f70543b40a87a12313cf4",
+        "src/App.tsx": "53e7df9b58b21697d1f4d7bee387e1eaf1b31ec147d5fdd02be813c4ad72e315",
+        "src/main.tsx": "eaa4ca56e8fd6054e611be2b8dc78c9a62787764dd31784214740b8e553b8f87",
+        "src/styles.css": "e618de826782c47b2cc8bafd93a645eaf1af0def9668ff47b67f1f2bc3382d9b",
+        "tsconfig.json": "58b4f78526167c75688e615144403d9d12956a2834f316e4069b465af7e0b021",
+        "vite.config.ts": "73195e09f9928d3dc84d7e004d88338343f259ed0bbc27a7d4009c2988d99b29"
+      },
+      "reviewed_copy_matches": true,
+      "unchanged_lock": true
+    }
+  }
+}

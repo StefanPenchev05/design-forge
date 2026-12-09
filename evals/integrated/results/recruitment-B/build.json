@@ -1,0 +1,30 @@
+[
+  {
+    "command": [
+      "npm",
+      "ci",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "exit": 0,
+    "log": "\nadded 74 packages in 2s\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "typecheck"
+    ],
+    "exit": 0,
+    "log": "\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\n"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "exit": 1,
+    "log": "\n> pilot-application@0.1.0 build\n> npm run typecheck && vite build\n\n\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\nvite v8.4.2 building client environment for production...\ntransforming...\n✓ 2211 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   0.46 kB │ gzip:  0.30 kB\ndist/assets/index-BF0WiYAB.css   11.21 kB │ gzip:  3.40 kB\ndist/assets/index-CZIA0DhA.js   236.32 kB │ gzip: 74.25 kB\n\n✗ Build failed in 160ms\nerror during build:\n  Build failed with 1 error:\n  \n  Error: [vite]: Rolldown failed to resolve import \"@fontsource-variable/inter/latin.css\" from \"/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/src/App.tsx\".\n  This is most likely unintended because it can break your application at runtime.\n  If you do want to externalize this module explicitly add it to\n  `build.rolldownOptions.external`\n      at viteLog (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/vite/dist/node/chunks/node.js:35354:57)\n      at file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/vite/dist/node/chunks/node.js:35391:71\n      at onwarn (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/@vitejs/plugin-react/dist/index.js:40:7)\n      at file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/vite/dist/node/chunks/node.js:35391:28\n      at onRollupLog (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/vite/dist/node/chunks/node.js:35386:65)\n      at onLog (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/vite/dist/node/chunks/node.js:35147:4)\n      at file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/rolldown/dist/shared/create-bundler-option-9iwPDGS1.mjs:71:26\n      at logger (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/rolldown/dist/shared/create-bundler-option-9iwPDGS1.mjs:62:3)\n      at onLog (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/rolldown/dist/shared/create-bundler-option-9iwPDGS1.mjs:2921:9)\n      at aggregateBindingErrorsIntoJsError (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/rolldown/dist/shared/error-DOmpHbYe.mjs:110:18)\n      at unwrapBindingResult (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/rolldown/dist/shared/error-DOmpHbYe.mjs:78:128)\n      at #build (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/rolldown/dist/shared/rolldown-JuyotaBO.mjs:121:26)\n      at async buildEnvironment (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/vite/dist/node/chunks/node.js:35261:66)\n      at async Object.build (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/vite/dist/node/chunks/node.js:35701:19)\n      at async Object.buildApp (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/vite/dist/node/chunks/node.js:35698:153)\n      at async CAC.<anonymous> (file:///private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/apps/recruitment-B/node_modules/vite/dist/node/cli.js:1035:3) {\n    errors: [Getter/Setter]\n  }\n"
+  }
+]

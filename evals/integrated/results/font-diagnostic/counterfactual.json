@@ -1,0 +1,48 @@
+{
+  "original_import": "'@fontsource-variable/inter/latin.css'",
+  "diagnostic_import": "'@fontsource-variable/inter/index.css'",
+  "original_source_sha256": "2863d9296bde6df3031522ec81320a80d05f6802a86d05dd193c6a261efee6ca",
+  "changed_source_sha256": "60964f478da30b89cd6933259e961a301db4846373c5ccedbe605298cb239691",
+  "checks": [
+    {
+      "command": [
+        "npm",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "log": "\nadded 74 packages in 2s\n"
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0,
+      "log": "\n> pilot-application@0.1.0 build\n> npm run typecheck && vite build\n\n\n> pilot-application@0.1.0 typecheck\n> tsc --noEmit\n\nvite v8.4.2 building client environment for production...\ntransforming...\n✓ 2212 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                              0.46 kB │ gzip:  0.29 kB\ndist/assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2     10.25 kB\ndist/assets/inter-greek-ext-wght-normal-DlzME5K_.woff2      11.23 kB\ndist/assets/inter-cyrillic-wght-normal-DqGufNeO.woff2       18.74 kB\ndist/assets/inter-greek-wght-normal-CkhJZR-_.woff2          18.99 kB\ndist/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2   25.96 kB\ndist/assets/inter-latin-wght-normal-Dx4kXJAl.woff2          48.25 kB\ndist/assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2      85.06 kB\ndist/assets/index-CYjhJQez.css                              13.16 kB │ gzip:  3.98 kB\ndist/assets/index-DdGfI6zt.js                              236.28 kB │ gzip: 74.23 kB\n\n✓ built in 125ms\n"
+    },
+    {
+      "command": [
+        "node",
+        "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/integrated/reviewer.mjs",
+        "recruitment",
+        "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/font-diagnostic",
+        "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/font-review"
+      ],
+      "exit": 0,
+      "log": ""
+    },
+    {
+      "command": [
+        "node",
+        "/Users/stefanpenchev/Documents/Projects/ui-architect/evals/integrated/supplement.mjs",
+        "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/font-diagnostic",
+        "/private/var/folders/6z/3gb71h896_37bywg9j5820mm0000gn/T/integrated-pilot.hcinPvvMTl/font-review"
+      ],
+      "exit": 0,
+      "log": ""
+    }
+  ]
+}

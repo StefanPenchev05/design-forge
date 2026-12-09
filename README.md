@@ -89,6 +89,8 @@ The [firing journal fixture](skills/ui-architect/assets/fixtures/firing-journal/
 
 ## Reproduce the evaluations
 
+The [integrated Part 6 pilot](evals/integrated/README.md) compares eight first deliveries against frozen recruitment and print-exhibition briefs. Open the [anonymous gallery](evals/integrated/gallery/index.html) before reading the results for a blind review.
+
 The [specialist exercises](evals/specialists/README.md) cover data scope, paid feature boundaries, motion and expressive item review.
 
 The [styled-system exercises](evals/styled-systems/README.md) test five version-specific foundations, theme ownership and when to reuse an existing control.

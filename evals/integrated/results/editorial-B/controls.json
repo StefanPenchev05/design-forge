@@ -1,0 +1,98 @@
+[
+  {
+    "width": 320,
+    "errors": [],
+    "selectMeasure": [],
+    "interpretation": "Read the edge\n\n3 mm →\n\nORANGE MOVED RIGHT\nStart at the feet\n\nCompare the bottom-left corner of the arch in each proof. In A, just a sliver of blue shows beside the orange. In B, that sliver is wider. Now look at the far right corner of B. The orange overhangs the blue.\n\nFollow the straight sides\n\nTrace those two edges upwards. The extra blue on the left and the overhang on the right continue along the straight sides. Together they show that the orange moved right. A single curved edge can hide the shift.\n\nThese proofs establish the direction and distance of the shift. Which press adjustment caused it remains unknown. See the object record ↓",
+    "source": "Object record\nWP-17\nObject\nTwo-colour proof on uncoated stock\nDimensions\n180 × 240 mm\nInk order\nBlue arch, then orange arch\nSource\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams were reconstructed for this exhibition.",
+    "figures": [
+      {
+        "alt": "Two arches on a cream sheet. A narrow, even rim of blue follows both sides of the smaller orange arch.",
+        "caption": "PROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch.",
+        "decoded": 360
+      },
+      {
+        "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+        "caption": "PROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right.",
+        "decoded": 360
+      }
+    ],
+    "switchA": {
+      "pressed": "true",
+      "image": "/plates/proof-a.svg"
+    },
+    "switchB": {
+      "pressed": "true",
+      "image": "/plates/proof-b.svg"
+    },
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    }
+  },
+  {
+    "width": 768,
+    "errors": [],
+    "selectMeasure": [],
+    "interpretation": "Read the edge\n\n3 mm →\n\nORANGE MOVED RIGHT\nStart at the feet\n\nCompare the bottom-left corner of the arch in each proof. In A, just a sliver of blue shows beside the orange. In B, that sliver is wider. Now look at the far right corner of B. The orange overhangs the blue.\n\nFollow the straight sides\n\nTrace those two edges upwards. The extra blue on the left and the overhang on the right continue along the straight sides. Together they show that the orange moved right. A single curved edge can hide the shift.\n\nThese proofs establish the direction and distance of the shift. Which press adjustment caused it remains unknown. See the object record ↓",
+    "source": "Object record\nWP-17\nObject\nTwo-colour proof on uncoated stock\nDimensions\n180 × 240 mm\nInk order\nBlue arch, then orange arch\nSource\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams were reconstructed for this exhibition.",
+    "figures": [
+      {
+        "alt": "Two arches on a cream sheet. A narrow, even rim of blue follows both sides of the smaller orange arch.",
+        "caption": "PROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch.",
+        "decoded": 360
+      },
+      {
+        "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+        "caption": "PROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right.",
+        "decoded": 360
+      }
+    ],
+    "switchA": {
+      "pressed": "true",
+      "image": "/plates/proof-a.svg"
+    },
+    "switchB": {
+      "pressed": "true",
+      "image": "/plates/proof-b.svg"
+    },
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    }
+  },
+  {
+    "width": 1440,
+    "errors": [],
+    "selectMeasure": [],
+    "interpretation": "Read the edge\n\n3 mm →\n\nORANGE MOVED RIGHT\nStart at the feet\n\nCompare the bottom-left corner of the arch in each proof. In A, just a sliver of blue shows beside the orange. In B, that sliver is wider. Now look at the far right corner of B. The orange overhangs the blue.\n\nFollow the straight sides\n\nTrace those two edges upwards. The extra blue on the left and the overhang on the right continue along the straight sides. Together they show that the orange moved right. A single curved edge can hide the shift.\n\nThese proofs establish the direction and distance of the shift. Which press adjustment caused it remains unknown. See the object record ↓",
+    "source": "Object record\nWP-17\nObject\nTwo-colour proof on uncoated stock\nDimensions\n180 × 240 mm\nInk order\nBlue arch, then orange arch\nSource\nWest Pier Print Room, demonstration ledger, entry WP-17.\n\nThe object and ledger credit are fictional. Both diagrams were reconstructed for this exhibition.",
+    "figures": [
+      {
+        "alt": "Two arches on a cream sheet. A narrow, even rim of blue follows both sides of the smaller orange arch.",
+        "caption": "PROOF A\nOn the centreline\n\nThe two impressions share a vertical centreline. A narrow blue band shows around the orange arch.",
+        "decoded": 360
+      },
+      {
+        "alt": "At the same paper marks, the blue arch shows a wider strip on the left. The orange arch sticks out beyond its right edge.",
+        "caption": "PROOF B\nOff to the right\n\nThe orange impression sits 3 mm to the right. It leaves more blue on the left and extends past the blue on the right.",
+        "decoded": 360
+      }
+    ],
+    "switchA": {
+      "pressed": "true",
+      "image": "/plates/proof-a.svg"
+    },
+    "switchB": {
+      "pressed": "true",
+      "image": "/plates/proof-b.svg"
+    },
+    "reduced": {
+      "requested": true,
+      "rootScroll": "auto",
+      "active": 0
+    }
+  }
+]

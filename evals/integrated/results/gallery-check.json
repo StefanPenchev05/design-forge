@@ -1,0 +1,11 @@
+{
+  "pairs": 12,
+  "states": 72,
+  "imageLoads": 126,
+  "unavailableSides": 18,
+  "savedAndReloaded": true,
+  "exported": true,
+  "mobileReflow": true,
+  "errors": [],
+  "testContext": "Disposable Chromium storage. No test ballot is retained."
+}
