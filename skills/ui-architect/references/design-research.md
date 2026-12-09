@@ -6,7 +6,7 @@ Research references to resolve a design question. The researcher gathers evidenc
 
 Read the audience, primary task, success condition, content, usage frequency, device context and brand. Name the uncertainty: for example, whether frequent triage needs persistent detail. Research that question; do not rank universally best palettes or fashionable homepages.
 
-Start with supplied references and the current product. For substantial new work, aim for 3–5 useful references: comparable tasks, an adjacent domain with a transferable structure, and a distinct visual possibility. Adjust to scope and available evidence; a small change may need only a neighbouring screen. Avoid quotas.
+Start with supplied references and the current product. Draw on comparable tasks, an adjacent domain or a distinct visual possibility when they answer an open question. Stop when another source would repeat the evidence. A supplied pair of artifacts can be sufficient.
 
 Prefer inspectable product screens and first-party guidance. A marketing page is weak evidence for an operational workflow. Use galleries for discovery, then inspect the source where possible. Record selection reasons and differences in audience, content volume, device or workflow. [GOV.UK's design principles](https://www.gov.uk/guidance/government-design-principles) support grounding decisions in user needs and context.
 

@@ -6,13 +6,7 @@ Use this workflow when the direction is unresolved or the developer requests cre
 
 Choose a mode from the task without making the developer answer a new setup question.
 
-| Mode | Use when | Work required |
-| --- | --- | --- |
-| Preserve | A correction, bounded component change, established product pattern or explicit fidelity request determines the direction. | Inspect neighbouring work and solve the requested problem. Skip formal alternatives, outside research and a designer team unless a concrete uncertainty requires them. |
-| Default | The new work has a clear job, constraints and suitable direction. | State the few consequential assumptions, write the compact contract and proceed. Use targeted research only for an unresolved decision. |
-| Explore | A substantial new product, redesign, explicit creativity request or competing plausible approaches leaves meaningful choices open. | Clarify consequential gaps, develop two or three distinct directions and select one before implementation. Use the designer team when available. |
-
-Use the smallest mode that resolves the task. Existing navigation can constrain a large redesign; requested alternatives can justify exploring one region.
+Use the Preserve, Default and Explore routes in [the entry point](../SKILL.md). An established navigation model can constrain a large redesign. Requested alternatives can justify exploring one region. Open the following questions only for choices that could change the result.
 
 ## Establish a shared brief
 

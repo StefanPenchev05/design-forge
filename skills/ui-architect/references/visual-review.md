@@ -2,6 +2,8 @@
 
 Use the evidence available for the requested deliverable. For a review-only request, inspect the supplied views or app and report findings with suggested repairs. Apply repairs and rerun checks when implementation is in scope. In a decision exercise, record the checks as targets.
 
+Choose the affected path and a plausible regression before running checks. For a changed persistence format, try a record written by the previous version. For a rejected or denied command, check feedback, retained edits and a safe next action. Record declared lint failures independently of the production build.
+
 1. Read the project's scripts and run the relevant type, lint, build and behavior commands with its lockfile's package manager. Resolve a failed declared production build before capturing implementation evidence. If blocked, record the command and error. Start the actual app and record which fixture and route you opened.
 2. Use deterministic data, dates and locale when comparing runs. Wait for loaded content, document.fonts.ready and significant images to decode. Check the selected font was requested and loaded, image natural sizes, CSS backgrounds, icon rendering and failed network requests.
 3. Inspect the actual screenshots or rendered viewport at representative narrow, medium and wide widths (about 390, 768 and 1440 CSS pixels), plus 320px where reflow matters in every supported theme. Add a width where a label, column or action first collides. Inspect hierarchy, line length, typography, alignment, spacing, status distinctions and control density. Check both document scrollWidth and visible clipping inside containers.
