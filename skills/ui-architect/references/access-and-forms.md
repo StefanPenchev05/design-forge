@@ -10,6 +10,8 @@ Failure modes include fake provider buttons, placeholders as labels, lockouts th
 
 ## Forms, settings and onboarding
 
+For a workflow with dependent drafts, server rejection or segmented values, use the [form ownership and submission guidance](architecture/forms.md).
+
 Use when the job is entering or changing information. Order groups by the decisions users can make together. A single page with explicit Save works for a handful of related preferences; sequence dependent decisions into steps when a later choice needs earlier answers. Say what is saved, when, and how to undo or revisit it. For autosave, distinguish saved, saving and failed changes.
 
 Use native inputs, fieldsets and legends for choices. Place help by the field and associate errors programmatically. Keep a compact summary or progress marker close to the current step. Let multi-column groups collapse into one logical column. Avoid a sticky action bar that covers errors or a phone keyboard. Exercise empty, edited, invalid, submitting, retry and completion paths as relevant.

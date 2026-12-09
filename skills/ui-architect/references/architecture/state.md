@@ -1,0 +1,19 @@
+# Assign an owner to each value
+
+For a value that survives a render, identify its authority, lifetime and readers. Decide whether Back, reload, another tab, an account switch or an external update should change it. Consider sensitivity, update frequency, consistency needs and existing conventions. Then place it at the nearest owner that satisfies those requirements. Keep selectors, filtered lists and counts as calculations over source values. Copying props or cached records into state creates a second synchronization obligation.
+
+| Value and example | Owner and verification |
+| --- | --- |
+| Ephemeral UI, such as an open panel | Use React’s `useState` at the trigger/region or their common parent. Check dismissal, remount and focus return. |
+| Complex local transition | A local `useReducer` makes events and legal transitions explicit. A state machine earns its cost when parallel states, cancellation, guards or retries are hard to reason about. Test the transition table. |
+| Scoped context | React Context shares a stable dependency or a scoped reducer across a provider’s subtree. Split fast-changing values from stable dependencies if profiling shows widespread rerenders. Unmounting the scope should release its state. |
+| Cross-feature client workflow | Use the existing store. Redux Toolkit suits a sequence of typed events, derived selections and observable middleware across distant consumers. An existing Zustand store can serve a lightweight subscription-based client workflow. First try lifting state for a single surface. Check independent consumers see one change. |
+| Server records and session identity | Use the route loader or one [query cache](data.md). Keep permissions authoritative on the server. Derive session UI from the approved session mechanism. Scope and clear account data on sign-out. |
+| Form draft | The form or multi-step flow owns edits, errors and dirty state. Reset at an explicit entity or commit boundary. Keep sensitive input out of durable stores. See [forms](forms.md). |
+| Shareable filters, page and sort | The router owns validated URL parameters when links or history must reproduce the view. Keep typing drafts local if only the committed search belongs in history. Test refresh, back and invalid parameters. |
+| Persisted preferences or shortlist | Store only permitted stable IDs or preferences under a versioned identity scope. Decode unknown values, handle quota and malformed/older storage, reset on scope changes. If a name was the old key, migrate using unambiguous records or ask the user to reconcile. Test rename, reload and denied storage. |
+| External stream | Subscribe once for the owning scope and clean up on change. Update the existing cache for remote records. For an externally owned mutable store, React provides a subscription/snapshot contract. Verify reconnect, duplicate events and SSR snapshots where used. |
+
+A selected order ID can belong to a client slice while the order itself belongs to the query cache. Derive the selected record from both. A form initialized from a record is a deliberate editing draft with a conflict/reset policy. A separate copy of the whole result refreshed by an effect rarely has that justification. Keep private keys, tokens and credentials out of Redux devtools, persisted drafts and URL history.
+
+**Evidence.** The dispatch fixture covers Redux and one query cache. The prior portable examples also exercise local form and list state. Zustand and state machines are selection alternatives here. Verify installed APIs before using them. [Choosing state structure](https://react.dev/learn/choosing-the-state-structure) · [External store contract](https://react.dev/reference/react/useSyncExternalStore) · [Zustand project](https://github.com/pmndrs/zustand) · [State machines](https://stately.ai/docs/state-machines-and-statecharts)

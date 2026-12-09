@@ -25,13 +25,13 @@ For a named grid, plot, motion capability or visual registry item, use the exist
 ## Short user flow
 
 - **Trigger and inputs.** A user must move between dependent steps. Identify entry points, the state owner, safe-to-retain data, commit point and completion destination.
-- **Apply.** Map forward, back and retry using [interaction and reflow](interaction-and-reflow.md) and the relevant [form pattern](access-and-forms.md). Separate steps when a later choice depends on an earlier one. Keep independent settings together. Reuse shared fields and feedback across screens.
+- **Apply.** If draft ownership or commit behavior crosses steps, use [form workflows](architecture/forms.md). Map forward, back and retry using [interaction and reflow](interaction-and-reflow.md) and the relevant [form pattern](access-and-forms.md). Separate steps when a later choice depends on an earlier one. Keep independent settings together. Reuse shared fields and feedback across screens.
 - **Output and exit.** Deliver a connected flow. Walk the normal path plus an interruption, a correction and a return. Verify focus, draft retention and the resulting state at the destination.
 
 ## New application
 
 - **Trigger and inputs.** A product needs its first coherent experience. Establish audience, primary objects, frequency of use, available content and assets, fixed stack and first end-to-end task.
-- **Apply.** Use [discovery](creative-discovery.md) for consequential unknowns. Derive navigation from relationships between tasks. Record one [contract](design-contract.md) and pass its capability requirements to [library selection](library-selection.md) for an unestablished foundation. A collection for comparison may open directly on aligned records. An instructional product may open on a worked example.
+- **Apply.** Use [discovery](creative-discovery.md) for consequential unknowns. Derive navigation from relationships between tasks. For React, trace the first workflow through [architecture selection](architecture/README.md), from the route to its state or data owner. Record one [contract](design-contract.md) and pass its capability requirements to [library selection](library-selection.md) for an unestablished foundation. A collection for comparison may open directly on aligned records. An instructional product may open on a worked example.
 - **Output and exit.** Implement the primary slice, inspect it and carry the selected roles into the rest of the requested app. Verify direct entry, task completion and responsive continuity across destinations. A polished shell with no working task is incomplete.
 
 ## Major visual redesign

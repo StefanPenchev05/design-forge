@@ -20,6 +20,12 @@ Use the [creative team's handoff](design-team.md) when specialists participated.
 
 For example, a director proposes two synchronized detail panes so a reader can compare annotations. Technical selection finds that the publication target supports static HTML and print. Keep the paired annotations, figure order and typographic roles. Revise synchronized scrolling to adjacent, numbered figure-caption pairs with ordinary anchors. Check that the references still make sense in a single column and on paper. The capability changed while the reading goal held.
 
+## Engineering handoff for substantial React work
+
+The lead records the chosen [architecture](architecture/README.md) in the same contract. Name the rendering and routing constraints, the modules that own the task, presentation responsibilities, local/shared/persisted state, and any remote cache and data-access boundary. Identify the allowed dependency direction and one verification target for the riskiest transition. The researcher supplies evidence and the director selects the visual direction. Technical decisions stay with the lead.
+
+For example, the directory route composes a list and a profile. Its search is local, the shortlist owns persisted stable IDs, and a selector derives the visible people. A storage failure leaves the current selection actionable. Check a renamed candidate, rejected write and return from the phone profile. A static article needs only its content owner, route and reading checks.
+
 ## Translate the contract into the installed theme
 
 1. Trace one representative control from its caller through the local wrapper, provider and style entry to its rendered parts. Identify which source already owns each shared decision. For an established system, change the narrowest owner that serves the affected callers.

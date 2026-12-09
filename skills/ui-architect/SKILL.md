@@ -1,6 +1,6 @@
 ---
 name: ui-architect
-description: Design, implement, improve or review web UI and UX in Codex. Use for components, screens, short flows, new apps, redesigns, library selection, developer clarification and reference-led design. Coordinate a design researcher and a critical design director when substantial exploration benefits from available subagents.
+description: Design, implement, improve or review web UI and UX in Codex. Use for components, screens, short flows, new apps, redesigns, library selection, React application architecture, state ownership, developer clarification and reference-led design. Coordinate a design researcher and a critical design director when substantial exploration benefits from available subagents.
 ---
 
 # ui-architect
@@ -15,4 +15,6 @@ Load [library selection](references/library-selection.md) for a new app without 
 
 For a selected component system or specialist, use its [implementation profile](references/libraries/README.md). For a styled foundation, [translate the contract into its theme](references/design-contract.md#translate-the-contract-into-the-installed-theme). Use semantic surface/foreground pairs and shared visual variants for every supported theme. Keep ordinary layout utilities local. Use the installed [Tailwind 3](references/tailwind-3.md) or [Tailwind 4](references/tailwind-4.md) wiring when relevant. Confirm actual exports, props and assets. Implement meaningful data, destinations, states, focus behavior and reduced motion. Label local demonstrations accurately. The optional [runnable examples](assets/starter/) share one preview.
 
-For implementation, run relevant checks, exercise the task and use the [rendered review](references/visual-review.md). Repair observed defects and recheck. For decision-only requests, finish with the decision and verification targets. For review-only work, deliver findings and proposed corrections. Report measured, observed and unverified outcomes, including the product contrast target (default WCAG AA) where applicable.
+When starting a React app or changing ownership across features, follow [architecture selection](references/architecture/README.md). Trace the primary task, choose the smallest durable boundary and record it in the same contract. Keep a scoped edit with its existing owner.
+
+For implementation, pass the declared production build before rendered sign-off. Run relevant checks, exercise the task and use the [rendered review](references/visual-review.md). Repair observed defects and recheck. For decision-only requests, finish with the decision and verification targets. For review-only work, deliver findings and proposed corrections. Report measured, observed and unverified outcomes, including the product contrast target (default WCAG AA) where applicable.
